@@ -3,7 +3,7 @@ import sys, pathlib
 PSEUDO = "./pp"  # symlink to pslibrary 1.0.0 PAW sets generated with ld1.x (QE 7.4.1): pp/pbe and pp/rel-pbe
 BOHR = 0.529177210903
 
-def pw_input(B, calc, mag, a_ang=7.82, x=0.248, ecut=60, k=8, U=(3.0, 1.5), soc=False, nbnd=None, prefix=None, kpath=None, extra=""):
+def pw_input(B, calc, mag, a_ang=7.82, x=0.248, ecut=60, k=8, U=(3.0, 1.5), soc=False, nbnd=None, prefix=None, kpath=None, extra="", hyb=0, nq=2, ecutfock=120):
     prefix = prefix or f"{B}_{mag}"
     fct = "rel-pbe" if soc else "pbe"
     sB = 0.4 if mag == "FM" else 0.4
@@ -16,6 +16,8 @@ def pw_input(B, calc, mag, a_ang=7.82, x=0.248, ecut=60, k=8, U=(3.0, 1.5), soc=
     else:
         sys_extra = "  nspin = 2\n"
         spin = f"  starting_magnetization(1) = {sCr}\n  starting_magnetization(2) = {sB}\n"
+    if hyb:
+        sys_extra += f"  input_dft = 'hse'\n  nqx1 = {nq}\n  nqx2 = {nq}\n  nqx3 = {nq}\n  ecutfock = {ecutfock}\n  exxdiv_treatment = 'gygi-baldereschi'\n  x_gamma_extrapolation = .true.\n"
     if nbnd:
         sys_extra += f"  nbnd = {nbnd}\n"
     atoms = [("Cr", 0, 0, 0), (B, .5, .5, .5), ("Sr", .25, .25, .25), ("Sr", .75, .75, .75)]
@@ -25,6 +27,7 @@ def pw_input(B, calc, mag, a_ang=7.82, x=0.248, ecut=60, k=8, U=(3.0, 1.5), soc=
     ions = "&IONS\n/\n" if calc in ("relax", "vc-relax") else ""
     cell = "&CELL\n  cell_dofree = 'ibrav'\n  press_conv_thr = 0.2\n/\n" if calc == "vc-relax" else ""
     kblock = f"K_POINTS automatic\n{k} {k} {k} 0 0 0\n" if kpath is None else kpath
+    hub = "" if hyb else f"HUBBARD (ortho-atomic)\nU Cr-3d {U[0]}\nU {B}-{'5d' if B=='Os' else '4d'} {U[1]}\n"
     occ = "  occupations = 'smearing'\n  smearing = 'gaussian'\n  degauss = 0.005\n"
     return f"""&CONTROL
   calculation = '{calc}'
@@ -56,10 +59,7 @@ Sr 87.62 Sr.{fct}-spn-kjpaw_psl.0.2.3.UPF
 O  15.999 O.{fct}-n-kjpaw_psl.0.1.UPF
 ATOMIC_POSITIONS alat
 {pos}
-{kblock}HUBBARD (ortho-atomic)
-U Cr-3d {U[0]}
-U {B}-{'5d' if B=='Os' else '4d'} {U[1]}
-"""
+{kblock}{hub}"""
 
 if __name__ == "__main__":
     B, calc, mag = sys.argv[1:4]
