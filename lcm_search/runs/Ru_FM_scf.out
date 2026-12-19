@@ -1,0 +1,3709 @@
+
+     Program PWSCF v.7.4.1 starts on 19Dec2026 at  4:30:18 
+
+     This program is part of the open-source Quantum ESPRESSO suite
+     for quantum simulation of materials; please cite
+         "P. Giannozzi et al., J. Phys.:Condens. Matter 21 395502 (2009);
+         "P. Giannozzi et al., J. Phys.:Condens. Matter 29 465901 (2017);
+         "P. Giannozzi et al., J. Chem. Phys. 152 154105 (2020);
+          URL http://www.quantum-espresso.org", 
+     in publications or presentations arising from this work. More details at
+     http://www.quantum-espresso.org/quote
+
+     Parallel version (MPI), running on     4 processors
+
+     MPI processes distributed on     1 nodes
+     10862 MiB available memory on the printing compute node when the environment starts
+
+     Reading input from Ru_FM_scf.in
+
+     Current dimensions of program PWSCF are:
+     Max number of different atomic species (ntypx) = 10
+     Max number of k-points (npk) =  40000
+     Max angular momentum in pseudopotentials (lmaxx) =  4
+     file Cr.pbe-spn-kjpaw_psl.1.0.0.UPF: wavefunction(s)  3S 3P 3D renormalized
+     file Ru.pbe-spn-kjpaw_psl.1.0.0.UPF: wavefunction(s)  4D renormalized
+     file O.pbe-n-kjpaw_psl.0.1.UPF: wavefunction(s)  2P renormalized
+
+     K-points division:     npool     =       2
+     R & G space division:  proc/nbgrp/npool/nimage =       2
+     Subspace diagonalization in iterative solution of the eigenvalue problem:
+     a serial algorithm will be used
+
+
+     Parallelization info
+     --------------------
+     sticks:   dense  smooth     PW     G-vecs:    dense   smooth      PW
+     Min        1821     906    255                72682    25626    3898
+     Max        1822     907    256                72685    25627    3901
+     Sum        3643    1813    511               145367    51253    7799
+
+     Using Slab Decomposition
+
+
+
+     bravais-lattice index     =            2
+     lattice parameter (alat)  =      14.8389  a.u.
+     unit-cell volume          =     816.8528 (a.u.)^3
+     number of atoms/cell      =           10
+     number of atomic types    =            4
+     number of electrons       =        86.00
+     number of Kohn-Sham states=           52
+     kinetic-energy cutoff     =      60.0000  Ry
+     charge density cutoff     =     480.0000  Ry
+     scf convergence threshold =      1.0E-09
+     mixing beta               =       0.3000
+     number of iterations used =            8  plain     mixing
+     Exchange-correlation= SLA  PW   PBX  PBC
+                           (   1   4   3   4   0   0   0)
+     Hubbard projectors: ortho-atomic
+     Hubbard parameters of DFT+U (Dudarev formulation) in eV:
+     U(Cr-3d) =  3.0000
+     U(Ru-4d) =  1.5000
+
+     Internal variables: lda_plus_u =T, lda_plus_u_kind = 0
+
+     celldm(1)=  14.838885  celldm(2)=   0.000000  celldm(3)=   0.000000
+     celldm(4)=   0.000000  celldm(5)=   0.000000  celldm(6)=   0.000000
+
+     crystal axes: (cart. coord. in units of alat)
+               a(1) = (  -0.500000   0.000000   0.500000 )  
+               a(2) = (   0.000000   0.500000   0.500000 )  
+               a(3) = (  -0.500000   0.500000   0.000000 )  
+
+     reciprocal axes: (cart. coord. in units 2 pi/alat)
+               b(1) = ( -1.000000 -1.000000  1.000000 )  
+               b(2) = (  1.000000  1.000000  1.000000 )  
+               b(3) = ( -1.000000  1.000000 -1.000000 )  
+
+
+     PseudoPot. # 1 for Cr read from file:
+     ./pp/pbe/Cr.pbe-spn-kjpaw_psl.1.0.0.UPF
+     MD5 check sum: 29afd83d15ac48d40385001c86ca5697
+     Pseudo is Projector augmented-wave + core cor, Zval = 14.0
+     Generated using 'atomic' code by A. Dal Corso  v.7.4.1
+     Shape of augmentation charge: PSQ
+     Using radial grid of 1183 points,  6 beta functions with: 
+                l(1) =   0
+                l(2) =   0
+                l(3) =   1
+                l(4) =   1
+                l(5) =   2
+                l(6) =   2
+     Q(r) pseudized with 0 coefficients 
+
+
+     PseudoPot. # 2 for Ru read from file:
+     ./pp/pbe/Ru.pbe-spn-kjpaw_psl.1.0.0.UPF
+     MD5 check sum: 141a208ff6e7adbd7e65c980c963e597
+     Pseudo is Projector augmented-wave + core cor, Zval = 16.0
+     Generated using 'atomic' code by A. Dal Corso  v.7.4.1
+     Shape of augmentation charge: PSQ
+     Using radial grid of 1233 points,  6 beta functions with: 
+                l(1) =   0
+                l(2) =   0
+                l(3) =   1
+                l(4) =   1
+                l(5) =   2
+                l(6) =   2
+     Q(r) pseudized with 0 coefficients 
+
+
+     PseudoPot. # 3 for Sr read from file:
+     ./pp/pbe/Sr.pbe-spn-kjpaw_psl.0.2.3.UPF
+     MD5 check sum: 96d019ebb28a0ccd498ee44ae0395e99
+     Pseudo is Projector augmented-wave + core cor, Zval = 10.0
+     Generated using 'atomic' code by A. Dal Corso  v.7.4.1
+     Shape of augmentation charge: PSQ
+     Using radial grid of 1221 points,  6 beta functions with: 
+                l(1) =   0
+                l(2) =   0
+                l(3) =   1
+                l(4) =   1
+                l(5) =   2
+                l(6) =   2
+     Q(r) pseudized with 0 coefficients 
+
+
+     PseudoPot. # 4 for O  read from file:
+     ./pp/pbe/O.pbe-n-kjpaw_psl.0.1.UPF
+     MD5 check sum: f0d888df72d4f11774af8ac05ae05973
+     Pseudo is Projector augmented-wave + core cor, Zval =  6.0
+     Generated using 'atomic' code by A. Dal Corso  v.7.4.1
+     Shape of augmentation charge: BESSEL
+     Using radial grid of 1095 points,  4 beta functions with: 
+                l(1) =   0
+                l(2) =   0
+                l(3) =   1
+                l(4) =   1
+     Q(r) pseudized with 0 coefficients 
+
+
+     atomic species   valence    mass     pseudopotential
+     Cr               14.00    51.99600     Cr( 1.00)
+     Ru               16.00   101.07000     Ru( 1.00)
+     Sr               10.00    87.62000     Sr( 1.00)
+     O                 6.00    15.99900     O ( 1.00)
+
+     Starting magnetic structure 
+     atomic species   magnetization
+     Cr              0.600
+     Ru              0.400
+     Sr              0.000
+     O               0.000
+
+     48 Sym. Ops., with inversion, found
+
+
+                                    s                        frac. trans.
+
+      isym =  1     identity                                     
+
+ cryst.   s( 1) = (     1          0          0      )
+                  (     0          1          0      )
+                  (     0          0          1      )
+
+ cart.    s( 1) = (  1.0000000  0.0000000  0.0000000 )
+                  (  0.0000000  1.0000000  0.0000000 )
+                  (  0.0000000  0.0000000  1.0000000 )
+
+
+      isym =  2     180 deg rotation - cart. axis [0,0,1]        
+
+ cryst.   s( 2) = (     0          1         -1      )
+                  (     1          0         -1      )
+                  (     0          0         -1      )
+
+ cart.    s( 2) = ( -1.0000000  0.0000000  0.0000000 )
+                  (  0.0000000 -1.0000000  0.0000000 )
+                  (  0.0000000  0.0000000  1.0000000 )
+
+
+      isym =  3     180 deg rotation - cart. axis [0,1,0]        
+
+ cryst.   s( 3) = (    -1          0          0      )
+                  (    -1          0          1      )
+                  (    -1          1          0      )
+
+ cart.    s( 3) = ( -1.0000000  0.0000000  0.0000000 )
+                  (  0.0000000  1.0000000  0.0000000 )
+                  (  0.0000000  0.0000000 -1.0000000 )
+
+
+      isym =  4     180 deg rotation - cart. axis [1,0,0]        
+
+ cryst.   s( 4) = (     0         -1          1      )
+                  (     0         -1          0      )
+                  (     1         -1          0      )
+
+ cart.    s( 4) = (  1.0000000  0.0000000  0.0000000 )
+                  (  0.0000000 -1.0000000  0.0000000 )
+                  (  0.0000000  0.0000000 -1.0000000 )
+
+
+      isym =  5     180 deg rotation - cart. axis [1,1,0]        
+
+ cryst.   s( 5) = (     0         -1          0      )
+                  (    -1          0          0      )
+                  (     0          0         -1      )
+
+ cart.    s( 5) = (  0.0000000  1.0000000  0.0000000 )
+                  (  1.0000000  0.0000000  0.0000000 )
+                  (  0.0000000  0.0000000 -1.0000000 )
+
+
+      isym =  6     180 deg rotation - cart. axis [1,-1,0]       
+
+ cryst.   s( 6) = (    -1          0          1      )
+                  (     0         -1          1      )
+                  (     0          0          1      )
+
+ cart.    s( 6) = (  0.0000000 -1.0000000  0.0000000 )
+                  ( -1.0000000  0.0000000  0.0000000 )
+                  (  0.0000000  0.0000000 -1.0000000 )
+
+
+      isym =  7      90 deg rotation - cart. axis [0,0,-1]       
+
+ cryst.   s( 7) = (     0          1          0      )
+                  (     0          1         -1      )
+                  (    -1          1          0      )
+
+ cart.    s( 7) = (  0.0000000  1.0000000  0.0000000 )
+                  ( -1.0000000  0.0000000  0.0000000 )
+                  (  0.0000000  0.0000000  1.0000000 )
+
+
+      isym =  8      90 deg rotation - cart. axis [0,0,1]        
+
+ cryst.   s( 8) = (     1          0         -1      )
+                  (     1          0          0      )
+                  (     1         -1          0      )
+
+ cart.    s( 8) = (  0.0000000 -1.0000000  0.0000000 )
+                  (  1.0000000  0.0000000  0.0000000 )
+                  (  0.0000000  0.0000000  1.0000000 )
+
+
+      isym =  9     180 deg rotation - cart. axis [1,0,1]        
+
+ cryst.   s( 9) = (    -1          0          0      )
+                  (     0          0         -1      )
+                  (     0         -1          0      )
+
+ cart.    s( 9) = (  0.0000000  0.0000000  1.0000000 )
+                  (  0.0000000 -1.0000000  0.0000000 )
+                  (  1.0000000  0.0000000  0.0000000 )
+
+
+      isym = 10     180 deg rotation - cart. axis [-1,0,1]       
+
+ cryst.   s(10) = (     1          0          0      )
+                  (     1         -1          0      )
+                  (     1          0         -1      )
+
+ cart.    s(10) = (  0.0000000  0.0000000 -1.0000000 )
+                  (  0.0000000 -1.0000000  0.0000000 )
+                  ( -1.0000000  0.0000000  0.0000000 )
+
+
+      isym = 11      90 deg rotation - cart. axis [0,1,0]        
+
+ cryst.   s(11) = (     0          1         -1      )
+                  (    -1          1          0      )
+                  (     0          1          0      )
+
+ cart.    s(11) = (  0.0000000  0.0000000  1.0000000 )
+                  (  0.0000000  1.0000000  0.0000000 )
+                  ( -1.0000000  0.0000000  0.0000000 )
+
+
+      isym = 12      90 deg rotation - cart. axis [0,-1,0]       
+
+ cryst.   s(12) = (     0         -1          1      )
+                  (     0          0          1      )
+                  (    -1          0          1      )
+
+ cart.    s(12) = (  0.0000000  0.0000000 -1.0000000 )
+                  (  0.0000000  1.0000000  0.0000000 )
+                  (  1.0000000  0.0000000  0.0000000 )
+
+
+      isym = 13     180 deg rotation - cart. axis [0,1,1]        
+
+ cryst.   s(13) = (    -1          1          0      )
+                  (     0          1          0      )
+                  (     0          1         -1      )
+
+ cart.    s(13) = ( -1.0000000  0.0000000  0.0000000 )
+                  (  0.0000000  0.0000000  1.0000000 )
+                  (  0.0000000  1.0000000  0.0000000 )
+
+
+      isym = 14     180 deg rotation - cart. axis [0,1,-1]       
+
+ cryst.   s(14) = (     0          0         -1      )
+                  (     0         -1          0      )
+                  (    -1          0          0      )
+
+ cart.    s(14) = ( -1.0000000  0.0000000  0.0000000 )
+                  (  0.0000000  0.0000000 -1.0000000 )
+                  (  0.0000000 -1.0000000  0.0000000 )
+
+
+      isym = 15      90 deg rotation - cart. axis [-1,0,0]       
+
+ cryst.   s(15) = (     0          0          1      )
+                  (    -1          0          1      )
+                  (     0         -1          1      )
+
+ cart.    s(15) = (  1.0000000  0.0000000  0.0000000 )
+                  (  0.0000000  0.0000000  1.0000000 )
+                  (  0.0000000 -1.0000000  0.0000000 )
+
+
+      isym = 16      90 deg rotation - cart. axis [1,0,0]        
+
+ cryst.   s(16) = (     1         -1          0      )
+                  (     1          0         -1      )
+                  (     1          0          0      )
+
+ cart.    s(16) = (  1.0000000  0.0000000  0.0000000 )
+                  (  0.0000000  0.0000000 -1.0000000 )
+                  (  0.0000000  1.0000000  0.0000000 )
+
+
+      isym = 17     120 deg rotation - cart. axis [-1,-1,-1]     
+
+ cryst.   s(17) = (    -1          0          1      )
+                  (    -1          1          0      )
+                  (    -1          0          0      )
+
+ cart.    s(17) = (  0.0000000  1.0000000  0.0000000 )
+                  (  0.0000000  0.0000000  1.0000000 )
+                  (  1.0000000  0.0000000  0.0000000 )
+
+
+      isym = 18     120 deg rotation - cart. axis [-1,1,1]       
+
+ cryst.   s(18) = (     0          1          0      )
+                  (     0          0          1      )
+                  (     1          0          0      )
+
+ cart.    s(18) = (  0.0000000 -1.0000000  0.0000000 )
+                  (  0.0000000  0.0000000  1.0000000 )
+                  ( -1.0000000  0.0000000  0.0000000 )
+
+
+      isym = 19     120 deg rotation - cart. axis [1,1,-1]       
+
+ cryst.   s(19) = (     1          0         -1      )
+                  (     0          0         -1      )
+                  (     0          1         -1      )
+
+ cart.    s(19) = (  0.0000000  1.0000000  0.0000000 )
+                  (  0.0000000  0.0000000 -1.0000000 )
+                  ( -1.0000000  0.0000000  0.0000000 )
+
+
+      isym = 20     120 deg rotation - cart. axis [1,-1,1]       
+
+ cryst.   s(20) = (     0         -1          0      )
+                  (     1         -1          0      )
+                  (     0         -1          1      )
+
+ cart.    s(20) = (  0.0000000 -1.0000000  0.0000000 )
+                  (  0.0000000  0.0000000 -1.0000000 )
+                  (  1.0000000  0.0000000  0.0000000 )
+
+
+      isym = 21     120 deg rotation - cart. axis [1,1,1]        
+
+ cryst.   s(21) = (     0          0         -1      )
+                  (     0          1         -1      )
+                  (     1          0         -1      )
+
+ cart.    s(21) = (  0.0000000  0.0000000  1.0000000 )
+                  (  1.0000000  0.0000000  0.0000000 )
+                  (  0.0000000  1.0000000  0.0000000 )
+
+
+      isym = 22     120 deg rotation - cart. axis [-1,1,-1]      
+
+ cryst.   s(22) = (    -1          1          0      )
+                  (    -1          0          0      )
+                  (    -1          0          1      )
+
+ cart.    s(22) = (  0.0000000  0.0000000  1.0000000 )
+                  ( -1.0000000  0.0000000  0.0000000 )
+                  (  0.0000000 -1.0000000  0.0000000 )
+
+
+      isym = 23     120 deg rotation - cart. axis [1,-1,-1]      
+
+ cryst.   s(23) = (     0          0          1      )
+                  (     1          0          0      )
+                  (     0          1          0      )
+
+ cart.    s(23) = (  0.0000000  0.0000000 -1.0000000 )
+                  ( -1.0000000  0.0000000  0.0000000 )
+                  (  0.0000000  1.0000000  0.0000000 )
+
+
+      isym = 24     120 deg rotation - cart. axis [-1,-1,1]      
+
+ cryst.   s(24) = (     1         -1          0      )
+                  (     0         -1          1      )
+                  (     0         -1          0      )
+
+ cart.    s(24) = (  0.0000000  0.0000000 -1.0000000 )
+                  (  1.0000000  0.0000000  0.0000000 )
+                  (  0.0000000 -1.0000000  0.0000000 )
+
+
+      isym = 25     inversion                                    
+
+ cryst.   s(25) = (    -1          0          0      )
+                  (     0         -1          0      )
+                  (     0          0         -1      )
+
+ cart.    s(25) = ( -1.0000000  0.0000000  0.0000000 )
+                  (  0.0000000 -1.0000000  0.0000000 )
+                  (  0.0000000  0.0000000 -1.0000000 )
+
+
+      isym = 26     inv. 180 deg rotation - cart. axis [0,0,1]   
+
+ cryst.   s(26) = (     0         -1          1      )
+                  (    -1          0          1      )
+                  (     0          0          1      )
+
+ cart.    s(26) = (  1.0000000  0.0000000  0.0000000 )
+                  (  0.0000000  1.0000000  0.0000000 )
+                  (  0.0000000  0.0000000 -1.0000000 )
+
+
+      isym = 27     inv. 180 deg rotation - cart. axis [0,1,0]   
+
+ cryst.   s(27) = (     1          0          0      )
+                  (     1          0         -1      )
+                  (     1         -1          0      )
+
+ cart.    s(27) = (  1.0000000  0.0000000  0.0000000 )
+                  (  0.0000000 -1.0000000  0.0000000 )
+                  (  0.0000000  0.0000000  1.0000000 )
+
+
+      isym = 28     inv. 180 deg rotation - cart. axis [1,0,0]   
+
+ cryst.   s(28) = (     0          1         -1      )
+                  (     0          1          0      )
+                  (    -1          1          0      )
+
+ cart.    s(28) = ( -1.0000000  0.0000000  0.0000000 )
+                  (  0.0000000  1.0000000  0.0000000 )
+                  (  0.0000000  0.0000000  1.0000000 )
+
+
+      isym = 29     inv. 180 deg rotation - cart. axis [1,1,0]   
+
+ cryst.   s(29) = (     0          1          0      )
+                  (     1          0          0      )
+                  (     0          0          1      )
+
+ cart.    s(29) = (  0.0000000 -1.0000000  0.0000000 )
+                  ( -1.0000000  0.0000000  0.0000000 )
+                  (  0.0000000  0.0000000  1.0000000 )
+
+
+      isym = 30     inv. 180 deg rotation - cart. axis [1,-1,0]  
+
+ cryst.   s(30) = (     1          0         -1      )
+                  (     0          1         -1      )
+                  (     0          0         -1      )
+
+ cart.    s(30) = (  0.0000000  1.0000000  0.0000000 )
+                  (  1.0000000  0.0000000  0.0000000 )
+                  (  0.0000000  0.0000000  1.0000000 )
+
+
+      isym = 31     inv.  90 deg rotation - cart. axis [0,0,-1]  
+
+ cryst.   s(31) = (     0         -1          0      )
+                  (     0         -1          1      )
+                  (     1         -1          0      )
+
+ cart.    s(31) = (  0.0000000 -1.0000000  0.0000000 )
+                  (  1.0000000  0.0000000  0.0000000 )
+                  (  0.0000000  0.0000000 -1.0000000 )
+
+
+      isym = 32     inv.  90 deg rotation - cart. axis [0,0,1]   
+
+ cryst.   s(32) = (    -1          0          1      )
+                  (    -1          0          0      )
+                  (    -1          1          0      )
+
+ cart.    s(32) = (  0.0000000  1.0000000  0.0000000 )
+                  ( -1.0000000  0.0000000  0.0000000 )
+                  (  0.0000000  0.0000000 -1.0000000 )
+
+
+      isym = 33     inv. 180 deg rotation - cart. axis [1,0,1]   
+
+ cryst.   s(33) = (     1          0          0      )
+                  (     0          0          1      )
+                  (     0          1          0      )
+
+ cart.    s(33) = (  0.0000000  0.0000000 -1.0000000 )
+                  (  0.0000000  1.0000000  0.0000000 )
+                  ( -1.0000000  0.0000000  0.0000000 )
+
+
+      isym = 34     inv. 180 deg rotation - cart. axis [-1,0,1]  
+
+ cryst.   s(34) = (    -1          0          0      )
+                  (    -1          1          0      )
+                  (    -1          0          1      )
+
+ cart.    s(34) = (  0.0000000  0.0000000  1.0000000 )
+                  (  0.0000000  1.0000000  0.0000000 )
+                  (  1.0000000  0.0000000  0.0000000 )
+
+
+      isym = 35     inv.  90 deg rotation - cart. axis [0,1,0]   
+
+ cryst.   s(35) = (     0         -1          1      )
+                  (     1         -1          0      )
+                  (     0         -1          0      )
+
+ cart.    s(35) = (  0.0000000  0.0000000 -1.0000000 )
+                  (  0.0000000 -1.0000000  0.0000000 )
+                  (  1.0000000  0.0000000  0.0000000 )
+
+
+      isym = 36     inv.  90 deg rotation - cart. axis [0,-1,0]  
+
+ cryst.   s(36) = (     0          1         -1      )
+                  (     0          0         -1      )
+                  (     1          0         -1      )
+
+ cart.    s(36) = (  0.0000000  0.0000000  1.0000000 )
+                  (  0.0000000 -1.0000000  0.0000000 )
+                  ( -1.0000000  0.0000000  0.0000000 )
+
+
+      isym = 37     inv. 180 deg rotation - cart. axis [0,1,1]   
+
+ cryst.   s(37) = (     1         -1          0      )
+                  (     0         -1          0      )
+                  (     0         -1          1      )
+
+ cart.    s(37) = (  1.0000000  0.0000000  0.0000000 )
+                  (  0.0000000  0.0000000 -1.0000000 )
+                  (  0.0000000 -1.0000000  0.0000000 )
+
+
+      isym = 38     inv. 180 deg rotation - cart. axis [0,1,-1]  
+
+ cryst.   s(38) = (     0          0          1      )
+                  (     0          1          0      )
+                  (     1          0          0      )
+
+ cart.    s(38) = (  1.0000000  0.0000000  0.0000000 )
+                  (  0.0000000  0.0000000  1.0000000 )
+                  (  0.0000000  1.0000000  0.0000000 )
+
+
+      isym = 39     inv.  90 deg rotation - cart. axis [-1,0,0]  
+
+ cryst.   s(39) = (     0          0         -1      )
+                  (     1          0         -1      )
+                  (     0          1         -1      )
+
+ cart.    s(39) = ( -1.0000000  0.0000000  0.0000000 )
+                  (  0.0000000  0.0000000 -1.0000000 )
+                  (  0.0000000  1.0000000  0.0000000 )
+
+
+      isym = 40     inv.  90 deg rotation - cart. axis [1,0,0]   
+
+ cryst.   s(40) = (    -1          1          0      )
+                  (    -1          0          1      )
+                  (    -1          0          0      )
+
+ cart.    s(40) = ( -1.0000000  0.0000000  0.0000000 )
+                  (  0.0000000  0.0000000  1.0000000 )
+                  (  0.0000000 -1.0000000  0.0000000 )
+
+
+      isym = 41     inv. 120 deg rotation - cart. axis [-1,-1,-1]
+
+ cryst.   s(41) = (     1          0         -1      )
+                  (     1         -1          0      )
+                  (     1          0          0      )
+
+ cart.    s(41) = (  0.0000000 -1.0000000  0.0000000 )
+                  (  0.0000000  0.0000000 -1.0000000 )
+                  ( -1.0000000  0.0000000  0.0000000 )
+
+
+      isym = 42     inv. 120 deg rotation - cart. axis [-1,1,1]  
+
+ cryst.   s(42) = (     0         -1          0      )
+                  (     0          0         -1      )
+                  (    -1          0          0      )
+
+ cart.    s(42) = (  0.0000000  1.0000000  0.0000000 )
+                  (  0.0000000  0.0000000 -1.0000000 )
+                  (  1.0000000  0.0000000  0.0000000 )
+
+
+      isym = 43     inv. 120 deg rotation - cart. axis [1,1,-1]  
+
+ cryst.   s(43) = (    -1          0          1      )
+                  (     0          0          1      )
+                  (     0         -1          1      )
+
+ cart.    s(43) = (  0.0000000 -1.0000000  0.0000000 )
+                  (  0.0000000  0.0000000  1.0000000 )
+                  (  1.0000000  0.0000000  0.0000000 )
+
+
+      isym = 44     inv. 120 deg rotation - cart. axis [1,-1,1]  
+
+ cryst.   s(44) = (     0          1          0      )
+                  (    -1          1          0      )
+                  (     0          1         -1      )
+
+ cart.    s(44) = (  0.0000000  1.0000000  0.0000000 )
+                  (  0.0000000  0.0000000  1.0000000 )
+                  ( -1.0000000  0.0000000  0.0000000 )
+
+
+      isym = 45     inv. 120 deg rotation - cart. axis [1,1,1]   
+
+ cryst.   s(45) = (     0          0          1      )
+                  (     0         -1          1      )
+                  (    -1          0          1      )
+
+ cart.    s(45) = (  0.0000000  0.0000000 -1.0000000 )
+                  ( -1.0000000  0.0000000  0.0000000 )
+                  (  0.0000000 -1.0000000  0.0000000 )
+
+
+      isym = 46     inv. 120 deg rotation - cart. axis [-1,1,-1] 
+
+ cryst.   s(46) = (     1         -1          0      )
+                  (     1          0          0      )
+                  (     1          0         -1      )
+
+ cart.    s(46) = (  0.0000000  0.0000000 -1.0000000 )
+                  (  1.0000000  0.0000000  0.0000000 )
+                  (  0.0000000  1.0000000  0.0000000 )
+
+
+      isym = 47     inv. 120 deg rotation - cart. axis [1,-1,-1] 
+
+ cryst.   s(47) = (     0          0         -1      )
+                  (    -1          0          0      )
+                  (     0         -1          0      )
+
+ cart.    s(47) = (  0.0000000  0.0000000  1.0000000 )
+                  (  1.0000000  0.0000000  0.0000000 )
+                  (  0.0000000 -1.0000000  0.0000000 )
+
+
+      isym = 48     inv. 120 deg rotation - cart. axis [-1,-1,1] 
+
+ cryst.   s(48) = (    -1          1          0      )
+                  (     0          1         -1      )
+                  (     0          1          0      )
+
+ cart.    s(48) = (  0.0000000  0.0000000  1.0000000 )
+                  ( -1.0000000  0.0000000  0.0000000 )
+                  (  0.0000000  1.0000000  0.0000000 )
+
+
+     point group O_h (m-3m) 
+     there are 10 classes
+     the character table:
+
+       E     8C3   3C2   6C4   6C2'  i     8S6   3s_h  6S4   6s_d 
+A_1g   1.00  1.00  1.00  1.00  1.00  1.00  1.00  1.00  1.00  1.00
+A_2g   1.00  1.00  1.00 -1.00 -1.00  1.00  1.00  1.00 -1.00 -1.00
+E_g    2.00 -1.00  2.00  0.00  0.00  2.00 -1.00  2.00  0.00  0.00
+T_1g   3.00  0.00 -1.00  1.00 -1.00  3.00  0.00 -1.00  1.00 -1.00
+T_2g   3.00  0.00 -1.00 -1.00  1.00  3.00  0.00 -1.00 -1.00  1.00
+A_1u   1.00  1.00  1.00  1.00  1.00 -1.00 -1.00 -1.00 -1.00 -1.00
+A_2u   1.00  1.00  1.00 -1.00 -1.00 -1.00 -1.00 -1.00  1.00  1.00
+E_u    2.00 -1.00  2.00  0.00  0.00 -2.00  1.00 -2.00  0.00  0.00
+T_1u   3.00  0.00 -1.00  1.00 -1.00 -3.00  0.00  1.00 -1.00  1.00
+T_2u   3.00  0.00 -1.00 -1.00  1.00 -3.00  0.00  1.00  1.00 -1.00
+
+     the symmetry operations in each class and the name of the first element:
+
+     E        1
+          identity                                               
+     8C3     17   19   20   18   24   21   22   23
+          120 deg rotation - cart. axis [-1,-1,-1]               
+     3C2      2    4    3
+          180 deg rotation - cart. axis [0,0,1]                  
+     6C4      7    8   15   16   12   11
+           90 deg rotation - cart. axis [0,0,-1]                 
+     6C2'     5    6   14   13   10    9
+          180 deg rotation - cart. axis [1,1,0]                  
+     i       25
+          inversion                                              
+     8S6     41   43   44   42   48   45   46   47
+          inv. 120 deg rotation - cart. axis [-1,-1,-1]          
+     3s_h    26   28   27
+          inv. 180 deg rotation - cart. axis [0,0,1]             
+     6S4     31   32   39   40   36   35
+          inv.  90 deg rotation - cart. axis [0,0,-1]            
+     6s_d    29   30   38   37   34   33
+          inv. 180 deg rotation - cart. axis [1,1,0]             
+
+   Cartesian axes
+
+     site n.     atom                  positions (alat units)
+         1        Cr     tau(   1) = (   0.0000000   0.0000000   0.0000000  )
+         2        Ru     tau(   2) = (   0.5000000   0.5000000   0.5000000  )
+         3        Sr     tau(   3) = (   0.2500000   0.2500000   0.2500000  )
+         4        Sr     tau(   4) = (   0.7500000   0.7500000   0.7500000  )
+         5        O      tau(   5) = (   0.2510300   0.0000000   0.0000000  )
+         6        O      tau(   6) = (   0.0000000   0.2510300   0.0000000  )
+         7        O      tau(   7) = (   0.0000000   0.0000000   0.2510300  )
+         8        O      tau(   8) = (  -0.2510300   0.0000000   0.0000000  )
+         9        O      tau(   9) = (   0.0000000  -0.2510300   0.0000000  )
+        10        O      tau(  10) = (   0.0000000   0.0000000  -0.2510300  )
+
+     Fixed atoms
+     site n.  direction
+         1    0   0   0
+         2    0   0   0
+         3    0   0   0
+         4    0   0   0
+         5    1   0   0
+         6    0   1   0
+         7    0   0   1
+         8    1   0   0
+         9    0   1   0
+        10    0   0   1
+
+   Crystallographic axes
+
+     site n.     atom                  positions (cryst. coord.)
+         1        Cr     tau(   1) = (  0.0000000  0.0000000  0.0000000  )
+         2        Ru     tau(   2) = ( -0.5000000  1.5000000 -0.5000000  )
+         3        Sr     tau(   3) = ( -0.2500000  0.7500000 -0.2500000  )
+         4        Sr     tau(   4) = ( -0.7500000  2.2500000 -0.7500000  )
+         5        O      tau(   5) = ( -0.2510300  0.2510300 -0.2510300  )
+         6        O      tau(   6) = ( -0.2510300  0.2510300  0.2510300  )
+         7        O      tau(   7) = (  0.2510300  0.2510300 -0.2510300  )
+         8        O      tau(   8) = (  0.2510300 -0.2510300  0.2510300  )
+         9        O      tau(   9) = (  0.2510300 -0.2510300 -0.2510300  )
+        10        O      tau(  10) = ( -0.2510300 -0.2510300  0.2510300  )
+
+     number of k points=    29  Gaussian smearing, width (Ry)=  0.0050
+                       cart. coord. in units 2pi/alat
+        k(    1) = (   0.0000000   0.0000000   0.0000000), wk =   0.0019531
+        k(    2) = (  -0.1250000   0.1250000  -0.1250000), wk =   0.0156250
+        k(    3) = (  -0.2500000   0.2500000  -0.2500000), wk =   0.0156250
+        k(    4) = (  -0.3750000   0.3750000  -0.3750000), wk =   0.0156250
+        k(    5) = (   0.5000000  -0.5000000   0.5000000), wk =   0.0078125
+        k(    6) = (   0.0000000   0.2500000   0.0000000), wk =   0.0117188
+        k(    7) = (  -0.1250000   0.3750000  -0.1250000), wk =   0.0468750
+        k(    8) = (  -0.2500000   0.5000000  -0.2500000), wk =   0.0468750
+        k(    9) = (   0.6250000  -0.3750000   0.6250000), wk =   0.0468750
+        k(   10) = (   0.5000000  -0.2500000   0.5000000), wk =   0.0468750
+        k(   11) = (   0.3750000  -0.1250000   0.3750000), wk =   0.0468750
+        k(   12) = (   0.2500000   0.0000000   0.2500000), wk =   0.0234375
+        k(   13) = (   0.0000000   0.5000000   0.0000000), wk =   0.0117188
+        k(   14) = (  -0.1250000   0.6250000  -0.1250000), wk =   0.0468750
+        k(   15) = (   0.7500000  -0.2500000   0.7500000), wk =   0.0468750
+        k(   16) = (   0.6250000  -0.1250000   0.6250000), wk =   0.0468750
+        k(   17) = (   0.5000000   0.0000000   0.5000000), wk =   0.0234375
+        k(   18) = (   0.0000000   0.7500000   0.0000000), wk =   0.0117188
+        k(   19) = (   0.8750000  -0.1250000   0.8750000), wk =   0.0468750
+        k(   20) = (   0.7500000   0.0000000   0.7500000), wk =   0.0234375
+        k(   21) = (   0.0000000  -1.0000000   0.0000000), wk =   0.0058594
+        k(   22) = (  -0.2500000   0.5000000   0.0000000), wk =   0.0468750
+        k(   23) = (   0.6250000  -0.3750000   0.8750000), wk =   0.0937500
+        k(   24) = (   0.5000000  -0.2500000   0.7500000), wk =   0.0468750
+        k(   25) = (   0.7500000  -0.2500000   1.0000000), wk =   0.0468750
+        k(   26) = (   0.6250000  -0.1250000   0.8750000), wk =   0.0937500
+        k(   27) = (   0.5000000   0.0000000   0.7500000), wk =   0.0468750
+        k(   28) = (  -0.2500000  -1.0000000   0.0000000), wk =   0.0234375
+        k(   29) = (  -0.5000000  -1.0000000   0.0000000), wk =   0.0117188
+
+                       cryst. coord.
+        k(    1) = (   0.0000000   0.0000000   0.0000000), wk =   0.0019531
+        k(    2) = (   0.0000000   0.0000000   0.1250000), wk =   0.0156250
+        k(    3) = (   0.0000000   0.0000000   0.2500000), wk =   0.0156250
+        k(    4) = (   0.0000000   0.0000000   0.3750000), wk =   0.0156250
+        k(    5) = (   0.0000000   0.0000000  -0.5000000), wk =   0.0078125
+        k(    6) = (   0.0000000   0.1250000   0.1250000), wk =   0.0117188
+        k(    7) = (   0.0000000   0.1250000   0.2500000), wk =   0.0468750
+        k(    8) = (   0.0000000   0.1250000   0.3750000), wk =   0.0468750
+        k(    9) = (   0.0000000   0.1250000  -0.5000000), wk =   0.0468750
+        k(   10) = (   0.0000000   0.1250000  -0.3750000), wk =   0.0468750
+        k(   11) = (   0.0000000   0.1250000  -0.2500000), wk =   0.0468750
+        k(   12) = (   0.0000000   0.1250000  -0.1250000), wk =   0.0234375
+        k(   13) = (   0.0000000   0.2500000   0.2500000), wk =   0.0117188
+        k(   14) = (   0.0000000   0.2500000   0.3750000), wk =   0.0468750
+        k(   15) = (   0.0000000   0.2500000  -0.5000000), wk =   0.0468750
+        k(   16) = (   0.0000000   0.2500000  -0.3750000), wk =   0.0468750
+        k(   17) = (   0.0000000   0.2500000  -0.2500000), wk =   0.0234375
+        k(   18) = (   0.0000000   0.3750000   0.3750000), wk =   0.0117188
+        k(   19) = (   0.0000000   0.3750000  -0.5000000), wk =   0.0468750
+        k(   20) = (   0.0000000   0.3750000  -0.3750000), wk =   0.0234375
+        k(   21) = (   0.0000000  -0.5000000  -0.5000000), wk =   0.0058594
+        k(   22) = (   0.1250000   0.2500000   0.3750000), wk =   0.0468750
+        k(   23) = (   0.1250000   0.2500000  -0.5000000), wk =   0.0937500
+        k(   24) = (   0.1250000   0.2500000  -0.3750000), wk =   0.0468750
+        k(   25) = (   0.1250000   0.3750000  -0.5000000), wk =   0.0468750
+        k(   26) = (   0.1250000   0.3750000  -0.3750000), wk =   0.0937500
+        k(   27) = (   0.1250000   0.3750000  -0.2500000), wk =   0.0468750
+        k(   28) = (   0.1250000  -0.5000000  -0.3750000), wk =   0.0234375
+        k(   29) = (   0.2500000  -0.5000000  -0.2500000), wk =   0.0117188
+
+     Dense  grid:   145367 G-vectors     FFT dimensions: (  75,  75,  75)
+
+     Smooth grid:    51253 G-vectors     FFT dimensions: (  54,  54,  54)
+
+     Dynamical RAM for                 wfc:       2.54 MB
+
+     Dynamical RAM for     wfc (w. buffer):      76.29 MB
+
+     Dynamical RAM for             U proj.:       0.49 MB
+
+     Dynamical RAM for  U proj. (w. buff.):      14.67 MB
+
+     Dynamical RAM for           str. fact:       4.44 MB
+
+     Dynamical RAM for           local pot:       0.00 MB
+
+     Dynamical RAM for          nlocal pot:       5.87 MB
+
+     Dynamical RAM for                qrad:       7.03 MB
+
+     Dynamical RAM for          rho,v,vnew:      16.44 MB
+
+     Dynamical RAM for               rhoin:       5.48 MB
+
+     Dynamical RAM for            rho*nmix:      35.49 MB
+
+     Dynamical RAM for           G-vectors:       4.35 MB
+
+     Dynamical RAM for          h,s,v(r/c):       0.50 MB
+
+     Dynamical RAM for          <psi|beta>:       0.10 MB
+
+     Dynamical RAM for                 psi:       5.09 MB
+
+     Dynamical RAM for                hpsi:       5.09 MB
+
+     Dynamical RAM for                spsi:       5.09 MB
+
+     Dynamical RAM for      wfcinit/wfcrot:       5.15 MB
+
+     Dynamical RAM for           addusdens:     108.13 MB
+
+     Dynamical RAM for          addusforce:     113.17 MB
+
+     Dynamical RAM for         addusstress:     112.84 MB
+
+     Estimated static dynamical RAM per process >     149.90 MB
+
+     Estimated max dynamical RAM per process >     298.56 MB
+
+     Estimated total dynamical RAM >       1.10 GB
+
+     Check: negative core charge=   -0.000002
+     Generating pointlists ...
+     new r_m :   0.1035 (alat units)  1.5366 (a.u.) for type    1
+     new r_m :   0.1027 (alat units)  1.5240 (a.u.) for type    2
+     new r_m :   0.1458 (alat units)  2.1641 (a.u.) for type    3
+     new r_m :   0.1027 (alat units)  1.5240 (a.u.) for type    4
+
+     Initial potential from superposition of free atoms
+
+     starting charge      85.9834, renormalised to      86.0000
+
+     HUBBARD ENERGY =    0.1323  (Ry)
+
+     STARTING HUBBARD OCCUPATIONS:
+
+     =================== HUBBARD OCCUPATIONS ===================
+     ------------------------ ATOM    1 ------------------------
+     Tr[ns(  1)] (up, down, total) =   4.00000  0.00000  4.00000
+     Atomic magnetic moment for atom   1 =   4.00000
+     SPIN  1
+     eigenvalues:
+       0.800  0.800  0.800  0.800  0.800
+     eigenvectors (columns):
+       1.000  0.000  0.000  0.000  0.000
+       0.000  1.000  0.000  0.000  0.000
+       0.000  0.000  1.000  0.000  0.000
+       0.000  0.000  0.000  1.000  0.000
+       0.000  0.000  0.000  0.000  1.000
+     occupation matrix ns (before diag.):
+       0.800  0.000  0.000  0.000  0.000
+       0.000  0.800  0.000  0.000  0.000
+       0.000  0.000  0.800  0.000  0.000
+       0.000  0.000  0.000  0.800  0.000
+       0.000  0.000  0.000  0.000  0.800
+     SPIN  2
+     eigenvalues:
+       0.000  0.000  0.000  0.000  0.000
+     eigenvectors (columns):
+       1.000  0.000  0.000  0.000  0.000
+       0.000  1.000  0.000  0.000  0.000
+       0.000  0.000  1.000  0.000  0.000
+       0.000  0.000  0.000  1.000  0.000
+       0.000  0.000  0.000  0.000  1.000
+     occupation matrix ns (before diag.):
+       0.000  0.000  0.000  0.000  0.000
+       0.000  0.000  0.000  0.000  0.000
+       0.000  0.000  0.000  0.000  0.000
+       0.000  0.000  0.000  0.000  0.000
+       0.000  0.000  0.000  0.000  0.000
+     ------------------------ ATOM    2 ------------------------
+     Tr[ns(  2)] (up, down, total) =   5.00000  1.00000  6.00000
+     Atomic magnetic moment for atom   2 =   4.00000
+     SPIN  1
+     eigenvalues:
+       1.000  1.000  1.000  1.000  1.000
+     eigenvectors (columns):
+       1.000  0.000  0.000  0.000  0.000
+       0.000  1.000  0.000  0.000  0.000
+       0.000  0.000  1.000  0.000  0.000
+       0.000  0.000  0.000  1.000  0.000
+       0.000  0.000  0.000  0.000  1.000
+     occupation matrix ns (before diag.):
+       1.000  0.000  0.000  0.000  0.000
+       0.000  1.000  0.000  0.000  0.000
+       0.000  0.000  1.000  0.000  0.000
+       0.000  0.000  0.000  1.000  0.000
+       0.000  0.000  0.000  0.000  1.000
+     SPIN  2
+     eigenvalues:
+       0.200  0.200  0.200  0.200  0.200
+     eigenvectors (columns):
+       1.000  0.000  0.000  0.000  0.000
+       0.000  1.000  0.000  0.000  0.000
+       0.000  0.000  1.000  0.000  0.000
+       0.000  0.000  0.000  1.000  0.000
+       0.000  0.000  0.000  0.000  1.000
+     occupation matrix ns (before diag.):
+       0.200  0.000  0.000  0.000  0.000
+       0.000  0.200  0.000  0.000  0.000
+       0.000  0.000  0.200  0.000  0.000
+       0.000  0.000  0.000  0.200  0.000
+       0.000  0.000  0.000  0.000  0.200
+
+     Number of occupied Hubbard levels =   10.0000
+
+     Atomic wfc used for Hubbard projectors are orthogonalized
+
+     Starting wfcs are   60 randomized atomic wfcs
+     Checking if some PAW data can be deallocated... 
+       PAW data deallocated on    3 nodes for type:  1
+       PAW data deallocated on    3 nodes for type:  2
+       PAW data deallocated on    2 nodes for type:  3
+       PAW data deallocated on    1 nodes for type:  4
+
+     total cpu time spent up to now is        6.7 secs
+
+     Self-consistent Calculation
+
+     iteration #  1     ecut=    60.00 Ry     beta= 0.30
+     Davidson diagonalization with overlap
+
+---- Real-time Memory Report at c_bands before calling an iterative solver
+           193 MiB given to the printing process from OS
+             0 MiB allocation reported by mallinfo(arena+hblkhd)
+         10298 MiB available memory on the node where the printing process lives
+------------------
+     ethr =  1.00E-02,  avg # of iterations =  5.6
+
+     =================== HUBBARD OCCUPATIONS ===================
+     ------------------------ ATOM    1 ------------------------
+     Tr[ns(  1)] (up, down, total) =   3.66209  0.31018  3.97226
+     Atomic magnetic moment for atom   1 =   3.35191
+     SPIN  1
+     eigenvalues:
+       0.390  0.390  0.961  0.961  0.961
+     eigenvectors (columns):
+      -0.475  0.880 -0.000  0.000  0.000
+      -0.000  0.000  0.302  0.781 -0.546
+      -0.000 -0.000  0.470  0.376  0.799
+       0.880  0.475  0.000  0.000 -0.000
+       0.000 -0.000 -0.829  0.498  0.253
+     occupation matrix ns (before diag.):
+       0.390 -0.000 -0.000  0.000  0.000
+      -0.000  0.961 -0.000  0.000  0.000
+      -0.000 -0.000  0.961  0.000  0.000
+       0.000  0.000  0.000  0.390 -0.000
+       0.000  0.000  0.000 -0.000  0.961
+     SPIN  2
+     eigenvalues:
+       0.038  0.038  0.038  0.098  0.098
+     eigenvectors (columns):
+      -0.000 -0.000 -0.000  0.692 -0.722
+      -0.320  0.748 -0.581 -0.000 -0.000
+      -0.473  0.406  0.782 -0.000 -0.000
+       0.000  0.000  0.000 -0.722 -0.692
+       0.821  0.525  0.223  0.000  0.000
+     occupation matrix ns (before diag.):
+       0.098 -0.000 -0.000  0.000  0.000
+      -0.000  0.038 -0.000  0.000  0.000
+      -0.000 -0.000  0.038  0.000  0.000
+       0.000  0.000  0.000  0.098 -0.000
+       0.000  0.000  0.000 -0.000  0.038
+     ------------------------ ATOM    2 ------------------------
+     Tr[ns(  2)] (up, down, total) =   3.72558  0.83275  4.55833
+     Atomic magnetic moment for atom   2 =   2.89282
+     SPIN  1
+     eigenvalues:
+       0.420  0.420  0.962  0.962  0.962
+     eigenvectors (columns):
+      -0.628  0.778 -0.000  0.000  0.000
+      -0.000 -0.000  0.293  0.686 -0.666
+      -0.000 -0.000  0.482  0.495  0.723
+       0.778  0.628  0.000 -0.000 -0.000
+       0.000  0.000 -0.826  0.533  0.185
+     occupation matrix ns (before diag.):
+       0.420 -0.000 -0.000  0.000  0.000
+      -0.000  0.962 -0.000  0.000  0.000
+      -0.000 -0.000  0.962  0.000  0.000
+       0.000  0.000  0.000  0.420 -0.000
+       0.000  0.000  0.000 -0.000  0.962
+     SPIN  2
+     eigenvalues:
+       0.121  0.121  0.121  0.234  0.234
+     eigenvectors (columns):
+      -0.000 -0.000 -0.000  0.754 -0.656
+      -0.288  0.784 -0.549 -0.000 -0.000
+      -0.461  0.389  0.798 -0.000 -0.000
+       0.000 -0.000  0.000 -0.656 -0.754
+       0.839  0.483  0.249  0.000  0.000
+     occupation matrix ns (before diag.):
+       0.234 -0.000 -0.000  0.000  0.000
+      -0.000  0.121 -0.000  0.000  0.000
+      -0.000 -0.000  0.121  0.000  0.000
+       0.000  0.000  0.000  0.234 -0.000
+       0.000  0.000  0.000 -0.000  0.121
+
+     Number of occupied Hubbard levels =    8.5306
+
+     HUBBARD ENERGY =    0.1668  (Ry)
+
+     total cpu time spent up to now is       17.9 secs
+
+     total energy              =   -1449.63609602 Ry
+     estimated scf accuracy    <       3.91239575 Ry
+
+     total magnetization       =     6.00 Bohr mag/cell
+     absolute magnetization    =     6.85 Bohr mag/cell
+
+     iteration #  2     ecut=    60.00 Ry     beta= 0.30
+     Davidson diagonalization with overlap
+
+---- Real-time Memory Report at c_bands before calling an iterative solver
+           342 MiB given to the printing process from OS
+             0 MiB allocation reported by mallinfo(arena+hblkhd)
+          9801 MiB available memory on the node where the printing process lives
+------------------
+     ethr =  4.55E-03,  avg # of iterations =  2.0
+
+     =================== HUBBARD OCCUPATIONS ===================
+     ------------------------ ATOM    1 ------------------------
+     Tr[ns(  1)] (up, down, total) =   3.68095  0.42725  4.10820
+     Atomic magnetic moment for atom   1 =   3.25369
+     SPIN  1
+     eigenvalues:
+       0.383  0.383  0.972  0.972  0.972
+     eigenvectors (columns):
+      -0.468  0.883 -0.000  0.000  0.000
+      -0.000  0.000  0.305  0.745 -0.593
+      -0.000 -0.000  0.477  0.420  0.772
+       0.883  0.468  0.000  0.000 -0.000
+       0.000 -0.000 -0.825  0.518  0.227
+     occupation matrix ns (before diag.):
+       0.383 -0.000 -0.000  0.000  0.000
+      -0.000  0.972 -0.000  0.000  0.000
+      -0.000 -0.000  0.972  0.000  0.000
+       0.000  0.000  0.000  0.383 -0.000
+       0.000  0.000  0.000 -0.000  0.972
+     SPIN  2
+     eigenvalues:
+       0.060  0.060  0.060  0.124  0.124
+     eigenvectors (columns):
+      -0.000 -0.000 -0.000  0.609 -0.793
+      -0.297  0.640 -0.709 -0.000 -0.000
+      -0.497  0.530  0.687 -0.000 -0.000
+       0.000  0.000  0.000 -0.793 -0.609
+       0.815  0.557  0.160  0.000  0.000
+     occupation matrix ns (before diag.):
+       0.124 -0.000 -0.000  0.000  0.000
+      -0.000  0.060 -0.000  0.000  0.000
+      -0.000 -0.000  0.060  0.000  0.000
+       0.000  0.000  0.000  0.124 -0.000
+       0.000  0.000  0.000 -0.000  0.060
+     ------------------------ ATOM    2 ------------------------
+     Tr[ns(  2)] (up, down, total) =   4.33297  2.31930  6.65227
+     Atomic magnetic moment for atom   2 =   2.01367
+     SPIN  1
+     eigenvalues:
+       0.674  0.674  0.995  0.995  0.995
+     eigenvectors (columns):
+      -0.391  0.920 -0.000  0.000  0.000
+      -0.000  0.000  0.286  0.734 -0.616
+      -0.000 -0.000  0.468  0.454  0.758
+       0.920  0.391  0.000  0.000 -0.000
+       0.000 -0.000 -0.836  0.505  0.214
+     occupation matrix ns (before diag.):
+       0.674 -0.000 -0.000  0.000  0.000
+      -0.000  0.995 -0.000  0.000  0.000
+      -0.000 -0.000  0.995  0.000  0.000
+       0.000  0.000  0.000  0.674 -0.000
+       0.000  0.000  0.000 -0.000  0.995
+     SPIN  2
+     eigenvalues:
+       0.463  0.463  0.463  0.465  0.465
+     eigenvectors (columns):
+      -0.000 -0.000 -0.000  0.466 -0.885
+      -0.302  0.659 -0.688 -0.000  0.000
+      -0.488  0.513  0.706 -0.000 -0.000
+       0.000  0.000  0.000 -0.885 -0.466
+       0.819  0.549  0.167  0.000 -0.000
+     occupation matrix ns (before diag.):
+       0.465 -0.000 -0.000  0.000  0.000
+      -0.000  0.463 -0.000  0.000  0.000
+      -0.000 -0.000  0.463  0.000  0.000
+       0.000  0.000  0.000  0.465 -0.000
+       0.000  0.000  0.000 -0.000  0.463
+
+     Number of occupied Hubbard levels =   10.7605
+
+     HUBBARD ENERGY =    0.1798  (Ry)
+
+     total cpu time spent up to now is       28.3 secs
+
+     total energy              =   -1450.41578103 Ry
+     estimated scf accuracy    <       0.97729640 Ry
+
+     total magnetization       =     5.99 Bohr mag/cell
+     absolute magnetization    =     6.60 Bohr mag/cell
+
+     iteration #  3     ecut=    60.00 Ry     beta= 0.30
+     Davidson diagonalization with overlap
+
+---- Real-time Memory Report at c_bands before calling an iterative solver
+           343 MiB given to the printing process from OS
+             0 MiB allocation reported by mallinfo(arena+hblkhd)
+          9779 MiB available memory on the node where the printing process lives
+------------------
+     ethr =  1.14E-03,  avg # of iterations =  2.5
+
+     =================== HUBBARD OCCUPATIONS ===================
+     ------------------------ ATOM    1 ------------------------
+     Tr[ns(  1)] (up, down, total) =   3.75823  0.51474  4.27297
+     Atomic magnetic moment for atom   1 =   3.24349
+     SPIN  1
+     eigenvalues:
+       0.384  0.384  0.996  0.996  0.996
+     eigenvectors (columns):
+      -0.701  0.713 -0.000  0.000  0.000
+      -0.000 -0.000  0.296  0.688 -0.662
+      -0.000 -0.000  0.487  0.488  0.725
+       0.713  0.701  0.000  0.000 -0.000
+       0.000  0.000 -0.822  0.537  0.190
+     occupation matrix ns (before diag.):
+       0.384 -0.000 -0.000  0.000  0.000
+      -0.000  0.996 -0.000  0.000  0.000
+      -0.000 -0.000  0.996  0.000  0.000
+       0.000  0.000  0.000  0.384 -0.000
+       0.000  0.000  0.000 -0.000  0.996
+     SPIN  2
+     eigenvalues:
+       0.071  0.071  0.071  0.151  0.151
+     eigenvectors (columns):
+      -0.000  0.000  0.000  0.880 -0.474
+      -0.312 -0.698  0.645 -0.000 -0.000
+      -0.497 -0.458 -0.737 -0.000 -0.000
+       0.000 -0.000 -0.000 -0.474 -0.880
+       0.809 -0.551 -0.204  0.000  0.000
+     occupation matrix ns (before diag.):
+       0.151 -0.000 -0.000  0.000  0.000
+      -0.000  0.071 -0.000  0.000  0.000
+      -0.000 -0.000  0.071  0.000  0.000
+       0.000  0.000  0.000  0.151 -0.000
+       0.000  0.000  0.000 -0.000  0.071
+     ------------------------ ATOM    2 ------------------------
+     Tr[ns(  2)] (up, down, total) =   4.00871  1.62076  5.62947
+     Atomic magnetic moment for atom   2 =   2.38795
+     SPIN  1
+     eigenvalues:
+       0.518  0.518  0.991  0.991  0.991
+     eigenvectors (columns):
+      -0.624  0.782 -0.000  0.000  0.000
+      -0.000 -0.000  0.282  0.569 -0.772
+      -0.000 -0.000  0.492  0.605  0.626
+       0.782  0.624  0.000 -0.000 -0.000
+       0.000  0.000 -0.824  0.556  0.110
+     occupation matrix ns (before diag.):
+       0.518 -0.000 -0.000  0.000  0.000
+      -0.000  0.991 -0.000  0.000  0.000
+      -0.000 -0.000  0.991  0.000  0.000
+       0.000  0.000  0.000  0.518 -0.000
+       0.000  0.000  0.000 -0.000  0.991
+     SPIN  2
+     eigenvalues:
+       0.292  0.292  0.292  0.373  0.373
+     eigenvectors (columns):
+      -0.000 -0.000 -0.000  0.431 -0.902
+      -0.316  0.709 -0.631 -0.000  0.000
+      -0.518  0.428  0.740 -0.000 -0.000
+       0.000  0.000  0.000 -0.902 -0.431
+       0.795  0.561  0.232  0.000 -0.000
+     occupation matrix ns (before diag.):
+       0.373 -0.000 -0.000  0.000  0.000
+      -0.000  0.292 -0.000  0.000  0.000
+      -0.000 -0.000  0.292  0.000  0.000
+       0.000  0.000  0.000  0.373 -0.000
+       0.000  0.000  0.000 -0.000  0.292
+
+     Number of occupied Hubbard levels =    9.9024
+
+     HUBBARD ENERGY =    0.1862  (Ry)
+
+     total cpu time spent up to now is       38.0 secs
+
+     total energy              =   -1450.64990658 Ry
+     estimated scf accuracy    <       0.32064116 Ry
+
+     total magnetization       =     6.00 Bohr mag/cell
+     absolute magnetization    =     6.68 Bohr mag/cell
+
+     iteration #  4     ecut=    60.00 Ry     beta= 0.30
+     Davidson diagonalization with overlap
+
+---- Real-time Memory Report at c_bands before calling an iterative solver
+           345 MiB given to the printing process from OS
+             0 MiB allocation reported by mallinfo(arena+hblkhd)
+          9778 MiB available memory on the node where the printing process lives
+------------------
+     ethr =  3.73E-04,  avg # of iterations =  4.8
+
+     =================== HUBBARD OCCUPATIONS ===================
+     ------------------------ ATOM    1 ------------------------
+     Tr[ns(  1)] (up, down, total) =   3.61828  0.52272  4.14100
+     Atomic magnetic moment for atom   1 =   3.09556
+     SPIN  1
+     eigenvalues:
+       0.314  0.314  0.996  0.996  0.996
+     eigenvectors (columns):
+      -0.639  0.769 -0.000  0.000  0.000
+      -0.000 -0.000  0.320  0.726 -0.609
+      -0.000 -0.000  0.504  0.414  0.758
+       0.769  0.639  0.000 -0.000 -0.000
+       0.000  0.000 -0.802  0.550  0.234
+     occupation matrix ns (before diag.):
+       0.314 -0.000 -0.000  0.000  0.000
+      -0.000  0.996 -0.000  0.000  0.000
+      -0.000 -0.000  0.996  0.000  0.000
+       0.000  0.000  0.000  0.314 -0.000
+       0.000  0.000  0.000 -0.000  0.996
+     SPIN  2
+     eigenvalues:
+       0.071  0.071  0.071  0.155  0.155
+     eigenvectors (columns):
+      -0.000 -0.000 -0.000  0.356 -0.935
+      -0.297  0.646 -0.703 -0.000  0.000
+      -0.507  0.517  0.689 -0.000 -0.000
+       0.000  0.000  0.000 -0.935 -0.356
+       0.809  0.562  0.174  0.000 -0.000
+     occupation matrix ns (before diag.):
+       0.155 -0.000 -0.000  0.000  0.000
+      -0.000  0.071 -0.000  0.000  0.000
+      -0.000 -0.000  0.071  0.000  0.000
+       0.000  0.000  0.000  0.155 -0.000
+       0.000  0.000  0.000 -0.000  0.071
+     ------------------------ ATOM    2 ------------------------
+     Tr[ns(  2)] (up, down, total) =   4.07299  1.94168  6.01467
+     Atomic magnetic moment for atom   2 =   2.13131
+     SPIN  1
+     eigenvalues:
+       0.543  0.543  0.995  0.995  0.995
+     eigenvectors (columns):
+      -0.405  0.914 -0.000  0.000  0.000
+      -0.000  0.000  0.297  0.749 -0.592
+      -0.000 -0.000  0.477  0.421  0.771
+       0.914  0.405  0.000  0.000 -0.000
+       0.000 -0.000 -0.827  0.512  0.232
+     occupation matrix ns (before diag.):
+       0.543 -0.000 -0.000  0.000  0.000
+      -0.000  0.995 -0.000  0.000  0.000
+      -0.000 -0.000  0.995  0.000  0.000
+       0.000  0.000  0.000  0.543 -0.000
+       0.000  0.000  0.000 -0.000  0.995
+     SPIN  2
+     eigenvalues:
+       0.368  0.368  0.368  0.419  0.419
+     eigenvectors (columns):
+      -0.000 -0.000 -0.000  0.477 -0.879
+      -0.293  0.641 -0.710 -0.000  0.000
+      -0.503  0.528  0.684 -0.000 -0.000
+       0.000  0.000  0.000 -0.879 -0.477
+       0.813  0.558  0.167  0.000 -0.000
+     occupation matrix ns (before diag.):
+       0.419 -0.000 -0.000  0.000  0.000
+      -0.000  0.368 -0.000  0.000  0.000
+      -0.000 -0.000  0.368  0.000  0.000
+       0.000  0.000  0.000  0.419 -0.000
+       0.000  0.000  0.000 -0.000  0.368
+
+     Number of occupied Hubbard levels =   10.1557
+
+     HUBBARD ENERGY =    0.1931  (Ry)
+
+     total cpu time spent up to now is       48.4 secs
+
+     total energy              =   -1450.76939332 Ry
+     estimated scf accuracy    <       0.14250554 Ry
+
+     total magnetization       =     6.00 Bohr mag/cell
+     absolute magnetization    =     6.45 Bohr mag/cell
+
+     iteration #  5     ecut=    60.00 Ry     beta= 0.30
+     Davidson diagonalization with overlap
+
+---- Real-time Memory Report at c_bands before calling an iterative solver
+           347 MiB given to the printing process from OS
+             0 MiB allocation reported by mallinfo(arena+hblkhd)
+          9833 MiB available memory on the node where the printing process lives
+------------------
+     ethr =  1.66E-04,  avg # of iterations =  6.1
+
+     =================== HUBBARD OCCUPATIONS ===================
+     ------------------------ ATOM    1 ------------------------
+     Tr[ns(  1)] (up, down, total) =   3.58458  0.64505  4.22963
+     Atomic magnetic moment for atom   1 =   2.93953
+     SPIN  1
+     eigenvalues:
+       0.298  0.298  0.996  0.996  0.996
+     eigenvectors (columns):
+      -0.612  0.791 -0.000 -0.000  0.000
+      -0.000 -0.000  0.300 -0.731 -0.613
+      -0.000 -0.000  0.472 -0.445  0.761
+       0.791  0.612  0.000 -0.000 -0.000
+       0.000  0.000 -0.829 -0.518  0.212
+     occupation matrix ns (before diag.):
+       0.298 -0.000 -0.000  0.000  0.000
+      -0.000  0.996 -0.000  0.000  0.000
+      -0.000 -0.000  0.996  0.000  0.000
+       0.000  0.000  0.000  0.298 -0.000
+       0.000  0.000  0.000 -0.000  0.996
+     SPIN  2
+     eigenvalues:
+       0.088  0.088  0.088  0.191  0.191
+     eigenvectors (columns):
+      -0.000 -0.000 -0.000  0.822 -0.569
+      -0.275  0.606 -0.746 -0.000 -0.000
+      -0.472  0.591  0.654 -0.000 -0.000
+       0.000  0.000  0.000 -0.569 -0.822
+       0.838  0.532  0.123  0.000  0.000
+     occupation matrix ns (before diag.):
+       0.191 -0.000 -0.000  0.000  0.000
+      -0.000  0.088 -0.000  0.000  0.000
+      -0.000 -0.000  0.088  0.000  0.000
+       0.000  0.000  0.000  0.191 -0.000
+       0.000  0.000  0.000 -0.000  0.088
+     ------------------------ ATOM    2 ------------------------
+     Tr[ns(  2)] (up, down, total) =   4.00528  2.03899  6.04427
+     Atomic magnetic moment for atom   2 =   1.96629
+     SPIN  1
+     eigenvalues:
+       0.510  0.510  0.995  0.995  0.995
+     eigenvectors (columns):
+      -0.663  0.749 -0.000  0.000  0.000
+      -0.000 -0.000  0.298  0.667 -0.683
+      -0.000 -0.000  0.485  0.510  0.710
+       0.749  0.663  0.000 -0.000 -0.000
+       0.000  0.000 -0.822  0.543  0.172
+     occupation matrix ns (before diag.):
+       0.510 -0.000 -0.000  0.000  0.000
+      -0.000  0.995 -0.000  0.000  0.000
+      -0.000 -0.000  0.995  0.000  0.000
+       0.000  0.000  0.000  0.510 -0.000
+       0.000  0.000  0.000 -0.000  0.995
+     SPIN  2
+     eigenvalues:
+       0.393  0.393  0.393  0.430  0.430
+     eigenvectors (columns):
+      -0.000 -0.000 -0.000  0.679 -0.735
+      -0.308  0.648 -0.697 -0.000 -0.000
+      -0.510  0.506  0.696 -0.000 -0.000
+       0.000  0.000  0.000 -0.735 -0.679
+       0.803  0.570  0.175  0.000  0.000
+     occupation matrix ns (before diag.):
+       0.430 -0.000 -0.000  0.000  0.000
+      -0.000  0.393 -0.000  0.000  0.000
+      -0.000 -0.000  0.393  0.000  0.000
+       0.000  0.000  0.000  0.430 -0.000
+       0.000  0.000  0.000 -0.000  0.393
+
+     Number of occupied Hubbard levels =   10.2739
+
+     HUBBARD ENERGY =    0.1971  (Ry)
+
+     total cpu time spent up to now is       60.0 secs
+
+     total energy              =   -1450.78869413 Ry
+     estimated scf accuracy    <       0.01380994 Ry
+
+     total magnetization       =     5.99 Bohr mag/cell
+     absolute magnetization    =     6.25 Bohr mag/cell
+
+     iteration #  6     ecut=    60.00 Ry     beta= 0.30
+     Davidson diagonalization with overlap
+
+---- Real-time Memory Report at c_bands before calling an iterative solver
+           348 MiB given to the printing process from OS
+             0 MiB allocation reported by mallinfo(arena+hblkhd)
+          9773 MiB available memory on the node where the printing process lives
+------------------
+     c_bands:  1 eigenvalues not converged
+     c_bands:  1 eigenvalues not converged
+     ethr =  1.61E-05,  avg # of iterations =  9.0
+
+     =================== HUBBARD OCCUPATIONS ===================
+     ------------------------ ATOM    1 ------------------------
+     Tr[ns(  1)] (up, down, total) =   3.55030  0.66136  4.21166
+     Atomic magnetic moment for atom   1 =   2.88893
+     SPIN  1
+     eigenvalues:
+       0.281  0.281  0.996  0.996  0.996
+     eigenvectors (columns):
+      -0.706  0.709 -0.000 -0.000  0.000
+      -0.000 -0.000  0.306 -0.777 -0.550
+      -0.000 -0.000  0.478 -0.373  0.795
+       0.709  0.706  0.000 -0.000 -0.000
+       0.000  0.000 -0.823 -0.506  0.257
+     occupation matrix ns (before diag.):
+       0.281 -0.000 -0.000  0.000  0.000
+      -0.000  0.996 -0.000  0.000  0.000
+      -0.000 -0.000  0.996  0.000  0.000
+       0.000  0.000  0.000  0.281 -0.000
+       0.000  0.000  0.000 -0.000  0.996
+     SPIN  2
+     eigenvalues:
+       0.089  0.089  0.089  0.197  0.197
+     eigenvectors (columns):
+      -0.000 -0.000 -0.000  0.682 -0.731
+      -0.304  0.678 -0.669 -0.000 -0.000
+      -0.503  0.482  0.717 -0.000 -0.000
+       0.000  0.000  0.000 -0.731 -0.682
+       0.809  0.554  0.195  0.000  0.000
+     occupation matrix ns (before diag.):
+       0.197 -0.000 -0.000  0.000  0.000
+      -0.000  0.089 -0.000  0.000  0.000
+      -0.000 -0.000  0.089  0.000  0.000
+       0.000  0.000  0.000  0.197 -0.000
+       0.000  0.000  0.000 -0.000  0.089
+     ------------------------ ATOM    2 ------------------------
+     Tr[ns(  2)] (up, down, total) =   3.96626  2.01346  5.97972
+     Atomic magnetic moment for atom   2 =   1.95280
+     SPIN  1
+     eigenvalues:
+       0.491  0.491  0.995  0.995  0.995
+     eigenvectors (columns):
+      -0.409  0.913 -0.000 -0.000  0.000
+      -0.000  0.000  0.313 -0.719 -0.621
+      -0.000 -0.000  0.499 -0.431  0.752
+       0.913  0.409  0.000  0.000 -0.000
+       0.000 -0.000 -0.808 -0.545  0.223
+     occupation matrix ns (before diag.):
+       0.491 -0.000 -0.000  0.000  0.000
+      -0.000  0.995 -0.000  0.000  0.000
+      -0.000 -0.000  0.995  0.000  0.000
+       0.000  0.000  0.000  0.491 -0.000
+       0.000  0.000  0.000 -0.000  0.995
+     SPIN  2
+     eigenvalues:
+       0.387  0.387  0.387  0.427  0.427
+     eigenvectors (columns):
+      -0.000 -0.000 -0.000  0.810 -0.586
+      -0.284  0.702 -0.653 -0.000 -0.000
+      -0.485  0.482  0.730 -0.000 -0.000
+       0.000 -0.000  0.000 -0.586 -0.810
+       0.827  0.524  0.204  0.000  0.000
+     occupation matrix ns (before diag.):
+       0.427 -0.000 -0.000  0.000  0.000
+      -0.000  0.387 -0.000  0.000  0.000
+      -0.000 -0.000  0.387  0.000  0.000
+       0.000  0.000  0.000  0.427 -0.000
+       0.000  0.000  0.000 -0.000  0.387
+
+     Number of occupied Hubbard levels =   10.1914
+
+     HUBBARD ENERGY =    0.2025  (Ry)
+
+     total cpu time spent up to now is       73.1 secs
+
+     total energy              =   -1450.79373750 Ry
+     estimated scf accuracy    <       0.00297139 Ry
+
+     total magnetization       =     5.99 Bohr mag/cell
+     absolute magnetization    =     6.18 Bohr mag/cell
+
+     iteration #  7     ecut=    60.00 Ry     beta= 0.30
+     Davidson diagonalization with overlap
+
+---- Real-time Memory Report at c_bands before calling an iterative solver
+           350 MiB given to the printing process from OS
+             0 MiB allocation reported by mallinfo(arena+hblkhd)
+          9764 MiB available memory on the node where the printing process lives
+------------------
+     ethr =  3.46E-06,  avg # of iterations =  4.9
+
+     =================== HUBBARD OCCUPATIONS ===================
+     ------------------------ ATOM    1 ------------------------
+     Tr[ns(  1)] (up, down, total) =   3.53069  0.69002  4.22071
+     Atomic magnetic moment for atom   1 =   2.84067
+     SPIN  1
+     eigenvalues:
+       0.272  0.272  0.995  0.995  0.995
+     eigenvectors (columns):
+      -0.634  0.774 -0.000  0.000  0.000
+      -0.000 -0.000  0.299  0.728 -0.617
+      -0.000 -0.000  0.489  0.438  0.754
+       0.774  0.634  0.000  0.000 -0.000
+       0.000  0.000 -0.819  0.528  0.225
+     occupation matrix ns (before diag.):
+       0.272 -0.000 -0.000  0.000  0.000
+      -0.000  0.995 -0.000  0.000  0.000
+      -0.000 -0.000  0.995  0.000  0.000
+       0.000  0.000  0.000  0.272 -0.000
+       0.000  0.000  0.000 -0.000  0.995
+     SPIN  2
+     eigenvalues:
+       0.092  0.092  0.092  0.206  0.206
+     eigenvectors (columns):
+      -0.000 -0.000 -0.000  0.729 -0.684
+      -0.300  0.782 -0.546 -0.000 -0.000
+      -0.482  0.370  0.794 -0.000 -0.000
+       0.000  0.000  0.000 -0.684 -0.729
+       0.823  0.502  0.266  0.000  0.000
+     occupation matrix ns (before diag.):
+       0.206 -0.000 -0.000  0.000  0.000
+      -0.000  0.092 -0.000  0.000  0.000
+      -0.000 -0.000  0.092  0.000  0.000
+       0.000  0.000  0.000  0.206 -0.000
+       0.000  0.000  0.000 -0.000  0.092
+     ------------------------ ATOM    2 ------------------------
+     Tr[ns(  2)] (up, down, total) =   3.95299  2.07685  6.02984
+     Atomic magnetic moment for atom   2 =   1.87613
+     SPIN  1
+     eigenvalues:
+       0.485  0.485  0.995  0.995  0.995
+     eigenvectors (columns):
+      -0.815  0.579 -0.000 -0.000  0.000
+      -0.000 -0.000  0.303 -0.780 -0.547
+      -0.000 -0.000  0.467 -0.379  0.799
+       0.579  0.815  0.000 -0.000 -0.000
+       0.000  0.000 -0.831 -0.498  0.249
+     occupation matrix ns (before diag.):
+       0.485 -0.000 -0.000  0.000  0.000
+      -0.000  0.995 -0.000  0.000  0.000
+      -0.000 -0.000  0.995  0.000  0.000
+       0.000  0.000  0.000  0.485 -0.000
+       0.000  0.000  0.000 -0.000  0.995
+     SPIN  2
+     eigenvalues:
+       0.402  0.402  0.402  0.435  0.435
+     eigenvectors (columns):
+      -0.000 -0.000 -0.000  0.716 -0.698
+      -0.302  0.758 -0.578 -0.000 -0.000
+      -0.482  0.402  0.779 -0.000 -0.000
+       0.000  0.000  0.000 -0.698 -0.716
+       0.823  0.513  0.244  0.000  0.000
+     occupation matrix ns (before diag.):
+       0.435 -0.000 -0.000  0.000  0.000
+      -0.000  0.402 -0.000  0.000  0.000
+      -0.000 -0.000  0.402  0.000  0.000
+       0.000  0.000  0.000  0.435 -0.000
+       0.000  0.000  0.000 -0.000  0.402
+
+     Number of occupied Hubbard levels =   10.2506
+
+     HUBBARD ENERGY =    0.2040  (Ry)
+
+     total cpu time spent up to now is       85.4 secs
+
+     total energy              =   -1450.79486968 Ry
+     estimated scf accuracy    <       0.00105654 Ry
+
+     total magnetization       =     5.97 Bohr mag/cell
+     absolute magnetization    =     6.11 Bohr mag/cell
+
+     iteration #  8     ecut=    60.00 Ry     beta= 0.30
+     Davidson diagonalization with overlap
+
+---- Real-time Memory Report at c_bands before calling an iterative solver
+           352 MiB given to the printing process from OS
+             0 MiB allocation reported by mallinfo(arena+hblkhd)
+          9838 MiB available memory on the node where the printing process lives
+------------------
+     ethr =  1.23E-06,  avg # of iterations =  2.0
+
+     =================== HUBBARD OCCUPATIONS ===================
+     ------------------------ ATOM    1 ------------------------
+     Tr[ns(  1)] (up, down, total) =   3.52087  0.69411  4.21498
+     Atomic magnetic moment for atom   1 =   2.82675
+     SPIN  1
+     eigenvalues:
+       0.267  0.267  0.996  0.996  0.996
+     eigenvectors (columns):
+      -0.664  0.748 -0.000  0.000  0.000
+      -0.000 -0.000  0.309  0.728 -0.612
+      -0.000 -0.000  0.495  0.426  0.757
+       0.748  0.664  0.000 -0.000 -0.000
+       0.000  0.000 -0.812  0.537  0.229
+     occupation matrix ns (before diag.):
+       0.267 -0.000 -0.000  0.000  0.000
+      -0.000  0.996 -0.000  0.000  0.000
+      -0.000 -0.000  0.996  0.000  0.000
+       0.000  0.000  0.000  0.267 -0.000
+       0.000  0.000  0.000 -0.000  0.996
+     SPIN  2
+     eigenvalues:
+       0.092  0.092  0.092  0.208  0.208
+     eigenvectors (columns):
+      -0.000 -0.000 -0.000  0.667 -0.745
+      -0.306  0.670 -0.677 -0.000 -0.000
+      -0.484  0.503  0.716 -0.000 -0.000
+       0.000  0.000  0.000 -0.745 -0.667
+       0.820  0.547  0.170  0.000  0.000
+     occupation matrix ns (before diag.):
+       0.208 -0.000 -0.000  0.000  0.000
+      -0.000  0.092 -0.000  0.000  0.000
+      -0.000 -0.000  0.092  0.000  0.000
+       0.000  0.000  0.000  0.208 -0.000
+       0.000  0.000  0.000 -0.000  0.092
+     ------------------------ ATOM    2 ------------------------
+     Tr[ns(  2)] (up, down, total) =   3.93688  2.05598  5.99287
+     Atomic magnetic moment for atom   2 =   1.88090
+     SPIN  1
+     eigenvalues:
+       0.477  0.477  0.995  0.995  0.995
+     eigenvectors (columns):
+      -0.596  0.803 -0.000  0.000  0.000
+      -0.000 -0.000  0.313  0.744 -0.590
+      -0.000 -0.000  0.490  0.406  0.772
+       0.803  0.596  0.000  0.000 -0.000
+       0.000  0.000 -0.814  0.530  0.238
+     occupation matrix ns (before diag.):
+       0.477 -0.000 -0.000  0.000  0.000
+      -0.000  0.995 -0.000  0.000  0.000
+      -0.000 -0.000  0.995  0.000  0.000
+       0.000  0.000  0.000  0.477 -0.000
+       0.000  0.000  0.000 -0.000  0.995
+     SPIN  2
+     eigenvalues:
+       0.397  0.397  0.397  0.433  0.433
+     eigenvectors (columns):
+      -0.000 -0.000 -0.000  0.739 -0.674
+      -0.306  0.599 -0.740 -0.000 -0.000
+      -0.512  0.551  0.658 -0.000 -0.000
+       0.000  0.000  0.000 -0.674 -0.739
+       0.802  0.581  0.138  0.000  0.000
+     occupation matrix ns (before diag.):
+       0.433 -0.000 -0.000  0.000  0.000
+      -0.000  0.397 -0.000  0.000  0.000
+      -0.000 -0.000  0.397  0.000  0.000
+       0.000  0.000  0.000  0.433 -0.000
+       0.000  0.000  0.000 -0.000  0.397
+
+     Number of occupied Hubbard levels =   10.2078
+
+     HUBBARD ENERGY =    0.2041  (Ry)
+
+     total cpu time spent up to now is       95.9 secs
+
+     total energy              =   -1450.79517909 Ry
+     estimated scf accuracy    <       0.00013560 Ry
+
+     total magnetization       =     5.98 Bohr mag/cell
+     absolute magnetization    =     6.09 Bohr mag/cell
+
+     iteration #  9     ecut=    60.00 Ry     beta= 0.30
+     Davidson diagonalization with overlap
+
+---- Real-time Memory Report at c_bands before calling an iterative solver
+           353 MiB given to the printing process from OS
+             0 MiB allocation reported by mallinfo(arena+hblkhd)
+          9745 MiB available memory on the node where the printing process lives
+------------------
+     ethr =  1.58E-07,  avg # of iterations =  2.9
+
+     =================== HUBBARD OCCUPATIONS ===================
+     ------------------------ ATOM    1 ------------------------
+     Tr[ns(  1)] (up, down, total) =   3.51954  0.69668  4.21622
+     Atomic magnetic moment for atom   1 =   2.82287
+     SPIN  1
+     eigenvalues:
+       0.267  0.267  0.995  0.995  0.995
+     eigenvectors (columns):
+      -0.807  0.591 -0.000 -0.000  0.000
+      -0.000 -0.000  0.297 -0.704 -0.645
+      -0.000 -0.000  0.486 -0.470  0.737
+       0.591  0.807  0.000  0.000 -0.000
+       0.000  0.000 -0.822 -0.532  0.202
+     occupation matrix ns (before diag.):
+       0.267 -0.000 -0.000  0.000  0.000
+      -0.000  0.995 -0.000  0.000  0.000
+      -0.000 -0.000  0.995  0.000  0.000
+       0.000  0.000  0.000  0.267 -0.000
+       0.000  0.000  0.000 -0.000  0.995
+     SPIN  2
+     eigenvalues:
+       0.093  0.093  0.093  0.209  0.209
+     eigenvectors (columns):
+      -0.000 -0.000 -0.000  0.711 -0.703
+      -0.321  0.643 -0.695 -0.000 -0.000
+      -0.516  0.497  0.698 -0.000 -0.000
+       0.000  0.000  0.000 -0.703 -0.711
+       0.794  0.582  0.172  0.000  0.000
+     occupation matrix ns (before diag.):
+       0.209 -0.000 -0.000  0.000  0.000
+      -0.000  0.093 -0.000  0.000  0.000
+      -0.000 -0.000  0.093  0.000  0.000
+       0.000  0.000  0.000  0.209 -0.000
+       0.000  0.000  0.000 -0.000  0.093
+     ------------------------ ATOM    2 ------------------------
+     Tr[ns(  2)] (up, down, total) =   3.93649  2.06531  6.00180
+     Atomic magnetic moment for atom   2 =   1.87118
+     SPIN  1
+     eigenvalues:
+       0.476  0.476  0.995  0.995  0.995
+     eigenvectors (columns):
+      -0.614  0.789 -0.000  0.000  0.000
+      -0.000 -0.000  0.290  0.644 -0.708
+      -0.000 -0.000  0.489  0.536  0.688
+       0.789  0.614  0.000 -0.000 -0.000
+       0.000  0.000 -0.823  0.546  0.160
+     occupation matrix ns (before diag.):
+       0.476 -0.000 -0.000  0.000  0.000
+      -0.000  0.995 -0.000  0.000  0.000
+      -0.000 -0.000  0.995  0.000  0.000
+       0.000  0.000  0.000  0.476 -0.000
+       0.000  0.000  0.000 -0.000  0.995
+     SPIN  2
+     eigenvalues:
+       0.399  0.399  0.399  0.435  0.435
+     eigenvectors (columns):
+      -0.000 -0.000 -0.000  0.493 -0.870
+      -0.324  0.752 -0.574 -0.000  0.000
+      -0.500  0.379  0.779 -0.000 -0.000
+       0.000  0.000  0.000 -0.870 -0.493
+       0.803  0.539  0.253  0.000 -0.000
+     occupation matrix ns (before diag.):
+       0.435 -0.000 -0.000  0.000  0.000
+      -0.000  0.399 -0.000  0.000  0.000
+      -0.000 -0.000  0.399  0.000  0.000
+       0.000  0.000  0.000  0.435 -0.000
+       0.000  0.000  0.000 -0.000  0.399
+
+     Number of occupied Hubbard levels =   10.2180
+
+     HUBBARD ENERGY =    0.2042  (Ry)
+
+     total cpu time spent up to now is      106.8 secs
+
+     total energy              =   -1450.79521559 Ry
+     estimated scf accuracy    <       0.00001278 Ry
+
+     total magnetization       =     5.98 Bohr mag/cell
+     absolute magnetization    =     6.09 Bohr mag/cell
+
+     iteration # 10     ecut=    60.00 Ry     beta= 0.30
+     Davidson diagonalization with overlap
+
+---- Real-time Memory Report at c_bands before calling an iterative solver
+           355 MiB given to the printing process from OS
+             0 MiB allocation reported by mallinfo(arena+hblkhd)
+          9747 MiB available memory on the node where the printing process lives
+------------------
+     ethr =  1.49E-08,  avg # of iterations =  3.8
+
+     =================== HUBBARD OCCUPATIONS ===================
+     ------------------------ ATOM    1 ------------------------
+     Tr[ns(  1)] (up, down, total) =   3.51834  0.69848  4.21682
+     Atomic magnetic moment for atom   1 =   2.81986
+     SPIN  1
+     eigenvalues:
+       0.266  0.266  0.995  0.995  0.995
+     eigenvectors (columns):
+      -0.745  0.667 -0.000 -0.000  0.000
+      -0.000 -0.000  0.302 -0.734 -0.608
+      -0.000 -0.000  0.485 -0.431  0.761
+       0.667  0.745  0.000  0.000 -0.000
+       0.000  0.000 -0.821 -0.525  0.226
+     occupation matrix ns (before diag.):
+       0.266 -0.000 -0.000  0.000  0.000
+      -0.000  0.995 -0.000  0.000  0.000
+      -0.000 -0.000  0.995  0.000  0.000
+       0.000  0.000  0.000  0.266 -0.000
+       0.000  0.000  0.000 -0.000  0.995
+     SPIN  2
+     eigenvalues:
+       0.093  0.093  0.093  0.210  0.210
+     eigenvectors (columns):
+      -0.000 -0.000 -0.000  0.799 -0.601
+      -0.309  0.870 -0.384 -0.000 -0.000
+      -0.461  0.216  0.860 -0.000 -0.000
+       0.000  0.000  0.000 -0.601 -0.799
+       0.832  0.443  0.335  0.000  0.000
+     occupation matrix ns (before diag.):
+       0.210 -0.000 -0.000  0.000  0.000
+      -0.000  0.093 -0.000  0.000  0.000
+      -0.000 -0.000  0.093  0.000  0.000
+       0.000  0.000  0.000  0.210 -0.000
+       0.000  0.000  0.000 -0.000  0.093
+     ------------------------ ATOM    2 ------------------------
+     Tr[ns(  2)] (up, down, total) =   3.93518  2.06865  6.00383
+     Atomic magnetic moment for atom   2 =   1.86653
+     SPIN  1
+     eigenvalues:
+       0.476  0.476  0.994  0.994  0.994
+     eigenvectors (columns):
+      -0.607  0.795 -0.000  0.000  0.000
+      -0.000 -0.000  0.292  0.716 -0.634
+      -0.000 -0.000  0.479  0.464  0.745
+       0.795  0.607  0.000  0.000 -0.000
+       0.000  0.000 -0.827  0.522  0.207
+     occupation matrix ns (before diag.):
+       0.476 -0.000 -0.000  0.000  0.000
+      -0.000  0.994 -0.000  0.000  0.000
+      -0.000 -0.000  0.994  0.000  0.000
+       0.000  0.000  0.000  0.476 -0.000
+       0.000  0.000  0.000 -0.000  0.994
+     SPIN  2
+     eigenvalues:
+       0.400  0.400  0.400  0.435  0.435
+     eigenvectors (columns):
+      -0.000 -0.000 -0.000 -0.561  0.828
+      -0.302  0.694 -0.654  0.000  0.000
+      -0.476  0.485  0.734  0.000  0.000
+       0.000  0.000  0.000  0.828  0.561
+       0.826  0.533  0.184 -0.000  0.000
+     occupation matrix ns (before diag.):
+       0.435 -0.000 -0.000  0.000  0.000
+      -0.000  0.400 -0.000  0.000  0.000
+      -0.000 -0.000  0.400  0.000  0.000
+       0.000  0.000  0.000  0.435 -0.000
+       0.000  0.000  0.000 -0.000  0.400
+
+     Number of occupied Hubbard levels =   10.2206
+
+     HUBBARD ENERGY =    0.2042  (Ry)
+
+     total cpu time spent up to now is      118.8 secs
+
+     total energy              =   -1450.79522528 Ry
+     estimated scf accuracy    <       0.00000261 Ry
+
+     total magnetization       =     5.97 Bohr mag/cell
+     absolute magnetization    =     6.08 Bohr mag/cell
+
+     iteration # 11     ecut=    60.00 Ry     beta= 0.30
+     Davidson diagonalization with overlap
+
+---- Real-time Memory Report at c_bands before calling an iterative solver
+           355 MiB given to the printing process from OS
+             0 MiB allocation reported by mallinfo(arena+hblkhd)
+          9748 MiB available memory on the node where the printing process lives
+------------------
+     ethr =  3.03E-09,  avg # of iterations =  3.2
+
+     =================== HUBBARD OCCUPATIONS ===================
+     ------------------------ ATOM    1 ------------------------
+     Tr[ns(  1)] (up, down, total) =   3.51801  0.69874  4.21675
+     Atomic magnetic moment for atom   1 =   2.81928
+     SPIN  1
+     eigenvalues:
+       0.266  0.266  0.995  0.995  0.995
+     eigenvectors (columns):
+      -0.823  0.569 -0.000 -0.000  0.000
+      -0.000 -0.000  0.320 -0.831 -0.454
+      -0.000 -0.000  0.473 -0.275  0.837
+       0.569  0.823  0.000 -0.000 -0.000
+       0.000  0.000 -0.820 -0.483  0.306
+     occupation matrix ns (before diag.):
+       0.266 -0.000 -0.000  0.000  0.000
+      -0.000  0.995 -0.000  0.000  0.000
+      -0.000 -0.000  0.995  0.000  0.000
+       0.000  0.000  0.000  0.266 -0.000
+       0.000  0.000  0.000 -0.000  0.995
+     SPIN  2
+     eigenvalues:
+       0.093  0.093  0.093  0.210  0.210
+     eigenvectors (columns):
+      -0.000  0.000  0.000  0.879 -0.476
+      -0.315 -0.636  0.704 -0.000 -0.000
+      -0.505 -0.516 -0.692 -0.000 -0.000
+       0.000 -0.000 -0.000 -0.476 -0.879
+       0.803 -0.574 -0.159  0.000  0.000
+     occupation matrix ns (before diag.):
+       0.210 -0.000 -0.000  0.000  0.000
+      -0.000  0.093 -0.000  0.000  0.000
+      -0.000 -0.000  0.093  0.000  0.000
+       0.000  0.000  0.000  0.210 -0.000
+       0.000  0.000  0.000 -0.000  0.093
+     ------------------------ ATOM    2 ------------------------
+     Tr[ns(  2)] (up, down, total) =   3.93488  2.07049  6.00537
+     Atomic magnetic moment for atom   2 =   1.86439
+     SPIN  1
+     eigenvalues:
+       0.476  0.476  0.994  0.994  0.994
+     eigenvectors (columns):
+      -0.581  0.814 -0.000  0.000  0.000
+      -0.000 -0.000  0.312  0.793 -0.523
+      -0.000 -0.000  0.475  0.347  0.809
+       0.814  0.581  0.000  0.000 -0.000
+       0.000  0.000 -0.823  0.501  0.268
+     occupation matrix ns (before diag.):
+       0.476 -0.000 -0.000  0.000  0.000
+      -0.000  0.994 -0.000  0.000  0.000
+      -0.000 -0.000  0.994  0.000  0.000
+       0.000  0.000  0.000  0.476 -0.000
+       0.000  0.000  0.000 -0.000  0.994
+     SPIN  2
+     eigenvalues:
+       0.400  0.400  0.400  0.435  0.435
+     eigenvectors (columns):
+      -0.000 -0.000 -0.000  0.457 -0.889
+      -0.296  0.740 -0.604 -0.000  0.000
+      -0.477  0.434  0.765 -0.000 -0.000
+       0.000 -0.000  0.000 -0.889 -0.457
+       0.828  0.514  0.225  0.000 -0.000
+     occupation matrix ns (before diag.):
+       0.435 -0.000 -0.000  0.000  0.000
+      -0.000  0.400 -0.000  0.000  0.000
+      -0.000 -0.000  0.400  0.000  0.000
+       0.000  0.000  0.000  0.435 -0.000
+       0.000  0.000  0.000 -0.000  0.400
+
+     Number of occupied Hubbard levels =   10.2221
+
+     HUBBARD ENERGY =    0.2042  (Ry)
+
+     total cpu time spent up to now is      129.8 secs
+
+     total energy              =   -1450.79522666 Ry
+     estimated scf accuracy    <       0.00000072 Ry
+
+     total magnetization       =     5.97 Bohr mag/cell
+     absolute magnetization    =     6.08 Bohr mag/cell
+
+     iteration # 12     ecut=    60.00 Ry     beta= 0.30
+     Davidson diagonalization with overlap
+
+---- Real-time Memory Report at c_bands before calling an iterative solver
+           355 MiB given to the printing process from OS
+             0 MiB allocation reported by mallinfo(arena+hblkhd)
+          9746 MiB available memory on the node where the printing process lives
+------------------
+     ethr =  8.35E-10,  avg # of iterations =  2.5
+
+     =================== HUBBARD OCCUPATIONS ===================
+     ------------------------ ATOM    1 ------------------------
+     Tr[ns(  1)] (up, down, total) =   3.51822  0.69854  4.21676
+     Atomic magnetic moment for atom   1 =   2.81969
+     SPIN  1
+     eigenvalues:
+       0.266  0.266  0.995  0.995  0.995
+     eigenvectors (columns):
+      -0.405  0.914 -0.000  0.000  0.000
+      -0.000  0.000  0.281  0.619 -0.733
+      -0.000 -0.000  0.487  0.566  0.665
+       0.914  0.405  0.000 -0.000 -0.000
+       0.000 -0.000 -0.827  0.544  0.142
+     occupation matrix ns (before diag.):
+       0.266 -0.000 -0.000  0.000  0.000
+      -0.000  0.995 -0.000  0.000  0.000
+      -0.000 -0.000  0.995  0.000  0.000
+       0.000  0.000  0.000  0.266 -0.000
+       0.000  0.000  0.000 -0.000  0.995
+     SPIN  2
+     eigenvalues:
+       0.093  0.093  0.093  0.210  0.210
+     eigenvectors (columns):
+      -0.000 -0.000 -0.000 -0.537  0.844
+      -0.291  0.642 -0.709  0.000  0.000
+      -0.475  0.546  0.690  0.000  0.000
+       0.000  0.000  0.000  0.844  0.537
+       0.830  0.538  0.147 -0.000  0.000
+     occupation matrix ns (before diag.):
+       0.210 -0.000 -0.000  0.000  0.000
+      -0.000  0.093 -0.000  0.000  0.000
+      -0.000 -0.000  0.093  0.000  0.000
+       0.000  0.000  0.000  0.210 -0.000
+       0.000  0.000  0.000 -0.000  0.093
+     ------------------------ ATOM    2 ------------------------
+     Tr[ns(  2)] (up, down, total) =   3.93482  2.06970  6.00452
+     Atomic magnetic moment for atom   2 =   1.86511
+     SPIN  1
+     eigenvalues:
+       0.476  0.476  0.994  0.994  0.994
+     eigenvectors (columns):
+      -0.860  0.511 -0.000  0.000  0.000
+      -0.000 -0.000  0.283  0.650 -0.705
+      -0.000 -0.000  0.478  0.541  0.692
+       0.511  0.860  0.000  0.000 -0.000
+       0.000  0.000 -0.831  0.533  0.158
+     occupation matrix ns (before diag.):
+       0.476 -0.000 -0.000  0.000  0.000
+      -0.000  0.994 -0.000  0.000  0.000
+      -0.000 -0.000  0.994  0.000  0.000
+       0.000  0.000  0.000  0.476 -0.000
+       0.000  0.000  0.000 -0.000  0.994
+     SPIN  2
+     eigenvalues:
+       0.400  0.400  0.400  0.435  0.435
+     eigenvectors (columns):
+      -0.000 -0.000 -0.000  0.648 -0.762
+      -0.285  0.666 -0.690 -0.000 -0.000
+      -0.481  0.523  0.704 -0.000 -0.000
+       0.000  0.000  0.000 -0.762 -0.648
+       0.829  0.532  0.171  0.000  0.000
+     occupation matrix ns (before diag.):
+       0.435 -0.000 -0.000  0.000  0.000
+      -0.000  0.400 -0.000  0.000  0.000
+      -0.000 -0.000  0.400  0.000  0.000
+       0.000  0.000  0.000  0.435 -0.000
+       0.000  0.000  0.000 -0.000  0.400
+
+     Number of occupied Hubbard levels =   10.2213
+
+     HUBBARD ENERGY =    0.2042  (Ry)
+
+     total cpu time spent up to now is      140.2 secs
+
+     total energy              =   -1450.79522706 Ry
+     estimated scf accuracy    <       0.00000006 Ry
+
+     total magnetization       =     5.97 Bohr mag/cell
+     absolute magnetization    =     6.08 Bohr mag/cell
+
+     iteration # 13     ecut=    60.00 Ry     beta= 0.30
+     Davidson diagonalization with overlap
+
+---- Real-time Memory Report at c_bands before calling an iterative solver
+           355 MiB given to the printing process from OS
+             0 MiB allocation reported by mallinfo(arena+hblkhd)
+          9771 MiB available memory on the node where the printing process lives
+------------------
+     ethr =  6.85E-11,  avg # of iterations =  4.2
+
+     =================== HUBBARD OCCUPATIONS ===================
+     ------------------------ ATOM    1 ------------------------
+     Tr[ns(  1)] (up, down, total) =   3.51814  0.69863  4.21677
+     Atomic magnetic moment for atom   1 =   2.81951
+     SPIN  1
+     eigenvalues:
+       0.266  0.266  0.995  0.995  0.995
+     eigenvectors (columns):
+      -0.720  0.694 -0.000  0.000  0.000
+      -0.000 -0.000  0.302  0.686 -0.661
+      -0.000 -0.000  0.512  0.468  0.720
+       0.694  0.720  0.000 -0.000 -0.000
+       0.000  0.000 -0.804  0.556  0.210
+     occupation matrix ns (before diag.):
+       0.266 -0.000 -0.000  0.000  0.000
+      -0.000  0.995 -0.000  0.000  0.000
+      -0.000 -0.000  0.995  0.000  0.000
+       0.000  0.000  0.000  0.266 -0.000
+       0.000  0.000  0.000 -0.000  0.995
+     SPIN  2
+     eigenvalues:
+       0.093  0.093  0.093  0.210  0.210
+     eigenvectors (columns):
+      -0.000  0.000  0.000  0.798 -0.603
+      -0.289 -0.702  0.651 -0.000 -0.000
+      -0.463 -0.493 -0.737 -0.000 -0.000
+       0.000 -0.000 -0.000 -0.603 -0.798
+       0.838 -0.514 -0.183  0.000  0.000
+     occupation matrix ns (before diag.):
+       0.210 -0.000 -0.000  0.000  0.000
+      -0.000  0.093 -0.000  0.000  0.000
+      -0.000 -0.000  0.093  0.000  0.000
+       0.000  0.000  0.000  0.210 -0.000
+       0.000  0.000  0.000 -0.000  0.093
+     ------------------------ ATOM    2 ------------------------
+     Tr[ns(  2)] (up, down, total) =   3.93472  2.07013  6.00485
+     Atomic magnetic moment for atom   2 =   1.86458
+     SPIN  1
+     eigenvalues:
+       0.476  0.476  0.994  0.994  0.994
+     eigenvectors (columns):
+      -0.614  0.789 -0.000  0.000  0.000
+      -0.000 -0.000  0.292  0.713 -0.638
+      -0.000 -0.000  0.476  0.470  0.743
+       0.789  0.614  0.000  0.000 -0.000
+       0.000  0.000 -0.830  0.520  0.202
+     occupation matrix ns (before diag.):
+       0.476 -0.000 -0.000  0.000  0.000
+      -0.000  0.994 -0.000  0.000  0.000
+      -0.000 -0.000  0.994  0.000  0.000
+       0.000  0.000  0.000  0.476 -0.000
+       0.000  0.000  0.000 -0.000  0.994
+     SPIN  2
+     eigenvalues:
+       0.400  0.400  0.400  0.435  0.435
+     eigenvectors (columns):
+      -0.000 -0.000 -0.000  0.728 -0.686
+      -0.294  0.655 -0.696 -0.000 -0.000
+      -0.488  0.524  0.698 -0.000 -0.000
+       0.000  0.000  0.000 -0.686 -0.728
+       0.822  0.545  0.166  0.000  0.000
+     occupation matrix ns (before diag.):
+       0.435 -0.000 -0.000  0.000  0.000
+      -0.000  0.400 -0.000  0.000  0.000
+      -0.000 -0.000  0.400  0.000  0.000
+       0.000  0.000  0.000  0.435 -0.000
+       0.000  0.000  0.000 -0.000  0.400
+
+     Number of occupied Hubbard levels =   10.2216
+
+     HUBBARD ENERGY =    0.2042  (Ry)
+
+     total cpu time spent up to now is      152.4 secs
+
+     total energy              =   -1450.79522722 Ry
+     estimated scf accuracy    <       0.00000003 Ry
+
+     total magnetization       =     5.97 Bohr mag/cell
+     absolute magnetization    =     6.08 Bohr mag/cell
+
+     iteration # 14     ecut=    60.00 Ry     beta= 0.30
+     Davidson diagonalization with overlap
+
+---- Real-time Memory Report at c_bands before calling an iterative solver
+           355 MiB given to the printing process from OS
+             0 MiB allocation reported by mallinfo(arena+hblkhd)
+          9768 MiB available memory on the node where the printing process lives
+------------------
+     ethr =  3.96E-11,  avg # of iterations =  2.2
+
+     =================== HUBBARD OCCUPATIONS ===================
+     ------------------------ ATOM    1 ------------------------
+     Tr[ns(  1)] (up, down, total) =   3.51819  0.69857  4.21677
+     Atomic magnetic moment for atom   1 =   2.81962
+     SPIN  1
+     eigenvalues:
+       0.266  0.266  0.995  0.995  0.995
+     eigenvectors (columns):
+      -0.327  0.945 -0.000 -0.000  0.000
+      -0.000  0.000  0.295 -0.786 -0.543
+      -0.000 -0.000  0.473 -0.373  0.798
+       0.945  0.327  0.000 -0.000 -0.000
+       0.000 -0.000 -0.830 -0.492  0.262
+     occupation matrix ns (before diag.):
+       0.266 -0.000 -0.000  0.000  0.000
+      -0.000  0.995 -0.000  0.000  0.000
+      -0.000 -0.000  0.995  0.000  0.000
+       0.000  0.000  0.000  0.266 -0.000
+       0.000  0.000  0.000 -0.000  0.995
+     SPIN  2
+     eigenvalues:
+       0.093  0.093  0.093  0.210  0.210
+     eigenvectors (columns):
+      -0.000  0.000  0.000  0.802 -0.597
+      -0.316 -0.728  0.608 -0.000 -0.000
+      -0.491 -0.423 -0.762 -0.000 -0.000
+       0.000 -0.000 -0.000 -0.597 -0.802
+       0.812 -0.539 -0.224  0.000  0.000
+     occupation matrix ns (before diag.):
+       0.210 -0.000 -0.000  0.000  0.000
+      -0.000  0.093 -0.000  0.000  0.000
+      -0.000 -0.000  0.093  0.000  0.000
+       0.000  0.000  0.000  0.210 -0.000
+       0.000  0.000  0.000 -0.000  0.093
+     ------------------------ ATOM    2 ------------------------
+     Tr[ns(  2)] (up, down, total) =   3.93470  2.07001  6.00471
+     Atomic magnetic moment for atom   2 =   1.86468
+     SPIN  1
+     eigenvalues:
+       0.476  0.476  0.994  0.994  0.994
+     eigenvectors (columns):
+      -0.720  0.694 -0.000  0.000  0.000
+      -0.000 -0.000  0.277  0.673 -0.686
+      -0.000 -0.000  0.468  0.529  0.708
+       0.694  0.720  0.000  0.000 -0.000
+       0.000  0.000 -0.839  0.517  0.168
+     occupation matrix ns (before diag.):
+       0.476 -0.000 -0.000  0.000  0.000
+      -0.000  0.994 -0.000  0.000  0.000
+      -0.000 -0.000  0.994  0.000  0.000
+       0.000  0.000  0.000  0.476 -0.000
+       0.000  0.000  0.000 -0.000  0.994
+     SPIN  2
+     eigenvalues:
+       0.400  0.400  0.400  0.435  0.435
+     eigenvectors (columns):
+      -0.000 -0.000 -0.000  0.700 -0.714
+      -0.299  0.729 -0.615 -0.000 -0.000
+      -0.459  0.455  0.763 -0.000 -0.000
+       0.000  0.000  0.000 -0.714 -0.700
+       0.836  0.511  0.199  0.000  0.000
+     occupation matrix ns (before diag.):
+       0.435 -0.000 -0.000  0.000  0.000
+      -0.000  0.400 -0.000  0.000  0.000
+      -0.000 -0.000  0.400  0.000  0.000
+       0.000  0.000  0.000  0.435 -0.000
+       0.000  0.000  0.000 -0.000  0.400
+
+     Number of occupied Hubbard levels =   10.2215
+
+     HUBBARD ENERGY =    0.2042  (Ry)
+
+     total cpu time spent up to now is      162.4 secs
+
+     total energy              =   -1450.79522728 Ry
+     estimated scf accuracy    <          1.6E-09 Ry
+
+     total magnetization       =     5.97 Bohr mag/cell
+     absolute magnetization    =     6.08 Bohr mag/cell
+
+     iteration # 15     ecut=    60.00 Ry     beta= 0.30
+     Davidson diagonalization with overlap
+
+---- Real-time Memory Report at c_bands before calling an iterative solver
+           355 MiB given to the printing process from OS
+             0 MiB allocation reported by mallinfo(arena+hblkhd)
+          9805 MiB available memory on the node where the printing process lives
+------------------
+     ethr =  1.89E-12,  avg # of iterations =  3.8
+
+     =================== HUBBARD OCCUPATIONS ===================
+     ------------------------ ATOM    1 ------------------------
+     Tr[ns(  1)] (up, down, total) =   3.51822  0.69855  4.21677
+     Atomic magnetic moment for atom   1 =   2.81967
+     SPIN  1
+     eigenvalues:
+       0.266  0.266  0.995  0.995  0.995
+     eigenvectors (columns):
+      -0.368  0.930 -0.000 -0.000  0.000
+      -0.000  0.000  0.299 -0.745 -0.596
+      -0.000 -0.000  0.475 -0.425  0.770
+       0.930  0.368  0.000 -0.000 -0.000
+       0.000 -0.000 -0.827 -0.514  0.227
+     occupation matrix ns (before diag.):
+       0.266 -0.000 -0.000  0.000  0.000
+      -0.000  0.995 -0.000  0.000  0.000
+      -0.000 -0.000  0.995  0.000  0.000
+       0.000  0.000  0.000  0.266 -0.000
+       0.000  0.000  0.000 -0.000  0.995
+     SPIN  2
+     eigenvalues:
+       0.093  0.093  0.093  0.210  0.210
+     eigenvectors (columns):
+      -0.000 -0.000 -0.000  0.426 -0.905
+      -0.293  0.699 -0.652 -0.000  0.000
+      -0.464  0.493  0.737 -0.000 -0.000
+       0.000  0.000  0.000 -0.905 -0.426
+       0.836  0.518  0.179  0.000 -0.000
+     occupation matrix ns (before diag.):
+       0.210 -0.000 -0.000  0.000  0.000
+      -0.000  0.093 -0.000  0.000  0.000
+      -0.000 -0.000  0.093  0.000  0.000
+       0.000  0.000  0.000  0.210 -0.000
+       0.000  0.000  0.000 -0.000  0.093
+     ------------------------ ATOM    2 ------------------------
+     Tr[ns(  2)] (up, down, total) =   3.93471  2.06998  6.00469
+     Atomic magnetic moment for atom   2 =   1.86473
+     SPIN  1
+     eigenvalues:
+       0.476  0.476  0.994  0.994  0.994
+     eigenvectors (columns):
+      -0.646  0.763 -0.000  0.000  0.000
+      -0.000 -0.000  0.300  0.744 -0.597
+      -0.000 -0.000  0.473  0.427  0.770
+       0.763  0.646  0.000  0.000 -0.000
+       0.000  0.000 -0.828  0.513  0.224
+     occupation matrix ns (before diag.):
+       0.476 -0.000 -0.000  0.000  0.000
+      -0.000  0.994 -0.000  0.000  0.000
+      -0.000 -0.000  0.994  0.000  0.000
+       0.000  0.000  0.000  0.476 -0.000
+       0.000  0.000  0.000 -0.000  0.994
+     SPIN  2
+     eigenvalues:
+       0.400  0.400  0.400  0.435  0.435
+     eigenvectors (columns):
+      -0.000 -0.000 -0.000 -0.561  0.828
+      -0.287  0.669 -0.686  0.000  0.000
+      -0.475  0.522  0.708  0.000  0.000
+       0.000  0.000  0.000  0.828  0.561
+       0.832  0.529  0.168 -0.000  0.000
+     occupation matrix ns (before diag.):
+       0.435 -0.000 -0.000  0.000  0.000
+      -0.000  0.400 -0.000  0.000  0.000
+      -0.000 -0.000  0.400  0.000  0.000
+       0.000  0.000  0.000  0.435 -0.000
+       0.000  0.000  0.000 -0.000  0.400
+
+     Number of occupied Hubbard levels =   10.2215
+
+     HUBBARD ENERGY =    0.2042  (Ry)
+
+     Magnetic moment per site  (integrated on atomic sphere of radius R)
+     atom   1 (R=0.104)  charge= 10.8418  magn=  2.3766
+     atom   2 (R=0.103)  charge= 11.1049  magn=  1.4719
+     atom   3 (R=0.146)  charge=  7.6175  magn=  0.0100
+     atom   4 (R=0.146)  charge=  7.6175  magn=  0.0100
+     atom   5 (R=0.103)  charge=  5.4004  magn=  0.1560
+     atom   6 (R=0.103)  charge=  5.4004  magn=  0.1560
+     atom   7 (R=0.103)  charge=  5.4004  magn=  0.1560
+     atom   8 (R=0.103)  charge=  5.4004  magn=  0.1560
+     atom   9 (R=0.103)  charge=  5.4004  magn=  0.1560
+     atom  10 (R=0.103)  charge=  5.4004  magn=  0.1560
+
+     total cpu time spent up to now is      174.6 secs
+
+     End of self-consistent calculation
+
+ ------ SPIN UP ------------
+
+
+          k = 0.0000 0.0000 0.0000 (  6375 PWs)   bands (ev):
+
+   -64.0517 -61.5696 -34.0157 -34.0157 -34.0157 -32.8975 -32.8975 -32.8975
+   -22.2370 -22.1795  -7.3844  -6.3550  -6.3550  -6.0994  -6.0994  -6.0994
+    -4.4937  -4.4937  -4.4937  -4.2269  -4.2269  -4.2269   4.7648   4.8320
+     4.8320   5.0833   5.0833   5.0833   7.0477   7.0477   7.0477   7.9203
+     7.9203   7.9203   9.0744   9.0744   9.0744   9.7222   9.7222   9.7222
+    10.2086  10.2086  10.2086  11.2167  11.2167  11.2167  12.2083  12.2083
+    15.9115  15.9115  16.3929  16.9307
+
+     occupation numbers 
+     1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000
+     1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000
+     1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000
+     1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000
+     1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000
+     1.0000   1.0000   1.0000   0.4142   0.4142   0.4142   0.0000   0.0000
+     0.0000   0.0000   0.0000   0.0000
+
+          k =-0.1250 0.1250-0.1250 (  6390 PWs)   bands (ev):
+
+   -64.0517 -61.5696 -34.0158 -34.0157 -34.0157 -32.8976 -32.8975 -32.8975
+   -22.2345 -22.1817  -7.3746  -6.3739  -6.3739  -6.2213  -6.1088  -6.1088
+    -4.4580  -4.4580  -4.3859  -4.2153  -4.2153  -4.1801   4.8696   4.8696
+     4.8715   5.0572   5.1102   5.1102   6.8701   7.0110   7.0110   7.7067
+     7.7067   7.9033   9.1130   9.2232   9.2232   9.6030   9.6030   9.6361
+    10.0949  10.0949  10.1605  11.1339  11.1579  11.1579  12.4851  12.4851
+    16.1015  16.1015  16.7230  16.7230
+
+     occupation numbers 
+     1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000
+     1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000
+     1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000
+     1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000
+     1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000
+     1.0000   1.0000   1.0000   0.9338   0.8430   0.8430   0.0000   0.0000
+     0.0000   0.0000   0.0000   0.0000
+
+          k =-0.2500 0.2500-0.2500 (  6396 PWs)   bands (ev):
+
+   -64.0517 -61.5696 -34.0158 -34.0157 -34.0157 -32.8976 -32.8976 -32.8976
+   -22.2276 -22.1879  -7.3338  -6.4935  -6.4176  -6.4176  -6.1306  -6.1306
+    -4.3709  -4.3709  -4.1909  -4.1909  -4.1642  -4.0654   4.9265   4.9652
+     4.9652   5.1927   5.1927   5.2694   6.4551   6.8922   6.8922   7.3073
+     7.3073   7.7037   9.2243   9.2475   9.2475   9.5760   9.6759   9.6759
+     9.8112   9.8112  10.0264  10.8948  10.9861  10.9861  13.1407  13.1407
+    16.2407  16.2413  16.6152  17.2608
+
+     occupation numbers 
+     1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000
+     1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000
+     1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000
+     1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000
+     1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000
+     1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   0.0000   0.0000
+     0.0000   0.0000   0.0000   0.0000
+
+          k =-0.3750 0.3750-0.3750 (  6408 PWs)   bands (ev):
+
+   -64.0517 -61.5696 -34.0159 -34.0157 -34.0157 -32.8978 -32.8976 -32.8976
+   -22.2180 -22.1968  -7.2397  -6.7848  -6.4589  -6.4589  -6.1513  -6.1513
+    -4.2756  -4.2756  -4.1777  -4.1777  -3.9765  -3.9471   4.8994   5.0672
+     5.0672   5.3167   5.3167   5.7344   6.0664   6.6825   6.6825   7.0121
+     7.0121   7.2133   9.1551   9.1551   9.3944   9.4861   9.4861   9.7674
+     9.8335  10.0243  10.0243  10.5404  10.7202  10.7202  13.9488  13.9488
+    15.5826  15.5826  17.2755  17.8075
+
+     occupation numbers 
+     1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000
+     1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000
+     1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000
+     1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000
+     1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000
+     1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   0.0000   0.0000
+     0.0000   0.0000   0.0000   0.0000
+
+          k = 0.5000-0.5000 0.5000 (  6394 PWs)   bands (ev):
+
+   -64.0517 -61.5696 -34.0159 -34.0157 -34.0157 -32.8977 -32.8976 -32.8976
+   -22.2074 -22.2071  -7.1266  -6.9728  -6.4754  -6.4754  -6.1596  -6.1596
+    -4.2210  -4.2210  -4.1882  -4.1882  -3.9055  -3.8970   4.9113   5.1115
+     5.1115   5.3903   5.3903   5.7518   6.3083   6.5508   6.5508   6.7420
+     6.9188   6.9188   9.2353   9.2353   9.2449   9.2449   9.5669   9.6517
+    10.1294  10.1385  10.3602  10.3602  10.4154  10.4154  14.7155  14.7155
+    14.8683  14.8683  18.0546  18.1133
+
+     occupation numbers 
+     1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000
+     1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000
+     1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000
+     1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000
+     1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000
+     1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   0.0000   0.0000
+     0.0000   0.0000   0.0000   0.0000
+
+          k = 0.0000 0.2500 0.0000 (  6383 PWs)   bands (ev):
+
+   -64.0517 -61.5696 -34.0157 -34.0157 -34.0157 -32.8976 -32.8975 -32.8975
+   -22.2337 -22.1824  -7.3775  -6.4064  -6.3500  -6.1669  -6.1669  -6.1479
+    -4.4422  -4.3990  -4.3990  -4.2208  -4.2208  -4.1477   4.7478   4.8302
+     4.9996   5.0878   5.1354   5.1354   6.8464   6.9897   6.9897   7.6792
+     7.6792   7.9186   8.9507   9.2009   9.2893   9.2893   9.8331   9.8331
+    10.0278  10.0278  10.1965  11.1298  11.1298  11.1594  12.2103  12.8168
+    16.1506  16.1699  16.4140  16.7572
+
+     occupation numbers 
+     1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000
+     1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000
+     1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000
+     1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000
+     1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000
+     1.0000   1.0000   1.0000   0.9441   0.9441   0.8350   0.0000   0.0000
+     0.0000   0.0000   0.0000   0.0000
+
+          k =-0.1250 0.3750-0.1250 (  6389 PWs)   bands (ev):
+
+   -64.0517 -61.5696 -34.0158 -34.0157 -34.0157 -32.8976 -32.8976 -32.8975
+   -22.2286 -22.1870  -7.3621  -6.4885  -6.3729  -6.3451  -6.2095  -6.1251
+    -4.4005  -4.2983  -4.2207  -4.2098  -4.1922  -4.0575   4.7541   4.8654
+     4.9260   5.1727   5.2098   5.4187   6.5764   6.8954   6.9125   7.3529
+     7.4096   7.8843   8.8813   8.9433   9.3056   9.4457   9.7441   9.7742
+     9.9638   9.9880  10.1178  10.9793  11.0097  11.0599  12.4860  13.4116
+    15.8600  16.5466  16.5661  16.7512
+
+     occupation numbers 
+     1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000
+     1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000
+     1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000
+     1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000
+     1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000
+     1.0000   1.0000   1.0000   1.0000   1.0000   0.9988   0.0000   0.0000
+     0.0000   0.0000   0.0000   0.0000
+
+          k =-0.2500 0.5000-0.2500 (  6398 PWs)   bands (ev):
+
+   -64.0517 -61.5696 -34.0159 -34.0157 -34.0157 -32.8977 -32.8976 -32.8975
+   -22.2204 -22.1946  -7.3007  -6.7306  -6.4318  -6.4204  -6.2080  -6.1286
+    -4.3286  -4.2132  -4.1909  -4.1401  -4.0235  -3.9606   4.7988   4.9281
+     4.9587   5.2213   5.3174   5.7860   6.2359   6.7128   6.8388   6.9353
+     7.1417   7.6143   8.8452   9.0617   9.1886   9.3786   9.4845   9.6512
+     9.9330  10.1338  10.2288  10.7058  10.8060  10.8646  13.1331  14.1549
+    15.1724  16.2729  17.1201  17.2114
+
+     occupation numbers 
+     1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000
+     1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000
+     1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000
+     1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000
+     1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000
+     1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   0.0000   0.0000
+     0.0000   0.0000   0.0000   0.0000
+
+          k = 0.6250-0.3750 0.6250 (  6396 PWs)   bands (ev):
+
+   -64.0517 -61.5696 -34.0159 -34.0157 -34.0157 -32.8978 -32.8976 -32.8975
+   -22.2107 -22.2038  -7.1758  -6.9775  -6.4773  -6.4327  -6.1813  -6.1541
+    -4.2534  -4.2361  -4.1302  -4.1100  -3.9182  -3.9047   4.8522   4.9324
+     5.0654   5.2788   5.3881   5.9862   6.0714   6.5830   6.5956   6.9753
+     6.9805   7.2069   9.0104   9.0563   9.0810   9.2150   9.3650   9.6978
+     9.9733  10.3567  10.3913  10.4886  10.5651  10.5918  13.9308  14.3663
+    14.9729  15.6073  17.7335  17.8776
+
+     occupation numbers 
+     1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000
+     1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000
+     1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000
+     1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000
+     1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000
+     1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   0.0000   0.0000
+     0.0000   0.0000   0.0000   0.0000
+
+          k = 0.5000-0.2500 0.5000 (  6407 PWs)   bands (ev):
+
+   -64.0517 -61.5696 -34.0160 -34.0157 -34.0157 -32.8978 -32.8976 -32.8976
+   -22.2138 -22.2008  -7.2022  -6.9292  -6.4877  -6.4107  -6.1879  -6.1411
+    -4.2999  -4.2075  -4.1333  -4.1159  -3.9417  -3.9245   4.8186   4.9448
+     5.1199   5.2788   5.3343   5.9907   6.0737   6.5845   6.6960   6.8130
+     6.9178   7.4471   8.8355   9.0515   9.2411   9.3184   9.4611   9.6371
+    10.0753  10.2268  10.2667  10.3668  10.6392  10.7802  13.6013  14.7063
+    14.8689  15.6930  17.5003  18.1131
+
+     occupation numbers 
+     1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000
+     1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000
+     1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000
+     1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000
+     1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000
+     1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   0.0000   0.0000
+     0.0000   0.0000   0.0000   0.0000
+
+          k = 0.3750-0.1250 0.3750 (  6407 PWs)   bands (ev):
+
+   -64.0517 -61.5696 -34.0159 -34.0157 -34.0157 -32.8977 -32.8976 -32.8976
+   -22.2232 -22.1919  -7.3104  -6.6663  -6.4638  -6.3557  -6.2196  -6.1012
+    -4.3835  -4.2147  -4.1970  -4.1427  -4.0849  -4.0094   4.7686   4.9451
+     5.0799   5.2087   5.2172   5.6472   6.2911   6.7756   6.8600   7.0091
+     7.1240   7.7999   8.8067   9.0209   9.2954   9.5475   9.6483   9.8840
+     9.8863   9.9069   9.9833  10.7338  10.8706  10.9800  12.9272  13.9559
+    15.5576  16.2835  16.9017  17.0220
+
+     occupation numbers 
+     1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000
+     1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000
+     1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000
+     1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000
+     1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000
+     1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   0.0000   0.0000
+     0.0000   0.0000   0.0000   0.0000
+
+          k = 0.2500 0.0000 0.2500 (  6421 PWs)   bands (ev):
+
+   -64.0517 -61.5696 -34.0159 -34.0158 -34.0158 -32.8977 -32.8976 -32.8976
+   -22.2306 -22.1852  -7.3596  -6.4289  -6.4191  -6.2865  -6.2090  -6.0840
+    -4.4492  -4.3247  -4.2814  -4.2142  -4.1850  -4.1112   4.7726   4.9704
+     4.9921   5.0875   5.1361   5.2564   6.6450   6.9308   6.9616   7.4095
+     7.4727   7.9255   9.0251   9.0734   9.3244   9.5476   9.6317   9.8501
+     9.8752   9.9653  10.0872  11.0079  11.0468  11.1061  12.5096  13.1419
+    16.2175  16.3813  16.4222  16.6666
+
+     occupation numbers 
+     1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000
+     1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000
+     1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000
+     1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000
+     1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000
+     1.0000   1.0000   1.0000   1.0000   0.9995   0.9814   0.0000   0.0000
+     0.0000   0.0000   0.0000   0.0000
+
+          k = 0.0000 0.5000 0.0000 (  6422 PWs)   bands (ev):
+
+   -64.0517 -61.5696 -34.0158 -34.0158 -34.0158 -32.8977 -32.8976 -32.8976
+   -22.2258 -22.1896  -7.3947  -6.5185  -6.3380  -6.3065  -6.3065  -6.2106
+    -4.3142  -4.2070  -4.2070  -4.1922  -4.1922  -3.9736   4.5713   4.7897
+     4.8257   5.2666   5.2666   5.6168   6.6908   6.8584   6.8584   7.3613
+     7.3613   7.9158   8.4431   8.6768   9.3655   9.3655   9.5191   9.5191
+    10.1677  10.3206  10.3206  10.9834  10.9834  11.0313  12.2146  13.7536
+    15.2666  16.7864  16.7952  16.9373
+
+     occupation numbers 
+     1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000
+     1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000
+     1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000
+     1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000
+     1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000
+     1.0000   1.0000   1.0000   1.0000   1.0000   0.9999   0.0000   0.0000
+     0.0000   0.0000   0.0000   0.0000
+
+          k =-0.1250 0.6250-0.1250 (  6391 PWs)   bands (ev):
+
+   -64.0517 -61.5696 -34.0158 -34.0158 -34.0157 -32.8976 -32.8976 -32.8975
+   -22.2202 -22.1947  -7.3908  -6.6784  -6.4119  -6.3606  -6.2861  -6.1823
+    -4.2631  -4.2029  -4.1684  -4.0961  -4.0477  -3.8954   4.4979   4.7200
+     4.8604   5.2987   5.3471   5.7048   6.6130   6.7651   7.0432   7.0861
+     7.2033   7.8844   8.3136   8.6724   9.1671   9.2013   9.2773   9.4250
+    10.0874  10.5275  10.5527  10.8543  10.8858  10.9289  12.4836  14.1961
+    14.6333  16.7522  17.2136  17.2857
+
+     occupation numbers 
+     1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000
+     1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000
+     1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000
+     1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000
+     1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000
+     1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   0.0000   0.0000
+     0.0000   0.0000   0.0000   0.0000
+
+          k = 0.7500-0.2500 0.7500 (  6409 PWs)   bands (ev):
+
+   -64.0517 -61.5696 -34.0159 -34.0158 -34.0157 -32.8977 -32.8976 -32.8976
+   -22.2131 -22.2014  -7.3131  -6.9211  -6.4789  -6.3469  -6.2352  -6.1801
+    -4.2238  -4.2132  -4.0913  -4.0400  -3.9437  -3.8675   4.4942   4.7902
+     4.9564   5.2549   5.4013   5.7637   6.3738   6.6639   6.7179   7.0706
+     7.4261   7.6479   8.5335   8.8062   8.8732   8.9626   9.0945   9.6407
+     9.9076  10.6017  10.6712  10.6930  10.7508  10.7996  13.1180  13.8389
+    14.9117  16.2906  17.6994  17.8688
+
+     occupation numbers 
+     1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000
+     1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000
+     1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000
+     1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000
+     1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000
+     1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   0.0000   0.0000
+     0.0000   0.0000   0.0000   0.0000
+
+          k = 0.6250-0.1250 0.6250 (  6418 PWs)   bands (ev):
+
+   -64.0517 -61.5696 -34.0160 -34.0159 -34.0157 -32.8977 -32.8977 -32.8976
+   -22.2089 -22.2055  -7.1661  -7.1044  -6.5076  -6.3234  -6.2127  -6.1764
+    -4.2754  -4.1770  -4.0385  -4.0294  -3.9268  -3.9131   4.5318   4.9653
+     5.0716   5.1378   5.3679   5.8657   6.2634   6.5542   6.7141   6.9500
+     7.1352   7.8021   8.5180   8.7979   8.9194   9.0549   9.2339   9.6832
+    10.0124  10.4209  10.4780  10.4902  10.7656  10.9160  13.2689  13.9111
+    15.5106  15.6191  17.8367  18.2339
+
+     occupation numbers 
+     1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000
+     1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000
+     1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000
+     1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000
+     1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000
+     1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   0.0000   0.0000
+     0.0000   0.0000   0.0000   0.0000
+
+          k = 0.5000 0.0000 0.5000 (  6427 PWs)   bands (ev):
+
+   -64.0517 -61.5696 -34.0159 -34.0159 -34.0157 -32.8978 -32.8977 -32.8976
+   -22.2165 -22.1981  -7.2537  -6.9099  -6.4989  -6.3013  -6.2604  -6.1236
+    -4.3406  -4.1803  -4.0818  -4.0388  -4.0245  -3.9591   4.6180   4.9738
+     5.1323   5.1681   5.2808   5.9771   6.1880   6.6595   6.7785   6.8596
+     6.9096   7.9460   8.4585   8.8096   9.2465   9.3189   9.4651   9.5932
+    10.1938  10.2118  10.2499  10.4119  10.8201  10.9779  12.9323  14.6969
+    14.8694  16.0068  17.3439  18.2306
+
+     occupation numbers 
+     1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000
+     1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000
+     1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000
+     1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000
+     1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000
+     1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   0.0000   0.0000
+     0.0000   0.0000   0.0000   0.0000
+
+          k = 0.0000 0.7500 0.0000 (  6410 PWs)   bands (ev):
+
+   -64.0516 -61.5696 -34.0159 -34.0158 -34.0158 -32.8977 -32.8976 -32.8976
+   -22.2179 -22.1969  -7.4530  -6.6485  -6.4241  -6.4241  -6.3259  -6.1735
+    -4.1910  -4.1910  -4.1804  -4.0087  -4.0087  -3.8195   4.2869   4.5694
+     4.8212   5.3930   5.3930   5.5869   6.7988   6.7988   7.1694   7.1694
+     7.4536   7.9150   7.9381   8.4306   8.9305   8.9305   9.3483   9.3483
+    10.1394  10.7614  10.7614  10.9157  10.9192  10.9192  12.2185  13.8501
+    14.5066  16.9251  17.4353  17.5058
+
+     occupation numbers 
+     1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000
+     1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000
+     1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000
+     1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000
+     1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000
+     1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   0.0000   0.0000
+     0.0000   0.0000   0.0000   0.0000
+
+          k = 0.8750-0.1250 0.8750 (  6426 PWs)   bands (ev):
+
+   -64.0517 -61.5696 -34.0160 -34.0159 -34.0158 -32.8978 -32.8977 -32.8976
+   -22.2143 -22.2003  -7.4381  -6.8023  -6.4739  -6.3767  -6.2936  -6.1685
+    -4.1974  -4.1516  -4.1458  -3.9654  -3.9481  -3.7925   4.2308   4.5672
+     4.8574   5.3807   5.4259   5.5767   6.6738   6.7675   6.9474   7.1050
+     7.8082   7.8951   8.0537   8.4964   8.6868   8.7400   9.2261   9.3908
+    10.0706  10.7605  10.7731  10.8342  10.9437  10.9710  12.4785  13.3887
+    14.7685  16.7581  17.7040  17.8501
+
+     occupation numbers 
+     1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000
+     1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000
+     1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000
+     1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000
+     1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000
+     1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   0.0000   0.0000
+     0.0000   0.0000   0.0000   0.0000
+
+          k = 0.7500 0.0000 0.7500 (  6447 PWs)   bands (ev):
+
+   -64.0517 -61.5696 -34.0160 -34.0159 -34.0158 -32.8978 -32.8978 -32.8976
+   -22.2101 -22.2043  -7.3305  -6.9913  -6.5054  -6.2846  -6.2357  -6.2223
+    -4.2306  -4.1410  -4.0710  -3.9788  -3.9325  -3.8324   4.3201   4.7399
+     4.9564   5.2697   5.4139   5.6466   6.5514   6.5979   6.7202   7.0451
+     7.6245   7.9546   8.4608   8.4890   8.6835   8.8057   9.0565   9.6318
+     9.9063  10.6446  10.6616  10.6805  10.8938  10.9897  13.1087  13.1652
+    15.1527  16.2955  17.9804  18.1336
+
+     occupation numbers 
+     1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000
+     1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000
+     1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000
+     1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000
+     1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000
+     1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   0.0000   0.0000
+     0.0000   0.0000   0.0000   0.0000
+
+          k = 0.0000-1.0000 0.0000 (  6434 PWs)   bands (ev):
+
+   -64.0517 -61.5696 -34.0161 -34.0158 -34.0158 -32.8978 -32.8976 -32.8976
+   -22.2146 -22.2001  -7.4857  -6.7069  -6.4681  -6.4681  -6.3209  -6.1340
+    -4.1847  -4.1847  -4.1232  -3.9367  -3.9367  -3.7608   4.1356   4.4751
+     4.8194   5.4378   5.4378   5.5190   6.8259   6.8259   7.0990   7.0990
+     7.7486   7.9151   8.0170   8.3352   8.6610   8.6610   9.3302   9.3302
+    10.1278  10.8049  10.8049  10.8712  11.0285  11.0285  12.2198  13.2096
+    14.6984  16.9256  17.7067  17.8256
+
+     occupation numbers 
+     1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000
+     1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000
+     1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000
+     1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000
+     1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000
+     1.0000   1.0000   1.0000   1.0000   0.9999   0.9999   0.0000   0.0000
+     0.0000   0.0000   0.0000   0.0000
+
+          k =-0.2500 0.5000 0.0000 (  6394 PWs)   bands (ev):
+
+   -64.0517 -61.5696 -34.0158 -34.0158 -34.0157 -32.8976 -32.8976 -32.8976
+   -22.2231 -22.1920  -7.3484  -6.6527  -6.4313  -6.3035  -6.2907  -6.1306
+    -4.3540  -4.1986  -4.1627  -4.1499  -4.1133  -3.9751   4.6529   4.8548
+     4.9399   5.2412   5.2572   5.7211   6.4329   6.7998   6.8643   7.0939
+     7.1766   7.9311   8.5346   8.9784   9.0893   9.4466   9.4751   9.6624
+    10.0173  10.1841  10.2939  10.7996  10.9122  11.0033  12.6038  14.0273
+    15.2089  16.5884  16.9495  17.0505
+
+     occupation numbers 
+     1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000
+     1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000
+     1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000
+     1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000
+     1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000
+     1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   0.0000   0.0000
+     0.0000   0.0000   0.0000   0.0000
+
+          k = 0.6250-0.3750 0.8750 (  6420 PWs)   bands (ev):
+
+   -64.0517 -61.5696 -34.0159 -34.0158 -34.0157 -32.8977 -32.8977 -32.8976
+   -22.2155 -22.1991  -7.2797  -6.9017  -6.4617  -6.3608  -6.2356  -6.1483
+    -4.2920  -4.1957  -4.1019  -4.0664  -3.9779  -3.9162   4.6031   4.8827
+     5.0298   5.2105   5.3468   5.8896   6.2661   6.6518   6.7953   6.9262
+     7.0719   7.7968   8.5069   8.9313   9.0851   9.1580   9.2091   9.7775
+     9.8868  10.4013  10.5020  10.5171  10.7764  10.9064  13.0266  14.4105
+    14.8239  16.1622  17.4544  17.7353
+
+     occupation numbers 
+     1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000
+     1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000
+     1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000
+     1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000
+     1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000
+     1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   0.0000   0.0000
+     0.0000   0.0000   0.0000   0.0000
+
+          k = 0.5000-0.2500 0.7500 (  6414 PWs)   bands (ev):
+
+   -64.0517 -61.5696 -34.0160 -34.0158 -34.0157 -32.8978 -32.8976 -32.8976
+   -22.2073 -22.2071  -7.1604  -7.0946  -6.4733  -6.3778  -6.1911  -6.1817
+    -4.2322  -4.2274  -4.0560  -4.0532  -3.9117  -3.9066   4.5936   4.9536
+     5.0569   5.1508   5.3954   5.9121   6.2058   6.5912   6.6478   6.8320
+     7.3728   7.5259   8.7017   8.7709   8.9525   8.9946   9.4675   9.4921
+    10.1568  10.1669  10.5947  10.6052  10.6965  10.7802  13.6264  13.7371
+    15.5231  15.5485  17.9770  17.9881
+
+     occupation numbers 
+     1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000
+     1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000
+     1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000
+     1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000
+     1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000
+     1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   0.0000   0.0000
+     0.0000   0.0000   0.0000   0.0000
+
+          k = 0.7500-0.2500 1.0000 (  6434 PWs)   bands (ev):
+
+   -64.0517 -61.5696 -34.0160 -34.0159 -34.0158 -32.8978 -32.8977 -32.8977
+   -22.2156 -22.1991  -7.3826  -6.8386  -6.4075  -6.3896  -6.2649  -6.1886
+    -4.2093  -4.1824  -4.1494  -3.9994  -3.9865  -3.8443   4.3769   4.6863
+     4.9025   5.3003   5.3962   5.6883   6.5213   6.7558   6.9623   6.9878
+     7.4636   7.9344   8.1800   8.7465   8.8740   8.9205   9.0216   9.6195
+     9.9884  10.6379  10.7432  10.7605  10.8404  10.9287  12.6147  13.8586
+    14.7502  16.5939  17.5578  17.7542
+
+     occupation numbers 
+     1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000
+     1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000
+     1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000
+     1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000
+     1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000
+     1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   0.0000   0.0000
+     0.0000   0.0000   0.0000   0.0000
+
+          k = 0.6250-0.1250 0.8750 (  6420 PWs)   bands (ev):
+
+   -64.0517 -61.5696 -34.0160 -34.0159 -34.0158 -32.8977 -32.8977 -32.8976
+   -22.2101 -22.2043  -7.2920  -7.0430  -6.4450  -6.3297  -6.2392  -6.2085
+    -4.1979  -4.1701  -4.0766  -4.0055  -3.9162  -3.8493   4.3490   4.8118
+     4.9775   5.1751   5.4298   5.7127   6.4739   6.6357   6.7502   6.8627
+     7.7766   7.8427   8.3587   8.5580   8.7411   8.8824   9.0616   9.7520
+     9.8544  10.4261  10.7433  10.7867  10.8309  10.9437  13.0199  13.3518
+    15.2830  16.1516  17.9343  18.2511
+
+     occupation numbers 
+     1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000
+     1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000
+     1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000
+     1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000
+     1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000
+     1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   0.0000   0.0000
+     0.0000   0.0000   0.0000   0.0000
+
+          k = 0.5000 0.0000 0.7500 (  6421 PWs)   bands (ev):
+
+   -64.0517 -61.5696 -34.0159 -34.0159 -34.0158 -32.8977 -32.8977 -32.8976
+   -22.2099 -22.2045  -7.2020  -7.1150  -6.4636  -6.3060  -6.2542  -6.1827
+    -4.2442  -4.1618  -4.0561  -4.0113  -3.9176  -3.8979   4.4268   4.9871
+     5.0343   5.0421   5.4002   5.8158   6.3669   6.6021   6.7611   6.7773
+     7.4581   7.9524   8.3644   8.7257   8.7289   8.9319   9.4424   9.4621
+    10.1612  10.1788  10.6153  10.6982  10.8170  10.9562  13.0183  13.6994
+    15.5150  15.8029  17.8532  18.2771
+
+     occupation numbers 
+     1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000
+     1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000
+     1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000
+     1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000
+     1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000
+     1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   0.0000   0.0000
+     0.0000   0.0000   0.0000   0.0000
+
+          k =-0.2500-1.0000 0.0000 (  6436 PWs)   bands (ev):
+
+   -64.0517 -61.5696 -34.0160 -34.0159 -34.0159 -32.8978 -32.8977 -32.8976
+   -22.2124 -22.2021  -7.4076  -6.9079  -6.4232  -6.4001  -6.2610  -6.1877
+    -4.1759  -4.1446  -4.1323  -3.9700  -3.9208  -3.7940   4.2196   4.6130
+     4.8931   5.3290   5.4453   5.5814   6.5918   6.8163   6.9036   6.9180
+     7.9267   7.9352   8.1223   8.5779   8.6511   8.6631   8.9946   9.6003
+     9.9790  10.6346  10.8085  10.8174  10.9516  11.0100  12.6094  13.1987
+    14.9719  16.5959  17.8343  18.0705
+
+     occupation numbers 
+     1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000
+     1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000
+     1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000
+     1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000
+     1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000
+     1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   0.0000   0.0000
+     0.0000   0.0000   0.0000   0.0000
+
+          k =-0.5000-1.0000 0.0000 (  6392 PWs)   bands (ev):
+
+   -64.0517 -61.5696 -34.0159 -34.0159 -34.0157 -32.8976 -32.8976 -32.8976
+   -22.2072 -22.2072  -7.2012  -7.1874  -6.3799  -6.3098  -6.3098  -6.2033
+    -4.1560  -4.1523  -4.0539  -4.0539  -3.8711  -3.8607   4.2900   4.9706
+     4.9706   4.9875   5.4530   5.7237   6.6074   6.6074   6.6253   6.8066
+     7.9513   7.9513   8.3662   8.3662   8.6633   8.7269   9.4154   9.4154
+    10.1584  10.1584  10.8292  10.8292  10.8329  10.9886  12.9253  13.1699
+    15.7419  15.7959  18.1459  18.1459
+
+     occupation numbers 
+     1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000
+     1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000
+     1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000
+     1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000
+     1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000
+     1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   0.0000   0.0000
+     0.0000   0.0000   0.0000   0.0000
+
+ ------ SPIN DOWN ----------
+
+
+          k = 0.0000 0.0000 0.0000 (  6375 PWs)   bands (ev):
+
+   -62.5310 -58.6180 -32.4352 -32.4352 -32.4352 -30.0085 -30.0085 -30.0085
+   -22.2284 -22.1717  -7.1069  -6.0619  -6.0619  -5.8130  -5.8130  -5.8130
+    -4.4571  -4.4571  -4.4571  -4.2152  -4.2152  -4.2152   5.0217   5.2929
+     5.2929   6.4495   6.4495   6.4495   7.2772   7.2772   7.2772   9.4448
+     9.4448   9.4448   9.9602   9.9602   9.9602  10.6076  10.6076  10.6076
+    11.2889  11.2889  11.2889  13.5294  13.5294  15.5005  15.5005  15.5005
+    16.0037  16.0037  16.5828  17.4159
+
+     occupation numbers 
+     1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000
+     1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000
+     1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000
+     1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000
+     1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000
+     0.0430   0.0430   0.0430   0.0000   0.0000   0.0000   0.0000   0.0000
+     0.0000   0.0000   0.0000   0.0000
+
+          k =-0.1250 0.1250-0.1250 (  6390 PWs)   bands (ev):
+
+   -62.5310 -58.6180 -32.4353 -32.4352 -32.4352 -30.0086 -30.0085 -30.0085
+   -22.2259 -22.1735  -7.1003  -6.0829  -6.0829  -5.9466  -5.8260  -5.8260
+    -4.4196  -4.4196  -4.3424  -4.2009  -4.2009  -4.1643   5.1308   5.3240
+     5.3240   6.4019   6.4771   6.4771   7.1647   7.2708   7.2708   9.2035
+     9.2035   9.4842   9.6393   9.8377   9.8377  10.4885  10.4885  10.5582
+    11.4200  11.4730  11.4730  13.7397  13.7397  15.4526  15.4654  15.4654
+    16.2001  16.2001  16.8476  17.5913
+
+     occupation numbers 
+     1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000
+     1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000
+     1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000
+     1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000
+     1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000
+     0.0000   0.0000   0.0000   0.0000   0.0000   0.0000   0.0000   0.0000
+     0.0000   0.0000   0.0000   0.0000
+
+          k =-0.2500 0.2500-0.2500 (  6396 PWs)   bands (ev):
+
+   -62.5310 -58.6180 -32.4354 -32.4352 -32.4352 -30.0087 -30.0085 -30.0085
+   -22.2188 -22.1788  -7.0671  -6.2328  -6.1312  -6.1312  -5.8551  -5.8551
+    -4.3302  -4.3302  -4.1695  -4.1695  -4.1171  -4.0408   5.4034   5.4034
+     5.4143   6.3221   6.5598   6.5598   6.8960   7.2505   7.2505   8.6929
+     8.6929   8.9397   9.5979   9.6409   9.6409  10.1952  10.1952  10.4204
+    11.6473  11.7851  11.7851  14.2763  14.2763  15.3495  15.3732  15.3732
+    16.7233  16.7233  17.2778  17.2778
+
+     occupation numbers 
+     1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000
+     1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000
+     1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000
+     1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000
+     1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000
+     0.0000   0.0000   0.0000   0.0000   0.0000   0.0000   0.0000   0.0000
+     0.0000   0.0000   0.0000   0.0000
+
+          k =-0.3750 0.3750-0.3750 (  6408 PWs)   bands (ev):
+
+   -62.5310 -58.6180 -32.4355 -32.4352 -32.4352 -30.0088 -30.0086 -30.0086
+   -22.2088 -22.1871  -6.9821  -6.5280  -6.1768  -6.1768  -5.8817  -5.8817
+    -4.2369  -4.2369  -4.1471  -4.1471  -3.9339  -3.9142   5.4896   5.4896
+     5.7010   6.3101   6.6817   6.6817   6.7225   7.2201   7.2201   8.1674
+     8.2210   8.2210   9.5437   9.5437   9.7717   9.8653   9.8653  10.2226
+    11.8330  12.0150  12.0150  14.9545  14.9545  15.2576  15.2739  15.2739
+    16.7144  16.7144  17.4207  17.4207
+
+     occupation numbers 
+     1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000
+     1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000
+     1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000
+     1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000
+     1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000
+     0.0000   0.0000   0.0000   0.0000   0.0000   0.0000   0.0000   0.0000
+     0.0000   0.0000   0.0000   0.0000
+
+          k = 0.5000-0.5000 0.5000 (  6394 PWs)   bands (ev):
+
+   -62.5310 -58.6180 -32.4355 -32.4351 -32.4351 -30.0088 -30.0085 -30.0085
+   -22.1981 -22.1971  -6.8794  -6.7097  -6.1949  -6.1949  -5.8922  -5.8922
+    -4.1893  -4.1893  -4.1479  -4.1479  -3.8694  -3.8573   5.5276   5.5276
+     5.8037   6.2523   6.7548   6.7548   6.8869   7.2031   7.2031   7.6972
+     8.0184   8.0184   9.6134   9.6134   9.6315   9.6315   9.9463  10.0382
+    11.9058  12.0978  12.0978  15.2216  15.2293  15.2293  15.4163  15.4163
+    16.2986  16.2986  18.0818  18.0819
+
+     occupation numbers 
+     1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000
+     1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000
+     1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000
+     1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000
+     1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000
+     0.0000   0.0000   0.0000   0.0000   0.0000   0.0000   0.0000   0.0000
+     0.0000   0.0000   0.0000   0.0000
+
+          k = 0.0000 0.2500 0.0000 (  6383 PWs)   bands (ev):
+
+   -62.5310 -58.6180 -32.4352 -32.4352 -32.4352 -30.0086 -30.0085 -30.0085
+   -22.2251 -22.1740  -7.1046  -6.1170  -6.0569  -5.8931  -5.8931  -5.8625
+    -4.4093  -4.3534  -4.3534  -4.2080  -4.2080  -4.1262   5.0761   5.2910
+     5.4540   6.3402   6.5065   6.5065   7.1124   7.2870   7.2870   9.2113
+     9.2113   9.3121   9.5287   9.8422   9.8422  10.4219  10.4219  10.5945
+    11.2723  11.6189  11.6189  13.5324  14.0084  15.4444  15.4444  15.4863
+    16.2476  16.2729  16.9500  17.2884
+
+     occupation numbers 
+     1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000
+     1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000
+     1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000
+     1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000
+     1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000
+     0.0849   0.0000   0.0000   0.0000   0.0000   0.0000   0.0000   0.0000
+     0.0000   0.0000   0.0000   0.0000
+
+          k =-0.1250 0.3750-0.1250 (  6389 PWs)   bands (ev):
+
+   -62.5310 -58.6180 -32.4353 -32.4352 -32.4352 -30.0086 -30.0085 -30.0085
+   -22.2199 -22.1777  -7.0959  -6.2097  -6.0849  -6.0741  -5.9414  -5.8442
+    -4.3685  -4.2482  -4.1935  -4.1768  -4.1696  -4.0278   5.1170   5.3201
+     5.6824   6.2390   6.5726   6.5861   6.9438   7.2730   7.2920   8.7537
+     8.7761   9.2033   9.3886   9.5918   9.7003  10.1542  10.1829  10.5152
+    11.4189  11.8840  11.9005  13.7441  14.5035  15.3806  15.3867  15.4400
+    16.6509  16.6746  16.9306  17.4777
+
+     occupation numbers 
+     1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000
+     1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000
+     1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000
+     1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000
+     1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000
+     0.0000   0.0000   0.0000   0.0000   0.0000   0.0000   0.0000   0.0000
+     0.0000   0.0000   0.0000   0.0000
+
+          k =-0.2500 0.5000-0.2500 (  6398 PWs)   bands (ev):
+
+   -62.5310 -58.6180 -32.4354 -32.4352 -32.4352 -30.0088 -30.0086 -30.0085
+   -22.2113 -22.1846  -7.0426  -6.4706  -6.1528  -6.1422  -5.9393  -5.8520
+    -4.2984  -4.1900  -4.1422  -4.1123  -3.9775  -3.9248   5.2108   5.3977
+     5.8317   6.2664   6.6405   6.6992   6.7949   7.2731   7.2831   8.1856
+     8.2776   8.7421   9.4191   9.5254   9.5683   9.7970   9.8885  10.3333
+    11.6904  12.0665  12.1136  14.2752  15.0799  15.3114  15.3197  15.3459
+    16.3964  17.2403  17.3326  17.3466
+
+     occupation numbers 
+     1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000
+     1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000
+     1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000
+     1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000
+     1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000
+     0.0000   0.0000   0.0000   0.0000   0.0000   0.0000   0.0000   0.0000
+     0.0000   0.0000   0.0000   0.0000
+
+          k = 0.6250-0.3750 0.6250 (  6396 PWs)   bands (ev):
+
+   -62.5310 -58.6180 -32.4355 -32.4352 -32.4352 -30.0088 -30.0086 -30.0085
+   -22.2011 -22.1938  -6.9265  -6.7176  -6.2018  -6.1561  -5.9115  -5.8812
+    -4.2264  -4.2104  -4.0825  -4.0714  -3.8784  -3.8644   5.2650   5.4855
+     5.8301   6.5076   6.5698   6.7480   6.7699   7.2486   7.3532   7.8616
+     8.0472   8.2307   9.4496   9.4765   9.5495   9.6102   9.8171  10.1029
+    11.9037  12.1186  12.1986  14.9406  15.1790  15.2524  15.2920  15.3122
+    16.2837  16.7368  17.8966  18.0108
+
+     occupation numbers 
+     1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000
+     1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000
+     1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000
+     1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000
+     1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000
+     0.0000   0.0000   0.0000   0.0000   0.0000   0.0000   0.0000   0.0000
+     0.0000   0.0000   0.0000   0.0000
+
+          k = 0.5000-0.2500 0.5000 (  6407 PWs)   bands (ev):
+
+   -62.5310 -58.6180 -32.4355 -32.4352 -32.4352 -30.0089 -30.0086 -30.0086
+   -22.2042 -22.1909  -6.9490  -6.6717  -6.2111  -6.1351  -5.9162  -5.8677
+    -4.2701  -4.1855  -4.0872  -4.0757  -3.9002  -3.8869   5.2366   5.5291
+     5.8479   6.4743   6.5394   6.7047   6.7890   7.2086   7.3183   7.8944
+     8.2054   8.2989   9.3503   9.4540   9.6231   9.7574   9.8558  10.0837
+    11.9441  12.0723  12.1365  14.6667  15.2246  15.2946  15.3086  15.4151
+    16.2947  16.8070  17.6713  17.8759
+
+     occupation numbers 
+     1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000
+     1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000
+     1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000
+     1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000
+     1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000
+     0.0000   0.0000   0.0000   0.0000   0.0000   0.0000   0.0000   0.0000
+     0.0000   0.0000   0.0000   0.0000
+
+          k = 0.3750-0.1250 0.3750 (  6407 PWs)   bands (ev):
+
+   -62.5310 -58.6180 -32.4354 -32.4352 -32.4352 -30.0087 -30.0086 -30.0086
+   -22.2142 -22.1823  -7.0486  -6.4057  -6.1829  -6.0777  -5.9488  -5.8217
+    -4.3515  -4.1860  -4.1596  -4.1120  -4.0387  -3.9782   5.1799   5.4941
+     5.7484   6.2760   6.5836   6.6129   6.8339   7.2092   7.3094   8.2068
+     8.6265   8.8538   9.4128   9.4306   9.6817   9.9276  10.0643  10.3189
+    11.7760  11.9363  11.9714  14.1104  14.9540  15.2750  15.3507  15.3855
+    16.6858  17.0406  17.1315  17.3278
+
+     occupation numbers 
+     1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000
+     1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000
+     1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000
+     1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000
+     1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000
+     0.0000   0.0000   0.0000   0.0000   0.0000   0.0000   0.0000   0.0000
+     0.0000   0.0000   0.0000   0.0000
+
+          k = 0.2500 0.0000 0.2500 (  6421 PWs)   bands (ev):
+
+   -62.5310 -58.6180 -32.4353 -32.4353 -32.4352 -30.0087 -30.0086 -30.0086
+   -22.2219 -22.1763  -7.0900  -6.1507  -6.1327  -6.0053  -5.9414  -5.7994
+    -4.4155  -4.2758  -4.2366  -4.2005  -4.1638  -4.0882   5.1542   5.4059
+     5.4667   6.3213   6.5017   6.5574   7.0058   7.2408   7.2974   8.7654
+     9.0511   9.3636   9.4376   9.6522   9.6875  10.2620  10.3440  10.4916
+    11.5461  11.6530  11.7527  13.7670  14.2741  15.3736  15.4176  15.4468
+    16.5032  16.5043  17.2358  17.2365
+
+     occupation numbers 
+     1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000
+     1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000
+     1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000
+     1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000
+     1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000
+     0.0000   0.0000   0.0000   0.0000   0.0000   0.0000   0.0000   0.0000
+     0.0000   0.0000   0.0000   0.0000
+
+          k = 0.0000 0.5000 0.0000 (  6422 PWs)   bands (ev):
+
+   -62.5310 -58.6180 -32.4353 -32.4353 -32.4353 -30.0087 -30.0086 -30.0086
+   -22.2173 -22.1794  -7.1345  -6.2301  -6.0523  -6.0523  -6.0447  -5.9277
+    -4.2907  -4.1917  -4.1917  -4.1355  -4.1355  -3.9355   4.9396   5.2864
+     5.8932   6.0736   6.6573   6.6573   7.0184   7.3159   7.3159   8.7745
+     8.7745   8.8012   9.0209   9.6878   9.6878   9.9524   9.9524  10.5632
+    11.2376  12.1491  12.1491  13.5383  14.7704  15.4061  15.4061  15.4532
+    16.4294  16.9011  16.9195  17.8894
+
+     occupation numbers 
+     1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000
+     1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000
+     1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000
+     1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000
+     1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000
+     0.2574   0.0000   0.0000   0.0000   0.0000   0.0000   0.0000   0.0000
+     0.0000   0.0000   0.0000   0.0000
+
+          k =-0.1250 0.6250-0.1250 (  6391 PWs)   bands (ev):
+
+   -62.5310 -58.6180 -32.4354 -32.4353 -32.4353 -30.0087 -30.0086 -30.0085
+   -22.2115 -22.1836  -7.1375  -6.4084  -6.1498  -6.0916  -6.0072  -5.9050
+    -4.2411  -4.1858  -4.1488  -4.0375  -3.9940  -3.8512   4.8784   5.3149
+     5.9153   5.9980   6.7447   6.7571   7.1246   7.3279   7.4013   8.2407
+     8.3944   8.8593   9.1328   9.3987   9.5550   9.6275   9.6730  10.4826
+    11.3851  12.3146  12.3318  13.7460  14.9937  15.3987  15.4096  15.4147
+    16.0545  17.3518  17.3983  17.7658
+
+     occupation numbers 
+     1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000
+     1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000
+     1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000
+     1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000
+     1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000
+     0.0001   0.0000   0.0000   0.0000   0.0000   0.0000   0.0000   0.0000
+     0.0000   0.0000   0.0000   0.0000
+
+          k = 0.7500-0.2500 0.7500 (  6409 PWs)   bands (ev):
+
+   -62.5310 -58.6180 -32.4355 -32.4353 -32.4352 -30.0088 -30.0087 -30.0086
+   -22.2038 -22.1903  -7.0648  -6.6622  -6.2162  -6.0710  -5.9585  -5.9065
+    -4.2033  -4.1940  -4.0626  -3.9841  -3.8956  -3.8198   4.8910   5.3931
+     5.8615   6.1316   6.6841   6.8227   7.0128   7.3163   7.5736   8.0406
+     8.1425   8.7531   9.1161   9.3151   9.3320   9.4392   9.4758  10.3015
+    11.6745  12.3298  12.3969  14.2665  14.7934  15.3185  15.3956  15.4064
+    16.1991  17.3355  17.8620  17.9937
+
+     occupation numbers 
+     1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000
+     1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000
+     1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000
+     1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000
+     1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000
+     0.0000   0.0000   0.0000   0.0000   0.0000   0.0000   0.0000   0.0000
+     0.0000   0.0000   0.0000   0.0000
+
+          k = 0.6250-0.1250 0.6250 (  6418 PWs)   bands (ev):
+
+   -62.5310 -58.6180 -32.4355 -32.4354 -32.4352 -30.0088 -30.0087 -30.0086
+   -22.1985 -22.1956  -6.9245  -6.8415  -6.2406  -6.0533  -5.9349  -5.8996
+    -4.2519  -4.1616  -3.9919  -3.9887  -3.8827  -3.8637   4.9396   5.4840
+     5.9011   6.4329   6.4542   6.7720   6.8419   7.2653   7.4778   8.1909
+     8.2141   8.4683   8.9806   9.1851   9.4312   9.5045   9.7631  10.0712
+    11.9185  12.2161  12.3407  14.3905  14.9293  15.2415  15.3734  15.4061
+    16.6589  16.7458  18.0108  18.3555
+
+     occupation numbers 
+     1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000
+     1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000
+     1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000
+     1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000
+     1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000
+     0.0000   0.0000   0.0000   0.0000   0.0000   0.0000   0.0000   0.0000
+     0.0000   0.0000   0.0000   0.0000
+
+          k = 0.5000 0.0000 0.5000 (  6427 PWs)   bands (ev):
+
+   -62.5310 -58.6180 -32.4354 -32.4354 -32.4352 -30.0089 -30.0087 -30.0086
+   -22.2069 -22.1881  -6.9983  -6.6545  -6.2253  -6.0439  -5.9711  -5.8448
+    -4.3138  -4.1663  -4.0408  -3.9859  -3.9835  -3.9200   5.0279   5.5305
+     5.9548   6.2554   6.6615   6.6679   6.7726   7.2122   7.3907   7.9238
+     8.4641   8.8079   9.0330   9.1812   9.6193   9.8113   9.8482  10.0817
+    12.0119  12.0288  12.1722  14.1270  15.2221  15.3578  15.4011  15.4012
+    16.2903  17.0784  17.5230  17.8208
+
+     occupation numbers 
+     1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000
+     1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000
+     1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000
+     1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000
+     1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000
+     0.0000   0.0000   0.0000   0.0000   0.0000   0.0000   0.0000   0.0000
+     0.0000   0.0000   0.0000   0.0000
+
+          k = 0.0000 0.7500 0.0000 (  6410 PWs)   bands (ev):
+
+   -62.5310 -58.6180 -32.4355 -32.4353 -32.4353 -30.0088 -30.0086 -30.0086
+   -22.2094 -22.1846  -7.2049  -6.3614  -6.1820  -6.1820  -6.0324  -5.8889
+    -4.1742  -4.1742  -4.1673  -3.9472  -3.9472  -3.7708   4.6753   5.2818
+     5.8036   5.8995   6.8397   6.8397   7.3368   7.3368   7.6727   8.2783
+     8.5251   8.5251   8.7613   9.3478   9.3478   9.6114   9.6114  10.5325
+    11.2094  12.4985  12.4985  13.5432  14.7239  15.4219  15.4816  15.4816
+    15.9383  17.5779  17.6199  17.9258
+
+     occupation numbers 
+     1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000
+     1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000
+     1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000
+     1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000
+     1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000
+     0.4746   0.0000   0.0000   0.0000   0.0000   0.0000   0.0000   0.0000
+     0.0000   0.0000   0.0000   0.0000
+
+          k = 0.8750-0.1250 0.8750 (  6426 PWs)   bands (ev):
+
+   -62.5310 -58.6180 -32.4355 -32.4354 -32.4353 -30.0089 -30.0087 -30.0086
+   -22.2056 -22.1877  -7.1930  -6.5351  -6.2269  -6.1152  -6.0067  -5.8880
+    -4.1792  -4.1350  -4.1302  -3.9047  -3.8896  -3.7414   4.6279   5.3112
+     5.7825   5.8886   6.8250   6.8969   7.2618   7.3308   7.8966   8.1005
+     8.3223   8.7606   8.9661   9.0788   9.1377   9.3349   9.5094  10.4620
+    11.3636  12.5306  12.5523  13.7448  14.4269  15.3838  15.4998  15.5062
+    16.0837  17.7657  17.8620  17.9732
+
+     occupation numbers 
+     1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000
+     1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000
+     1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000
+     1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000
+     1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000
+     0.0005   0.0000   0.0000   0.0000   0.0000   0.0000   0.0000   0.0000
+     0.0000   0.0000   0.0000   0.0000
+
+          k = 0.7500 0.0000 0.7500 (  6447 PWs)   bands (ev):
+
+   -62.5310 -58.6180 -32.4355 -32.4354 -32.4353 -30.0089 -30.0088 -30.0086
+   -22.2007 -22.1926  -7.0858  -6.7331  -6.2489  -6.0078  -5.9551  -5.9518
+    -4.2103  -4.1301  -4.0425  -3.9220  -3.8794  -3.7804   4.7247   5.3913
+     5.8530   6.0651   6.6090   6.8627   7.0987   7.3158   7.6791   8.2277
+     8.3960   8.7545   8.8624   9.0419   9.1673   9.3655   9.3998  10.2937
+    11.6655  12.4214  12.4952  14.2616  14.2901  15.3097  15.4554  15.4781
+    16.3717  17.3413  18.1444  18.2544
+
+     occupation numbers 
+     1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000
+     1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000
+     1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000
+     1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000
+     1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000
+     0.0000   0.0000   0.0000   0.0000   0.0000   0.0000   0.0000   0.0000
+     0.0000   0.0000   0.0000   0.0000
+
+          k = 0.0000-1.0000 0.0000 (  6434 PWs)   bands (ev):
+
+   -62.5310 -58.6180 -32.4356 -32.4353 -32.4353 -30.0090 -30.0086 -30.0086
+   -22.2062 -22.1867  -7.2419  -6.4209  -6.2300  -6.2300  -6.0273  -5.8481
+    -4.1670  -4.1670  -4.1147  -3.8745  -3.8745  -3.7089   4.5343   5.2798
+     5.6907   5.8492   6.9357   6.9357   7.3217   7.3217   8.0520   8.1656
+     8.5493   8.5493   8.6612   9.0150   9.0150   9.5635   9.5635  10.5199
+    11.1993  12.6071  12.6071  13.5450  14.2803  15.4096  15.5437  15.5437
+    16.0312  17.8608  17.9237  17.9469
+
+     occupation numbers 
+     1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000
+     1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000
+     1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000
+     1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000
+     1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000
+     0.5581   0.0000   0.0000   0.0000   0.0000   0.0000   0.0000   0.0000
+     0.0000   0.0000   0.0000   0.0000
+
+          k =-0.2500 0.5000 0.0000 (  6394 PWs)   bands (ev):
+
+   -62.5310 -58.6180 -32.4353 -32.4353 -32.4352 -30.0086 -30.0086 -30.0086
+   -22.2142 -22.1819  -7.0891  -6.3872  -6.1504  -6.0479  -6.0034  -5.8524
+    -4.3252  -4.1841  -4.1374  -4.0956  -4.0655  -3.9375   5.0394   5.3756
+     5.8856   6.1385   6.6412   6.6992   6.8832   7.2729   7.3326   8.2295
+     8.6857   8.8937   9.3751   9.4264   9.5328   9.8525   9.9275  10.4259
+    11.5506  12.0893  12.1385  13.8472  14.9836  15.3198  15.3847  15.4171
+    16.4098  17.0887  17.1548  17.6068
+
+     occupation numbers 
+     1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000
+     1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000
+     1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000
+     1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000
+     1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000
+     0.0000   0.0000   0.0000   0.0000   0.0000   0.0000   0.0000   0.0000
+     0.0000   0.0000   0.0000   0.0000
+
+          k = 0.6250-0.3750 0.8750 (  6420 PWs)   bands (ev):
+
+   -62.5310 -58.6180 -32.4354 -32.4353 -32.4352 -30.0088 -30.0087 -30.0086
+   -22.2061 -22.1886  -7.0270  -6.6450  -6.1846  -6.0971  -5.9564  -5.8728
+    -4.2663  -4.1781  -4.0682  -4.0160  -3.9313  -3.8731   5.0042   5.4494
+     5.9118   6.2083   6.7078   6.7467   6.8251   7.3173   7.3933   7.9532
+     8.3124   8.7238   9.1081   9.3327   9.5156   9.6162   9.7087  10.2206
+    11.8093  12.1395  12.3140  14.1947  15.1824  15.3011  15.3396  15.4072
+    16.1982  17.2171  17.6267  17.8476
+
+     occupation numbers 
+     1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000
+     1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000
+     1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000
+     1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000
+     1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000
+     0.0000   0.0000   0.0000   0.0000   0.0000   0.0000   0.0000   0.0000
+     0.0000   0.0000   0.0000   0.0000
+
+          k = 0.5000-0.2500 0.7500 (  6414 PWs)   bands (ev):
+
+   -62.5310 -58.6180 -32.4355 -32.4353 -32.4352 -30.0088 -30.0086 -30.0086
+   -22.1973 -22.1968  -6.9181  -6.8325  -6.1992  -6.1105  -5.9159  -5.9061
+    -4.2105  -4.2051  -4.0140  -4.0095  -3.8683  -3.8597   4.9982   5.4741
+     5.8849   6.4482   6.4950   6.7767   6.8086   7.3063   7.4466   8.0956
+     8.1891   8.3507   9.1483   9.3392   9.3620   9.4026   9.9317   9.9811
+    12.0011  12.0635  12.3745  14.6385  14.8245  15.2882  15.2942  15.4033
+    16.6382  16.7108  18.1513  18.1518
+
+     occupation numbers 
+     1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000
+     1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000
+     1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000
+     1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000
+     1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000
+     0.0000   0.0000   0.0000   0.0000   0.0000   0.0000   0.0000   0.0000
+     0.0000   0.0000   0.0000   0.0000
+
+          k = 0.7500-0.2500 1.0000 (  6434 PWs)   bands (ev):
+
+   -62.5310 -58.6180 -32.4355 -32.4354 -32.4353 -30.0088 -30.0087 -30.0087
+   -22.2065 -22.1874  -7.1342  -6.5777  -6.1433  -6.1264  -5.9804  -5.9144
+    -4.1907  -4.1665  -4.1231  -3.9472  -3.9284  -3.7957   4.7703   5.3478
+     5.9217   5.9249   6.7356   6.8426   7.1352   7.3687   7.6141   8.0411
+     8.4652   8.6015   9.2366   9.2368   9.3355   9.3932   9.4204  10.3974
+    11.5194  12.3619  12.4912  13.8564  14.7867  15.3749  15.3991  15.4804
+    16.0881  17.6083  17.7238  17.8725
+
+     occupation numbers 
+     1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000
+     1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000
+     1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000
+     1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000
+     1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000
+     0.0000   0.0000   0.0000   0.0000   0.0000   0.0000   0.0000   0.0000
+     0.0000   0.0000   0.0000   0.0000
+
+          k = 0.6250-0.1250 0.8750 (  6420 PWs)   bands (ev):
+
+   -62.5310 -58.6180 -32.4355 -32.4354 -32.4352 -30.0088 -30.0087 -30.0086
+   -22.2004 -22.1930  -7.0460  -6.7883  -6.1784  -6.0602  -5.9649  -5.9314
+    -4.1791  -4.1547  -4.0437  -3.9557  -3.8626  -3.7976   4.7540   5.4084
+     5.9155   6.1039   6.5054   6.8997   7.0011   7.3882   7.5779   8.2851
+     8.3609   8.7820   8.8383   9.0522   9.1275   9.2777   9.6496  10.2006
+    11.7929  12.2580  12.5410  14.1630  14.4849  15.3260  15.3790  15.5043
+    16.4686  17.2122  18.1069  18.3811
+
+     occupation numbers 
+     1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000
+     1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000
+     1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000
+     1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000
+     1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000
+     0.0000   0.0000   0.0000   0.0000   0.0000   0.0000   0.0000   0.0000
+     0.0000   0.0000   0.0000   0.0000
+
+          k = 0.5000 0.0000 0.7500 (  6421 PWs)   bands (ev):
+
+   -62.5310 -58.6180 -32.4354 -32.4354 -32.4353 -30.0088 -30.0087 -30.0086
+   -22.1996 -22.1941  -6.9558  -6.8598  -6.1911  -6.0483  -5.9716  -5.9050
+    -4.2221  -4.1484  -4.0118  -3.9728  -3.8653  -3.8475   4.8343   5.4547
+     5.9549   6.2516   6.4394   6.8416   6.8851   7.3778   7.4763   8.2686
+     8.3221   8.7291   8.7826   9.0920   9.2800   9.3279   9.9453   9.9682
+    12.0294  12.0495  12.4784  14.1818  14.7679  15.2849  15.3580  15.4758
+    16.6510  16.9103  18.0315  18.4504
+
+     occupation numbers 
+     1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000
+     1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000
+     1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000
+     1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000
+     1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000
+     0.0000   0.0000   0.0000   0.0000   0.0000   0.0000   0.0000   0.0000
+     0.0000   0.0000   0.0000   0.0000
+
+          k =-0.2500-1.0000 0.0000 (  6436 PWs)   bands (ev):
+
+   -62.5310 -58.6180 -32.4355 -32.4353 -32.4353 -30.0089 -30.0087 -30.0086
+   -22.2034 -22.1896  -7.1632  -6.6484  -6.1801  -6.1208  -5.9789  -5.9115
+    -4.1595  -4.1224  -4.1175  -3.9121  -3.8620  -3.7419   4.6215   5.3400
+     5.8339   5.8967   6.6997   6.9479   7.1744   7.3616   7.7940   8.2427
+     8.5319   8.5739   8.9189   9.0065   9.2751   9.2754   9.3116  10.3878
+    11.5073  12.4538  12.6037  13.8476  14.3126  15.3650  15.4634  15.5436
+    16.2298  17.6172  17.9987  18.1969
+
+     occupation numbers 
+     1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000
+     1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000
+     1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000
+     1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000
+     1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000
+     0.0000   0.0000   0.0000   0.0000   0.0000   0.0000   0.0000   0.0000
+     0.0000   0.0000   0.0000   0.0000
+
+          k =-0.5000-1.0000 0.0000 (  6392 PWs)   bands (ev):
+
+   -62.5310 -58.6180 -32.4354 -32.4354 -32.4352 -30.0086 -30.0086 -30.0086
+   -22.1965 -22.1965  -6.9642  -6.9274  -6.0887  -6.0523  -6.0523  -5.9224
+    -4.1435  -4.1386  -4.0091  -4.0091  -3.8203  -3.8041   4.6991   5.4164
+     5.9993   6.2230   6.2230   6.9500   6.9603   7.4978   7.4978   8.5141
+     8.6335   8.6335   8.8295   8.8295   9.0224   9.0813   9.9591   9.9591
+    12.0419  12.0419  12.6004  14.0571  14.3957  15.3521  15.3521  15.5435
+    16.8308  16.9194  18.3287  18.3287
+
+     occupation numbers 
+     1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000
+     1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000
+     1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000
+     1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000
+     1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000
+     0.0000   0.0000   0.0000   0.0000   0.0000   0.0000   0.0000   0.0000
+     0.0000   0.0000   0.0000   0.0000
+
+     the Fermi energy is    11.2063 ev
+
+!    total energy              =   -1450.79522733 Ry
+     total all-electron energy =    -24785.640000 Ry
+     estimated scf accuracy    <          9.1E-10 Ry
+     smearing contrib. (-TS)   =      -0.00011275 Ry
+     internal energy E=F+TS    =   -1450.79511458 Ry
+
+     The total energy is F=E-TS. E is the sum of the following terms:
+     one-electron contribution =    -235.61648864 Ry
+     hartree contribution      =     170.56186259 Ry
+     xc contribution           =    -133.52028535 Ry
+     ewald contribution        =    -500.76415747 Ry
+     Hubbard energy            =       0.20421845 Ry
+     one-center paw contrib.   =    -751.66026417 Ry
+      -> PAW hartree energy AE =     295.39377523 Ry
+      -> PAW hartree energy PS =    -293.33615556 Ry
+      -> PAW xc energy AE      =    -570.96601330 Ry
+      -> PAW xc energy PS      =      65.90899758 Ry
+      -> total E_H with PAW    =     172.61948227 Ry
+      -> total E_XC with PAW   =    -638.57730106 Ry
+
+     total magnetization       =     5.97 Bohr mag/cell
+     absolute magnetization    =     6.08 Bohr mag/cell
+
+     convergence has been achieved in  15 iterations
+
+     Forces acting on atoms (cartesian axes, Ry/au):
+
+     atom    1 type  1   force =     0.00000000    0.00000000    0.00000000
+     atom    2 type  2   force =     0.00000000    0.00000000    0.00000000
+     atom    3 type  3   force =     0.00000000    0.00000000    0.00000000
+     atom    4 type  3   force =     0.00000000    0.00000000   -0.00000000
+     atom    5 type  4   force =     0.01260540    0.00000000    0.00000000
+     atom    6 type  4   force =     0.00000000    0.01260540    0.00000000
+     atom    7 type  4   force =    -0.00000000   -0.00000000    0.01260540
+     atom    8 type  4   force =    -0.01260540    0.00000000    0.00000000
+     atom    9 type  4   force =    -0.00000000   -0.01260540   -0.00000000
+     atom   10 type  4   force =     0.00000000    0.00000000   -0.01260540
+     The non-local contrib.  to forces
+     atom    1 type  1   force =     0.00000000    0.00000000    0.00000000
+     atom    2 type  2   force =     0.00000000    0.00000000    0.00000000
+     atom    3 type  3   force =     0.00000000    0.00000000    0.00000000
+     atom    4 type  3   force =    -0.00000000   -0.00000000   -0.00000000
+     atom    5 type  4   force =     0.31608814   -0.00000000    0.00000000
+     atom    6 type  4   force =     0.00000000    0.31608814    0.00000000
+     atom    7 type  4   force =     0.00000000    0.00000000    0.31608814
+     atom    8 type  4   force =    -0.31608814    0.00000000    0.00000000
+     atom    9 type  4   force =     0.00000000   -0.31608814    0.00000000
+     atom   10 type  4   force =     0.00000000    0.00000000   -0.31608814
+     The ionic contribution  to forces
+     atom    1 type  1   force =    -0.00000000   -0.00000000   -0.00000000
+     atom    2 type  2   force =    -0.00000000    0.00000000    0.00000000
+     atom    3 type  3   force =    -0.00000000    0.00000000    0.00000000
+     atom    4 type  3   force =     0.00000000    0.00000000    0.00000000
+     atom    5 type  4   force =    -1.69734157   -0.00000000    0.00000000
+     atom    6 type  4   force =    -0.00000000   -1.69734157    0.00000000
+     atom    7 type  4   force =     0.00000000    0.00000000   -1.69734157
+     atom    8 type  4   force =     1.69734157   -0.00000000   -0.00000000
+     atom    9 type  4   force =    -0.00000000    1.69734157    0.00000000
+     atom   10 type  4   force =    -0.00000000    0.00000000    1.69734157
+     The local contribution  to forces
+     atom    1 type  1   force =     0.00000000   -0.00000000    0.00000000
+     atom    2 type  2   force =     0.00000000    0.00000000    0.00000000
+     atom    3 type  3   force =     0.00000000    0.00000000    0.00000000
+     atom    4 type  3   force =     0.00000000    0.00000000    0.00000000
+     atom    5 type  4   force =     1.40129603   -0.00000000   -0.00000000
+     atom    6 type  4   force =    -0.00000000    1.40129603    0.00000000
+     atom    7 type  4   force =     0.00000000   -0.00000000    1.40129603
+     atom    8 type  4   force =    -1.40129603    0.00000000    0.00000000
+     atom    9 type  4   force =     0.00000000   -1.40129603    0.00000000
+     atom   10 type  4   force =     0.00000000    0.00000000   -1.40129603
+     The core correction contribution to forces
+     atom    1 type  1   force =    -0.00000000    0.00000000   -0.00000000
+     atom    2 type  2   force =    -0.00000000   -0.00000000   -0.00000000
+     atom    3 type  3   force =    -0.00000000   -0.00000000   -0.00000000
+     atom    4 type  3   force =    -0.00000000   -0.00000000   -0.00000000
+     atom    5 type  4   force =    -0.00346481    0.00000000    0.00000000
+     atom    6 type  4   force =     0.00000000   -0.00346481   -0.00000000
+     atom    7 type  4   force =     0.00000000   -0.00000000   -0.00346481
+     atom    8 type  4   force =     0.00346481   -0.00000000   -0.00000000
+     atom    9 type  4   force =    -0.00000000    0.00346481   -0.00000000
+     atom   10 type  4   force =     0.00000000    0.00000000    0.00346481
+     The Hubbard contrib.    to forces
+     atom    1 type  1   force =     0.00000000    0.00000000    0.00000000
+     atom    2 type  2   force =    -0.00000000   -0.00000000    0.00000000
+     atom    3 type  3   force =     0.00000000    0.00000000    0.00000000
+     atom    4 type  3   force =    -0.00000000   -0.00000000    0.00000000
+     atom    5 type  4   force =    -0.00399419    0.00000000    0.00000000
+     atom    6 type  4   force =     0.00000000   -0.00399419    0.00000000
+     atom    7 type  4   force =     0.00000000    0.00000000   -0.00399419
+     atom    8 type  4   force =     0.00399419   -0.00000000    0.00000000
+     atom    9 type  4   force =    -0.00000000    0.00399419   -0.00000000
+     atom   10 type  4   force =     0.00000000    0.00000000    0.00399419
+     The SCF correction term to forces
+     atom    1 type  1   force =    -0.00000000    0.00000000   -0.00000000
+     atom    2 type  2   force =    -0.00000000   -0.00000000    0.00000000
+     atom    3 type  3   force =    -0.00000000    0.00000000    0.00000000
+     atom    4 type  3   force =    -0.00000000    0.00000000   -0.00000000
+     atom    5 type  4   force =     0.00002180   -0.00000000    0.00000000
+     atom    6 type  4   force =     0.00000000    0.00002180    0.00000000
+     atom    7 type  4   force =    -0.00000000    0.00000000    0.00002180
+     atom    8 type  4   force =    -0.00002180   -0.00000000   -0.00000000
+     atom    9 type  4   force =     0.00000000   -0.00002180   -0.00000000
+     atom   10 type  4   force =     0.00000000   -0.00000000   -0.00002180
+
+     Total force =     0.030877     Total SCF correction =     0.000053
+
+
+     Computing stress (Cartesian axis) and pressure
+
+          total   stress  (Ry/bohr**3)                   (kbar)     P=       23.05
+   0.00015668   0.00000000   0.00000000           23.05        0.00        0.00
+   0.00000000   0.00015668  -0.00000000            0.00       23.05       -0.00
+   0.00000000  -0.00000000   0.00015668            0.00       -0.00       23.05
+
+     kinetic stress (kbar)  33611.77     -0.00      0.00
+                               -0.00  33611.77     -0.00
+                                0.00     -0.00  33611.77
+
+     local   stress (kbar) -12638.91     -0.00     -0.00
+                               -0.00 -12638.91      0.00
+                               -0.00      0.00 -12638.91
+
+     nonloc. stress (kbar)   5563.93     -0.00     -0.00
+                               -0.00   5563.93      0.00
+                               -0.00      0.00   5563.93
+
+     hartree stress (kbar)  10238.69     -0.00     -0.00
+                               -0.00  10238.69     -0.00
+                               -0.00     -0.00  10238.69
+
+     exc-cor stress (kbar)   -623.31     -0.00     -0.00
+                               -0.00   -623.31     -0.00
+                               -0.00     -0.00   -623.31
+
+     corecor stress (kbar)  -6033.28     -0.00     -0.00
+                               -0.00  -6033.28      0.00
+                               -0.00      0.00  -6033.28
+
+     ewald   stress (kbar) -30060.47     -0.00     -0.00
+                               -0.00 -30060.47      0.00
+                               -0.00      0.00 -30060.47
+
+     hubbard stress (kbar)    -35.37     -0.00      0.00
+                               -0.00    -35.37     -0.00
+                                0.00     -0.00    -35.37
+
+     DFT-D   stress (kbar)      0.00      0.00      0.00
+                                0.00      0.00      0.00
+                                0.00      0.00      0.00
+
+     XDM     stress (kbar)      0.00      0.00      0.00
+                                0.00      0.00      0.00
+                                0.00      0.00      0.00
+
+     dft-nl  stress (kbar)      0.00      0.00      0.00
+                                0.00      0.00      0.00
+                                0.00      0.00      0.00
+
+     TS-vdW  stress (kbar)      0.00      0.00      0.00
+                                0.00      0.00      0.00
+                                0.00      0.00      0.00
+
+     MDB     stress (kbar)      0.00      0.00      0.00
+                                0.00      0.00      0.00
+                                0.00      0.00      0.00
+
+     3D-RISM stress (kbar)      0.00      0.00      0.00
+                                0.00      0.00      0.00
+                                0.00      0.00      0.00
+
+
+     Writing all to output data dir ./tmp/Ru_FM.save/ :
+     XML data file, charge density, pseudopotentials, collected wavefunctions
+
+     init_run     :      6.00s CPU      6.37s WALL (       1 calls)
+     electrons    :    161.19s CPU    167.90s WALL (       1 calls)
+     forces       :     13.38s CPU     13.61s WALL (       1 calls)
+     stress       :     41.55s CPU     42.20s WALL (       1 calls)
+
+     Called by init_run:
+     wfcinit      :      3.47s CPU      3.60s WALL (       1 calls)
+     wfcinit:atom :      0.03s CPU      0.03s WALL (      29 calls)
+     wfcinit:wfcr :      2.72s CPU      2.84s WALL (      29 calls)
+     potinit      :      1.40s CPU      1.51s WALL (       1 calls)
+     hinit0       :      0.64s CPU      0.66s WALL (       1 calls)
+
+     Called by electrons:
+     c_bands      :    114.18s CPU    116.67s WALL (      15 calls)
+     sum_band     :     25.40s CPU     27.85s WALL (      15 calls)
+     v_of_rho     :      2.60s CPU      2.65s WALL (      16 calls)
+     v_h          :      0.07s CPU      0.07s WALL (      16 calls)
+     v_xc         :      2.85s CPU      2.94s WALL (      18 calls)
+     newd         :      4.39s CPU      6.09s WALL (      16 calls)
+     PAW_pot      :     15.56s CPU     15.71s WALL (      16 calls)
+     mix_rho      :      0.30s CPU      0.31s WALL (      15 calls)
+
+     Called by c_bands:
+     init_us_2    :      2.14s CPU      2.16s WALL (    1044 calls)
+     cegterg      :    101.26s CPU    103.71s WALL (     435 calls)
+
+     Called by sum_band:
+     sum_band:wei :      0.01s CPU      0.01s WALL (      15 calls)
+     sum_band:loo :     15.70s CPU     16.21s WALL (      15 calls)
+     sum_band:buf :      0.15s CPU      0.16s WALL (     435 calls)
+     sum_band:ini :      0.91s CPU      0.92s WALL (     435 calls)
+     sum_band:cal :      1.29s CPU      1.31s WALL (     435 calls)
+     sum_band:bec :      0.01s CPU      0.01s WALL (     435 calls)
+     addusdens    :      8.95s CPU     10.85s WALL (      15 calls)
+                                        0.00s GPU  (      15 calls)
+     addusd:skk   :      0.02s CPU      0.02s WALL (      60 calls)
+                                        0.00s GPU  (      60 calls)
+
+     Called by *egterg:
+     cdiaghg      :      4.96s CPU      5.00s WALL (    2054 calls)
+     cegterg:over :      3.64s CPU      3.68s WALL (    1619 calls)
+     cegterg:upda :      2.35s CPU      2.36s WALL (    1619 calls)
+     cegterg:last :      4.43s CPU      4.46s WALL (     876 calls)
+     h_psi        :     82.96s CPU     85.37s WALL (    2083 calls)
+     s_psi        :      3.47s CPU      3.50s WALL (    2228 calls)
+     g_psi        :      0.36s CPU      0.36s WALL (    1619 calls)
+
+     Called by h_psi:
+     h_psi:calbec :      3.84s CPU      3.91s WALL (    2083 calls)
+     vloc_psi     :     74.33s CPU     76.60s WALL (    2083 calls)
+     add_vuspsi   :      3.22s CPU      3.25s WALL (    2083 calls)
+     vhpsi        :      1.17s CPU      1.18s WALL (    2083 calls)
+
+     General routines
+     calbec       :     18.39s CPU     18.68s WALL (   33833 calls)
+     fft          :      1.25s CPU      1.31s WALL (     438 calls)
+     ffts         :      0.19s CPU      0.19s WALL (      62 calls)
+     fftw         :     72.43s CPU     74.69s WALL (  137334 calls)
+     interpolate  :      0.27s CPU      0.28s WALL (      32 calls)
+
+     Parallel routines
+
+     Hubbard U routines
+     new_ns       :      0.39s CPU      0.39s WALL (      15 calls)
+     vhpsi        :      1.17s CPU      1.18s WALL (    2083 calls)
+     force_hub    :     12.30s CPU     12.39s WALL (       1 calls)
+                                        0.00s GPU  (       1 calls)
+     stres_hub    :     37.13s CPU     37.38s WALL (       1 calls)
+                                        0.00s GPU  (       1 calls)
+
+     PAW routines
+     PAW_pot      :     15.56s CPU     15.71s WALL (      16 calls)
+     PAW_symme    :      0.04s CPU      0.04s WALL (      31 calls)
+
+     PWSCF        :   3m42.52s CPU   3m50.55s WALL
+
+
+   This run was terminated on:   4:34: 9  19Dec2026            
+
+=------------------------------------------------------------------------------=
+   JOB DONE.
+=------------------------------------------------------------------------------=
+Note: The following floating-point exceptions are signalling: IEEE_DENORMAL
+Note: The following floating-point exceptions are signalling: IEEE_DENORMAL
+Note: The following floating-point exceptions are signalling: IEEE_DENORMAL
