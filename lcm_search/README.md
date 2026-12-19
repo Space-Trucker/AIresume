@@ -28,9 +28,41 @@ Inputs are made by `make_inputs.py` and spin windows come from `analyze.py`. The
   - Reported B-site antisite disorder is the main obstacle to making it.
 - We found no new, robust, unipolar room-temperature LCM semiconductor.
 
-## HSE06 check of Sr2CrRuO6 (not completed)
-- k=4, nq=2: ran out of memory (about 14 GB) at the start of the exact-exchange step (`runs/Ru_FiM_hse_k4_OOM.out`).
-- k=2, nq=2: memory held at 5.4 GB, but the first exact-exchange iteration did not finish within the 2-hour wall limit (`runs/Ru_FiM_hse_k2_timeout.out`).
-  - The PBE+U control shows that k=2 reproduces the k=8 band edges to within 0.03 eV, so the grid was not the problem.
-- Likely cause: exact exchange with PAW pseudopotentials (including 4s4p semicore states) is very expensive in QE on 4 CPUs.
-  - A feasible route is norm-conserving pseudopotentials (SG15/PseudoDojo UPF) or a larger machine.
+## HSE06 check of Sr2CrRuO6
+- PAW attempts did not finish on 4 CPUs.
+  - k=4: ran out of memory (`runs/Ru_FiM_hse_k4_OOM.out`).
+  - k=2: no exact-exchange iteration finished within 2 hours (`runs/Ru_FiM_hse_k2_timeout.out`).
+- Switched to norm-conserving pseudopotentials, which make exact exchange about 100x faster.
+  - These are the PseudoDojo v0.4 scalar-relativistic ONCVPSP inputs (`pseudo_nc/*.in`), regenerated as UPF with oncvpsp.x (github.com/oncvpsp/oncvpsp, libxc stub, PBE).
+  - ecutwfc 90 Ry; k = 2x2x2 unshifted, which contains Γ, X and L, where the edges sit.
+- Validation with PBE+U (U = 3/3, k=2):
+
+  | Pseudopotentials | Gap (eV) | Hole window (eV) | Electron window (eV) | Edges |
+  |---|---|---|---|---|
+  | Norm-conserving | 0.966 | 0.077 | 1.026 | unipolar |
+  | PAW | 1.017 | 0.073 | 0.987 | unipolar |
+  | PAW at k=8 | 1.020 | 0.079 | 1.021 | unipolar |
+
+- HSE06 result (no +U, FiM, `runs/Ru_FiM_nc_hse_k2.out`):
+
+  | Spin | VBM (eV) | CBM (eV) |
+  |---|---|---|
+  | up | 9.800 (X) | 13.253 (Γ) |
+  | down | 10.120 (X) | 12.138 (L) |
+
+  - The gap is 2.02 eV and both edges are spin-down, so the edges are unipolar.
+  - The hole window is 0.32 eV and the electron window 1.11 eV.
+  - Net moment: 0.00 μB per cell (absolute 5.79). Ru moment +1.60 μB.
+- With HSE06, FM lies above FiM by 0.0388 Ry = 0.528 eV per cell, about 264 meV per magnetic ion (FM total moment 5.97 μB).
+  - This matches PBE+U (266 meV), so strong antiferromagnetic Cr–Ru coupling survives with the hybrid functional.
+
+### Verdict after HSE06
+- In ordered Sr2CrRuO6, HSE06 strengthens the unipolar result instead of removing it.
+  - Both band edges are in the same spin channel, with a hole window of 0.32 eV (PBE+U at U = 3 eV gave 0.08 eV).
+  - The gap is 2.0 eV, the compensation is exact without spin–orbit coupling, and the spin–orbit residual from PBE+U is about 0.02 μB.
+- On the computational side, this makes ordered Sr2CrRuO6 a candidate unipolar Luttinger-compensated magnetic semiconductor with strong exchange.
+- Caveats:
+  1. The k=2 grid was validated only at the PBE+U level.
+  2. HSE06 was not combined with spin–orbit coupling.
+  3. T_C was not computed. The exchange energy is only an indicator.
+  4. The main open issue is experimental: reported Cr/Ru antisite disorder. An antisite-energy calculation, and ordered growth such as layer-by-layer films, are the next steps.
