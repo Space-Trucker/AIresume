@@ -53,7 +53,7 @@ Inputs are made by `make_inputs.py` and spin windows come from `analyze.py`. The
   - The gap is 2.02 eV and both edges are spin-down, so the edges are unipolar.
   - The hole window is 0.32 eV and the electron window 1.11 eV.
   - Net moment: 0.00 μB per cell (absolute 5.79). Ru moment +1.60 μB.
-- With HSE06, FM lies above FiM by 0.0388 Ry = 0.528 eV per cell, about 264 meV per magnetic ion (FM total moment 5.97 μB).
+- With HSE06, FM lies above FiM by 0.0388 Ry = 0.528 eV per cell, about 264 meV per magnetic ion (FM total moment 6.00 μB).
   - This matches PBE+U (266 meV), so strong antiferromagnetic Cr–Ru coupling survives with the hybrid functional.
 
 ### Verdict after HSE06
