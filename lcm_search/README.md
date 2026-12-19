@@ -27,3 +27,10 @@ Inputs are made by `make_inputs.py` and spin windows come from `analyze.py`. The
   - Its edges are bipolar at U_B ≤ 1.5 and only marginally unipolar at U_B = 3.
   - Reported B-site antisite disorder is the main obstacle to making it.
 - We found no new, robust, unipolar room-temperature LCM semiconductor.
+
+## HSE06 check of Sr2CrRuO6 (not completed)
+- k=4, nq=2: ran out of memory (about 14 GB) at the start of the exact-exchange step (`runs/Ru_FiM_hse_k4_OOM.out`).
+- k=2, nq=2: memory held at 5.4 GB, but the first exact-exchange iteration did not finish within the 2-hour wall limit (`runs/Ru_FiM_hse_k2_timeout.out`).
+  - The PBE+U control shows that k=2 reproduces the k=8 band edges to within 0.03 eV, so the grid was not the problem.
+- Likely cause: exact exchange with PAW pseudopotentials (including 4s4p semicore states) is very expensive in QE on 4 CPUs.
+  - A feasible route is norm-conserving pseudopotentials (SG15/PseudoDojo UPF) or a larger machine.
