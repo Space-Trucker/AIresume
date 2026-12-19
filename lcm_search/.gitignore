@@ -1,2 +1,3 @@
 runs/pp
 runs/tmp/
+runs/*.out
