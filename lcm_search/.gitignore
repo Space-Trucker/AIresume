@@ -1,3 +1,4 @@
 runs/pp
 runs/tmp/
 runs/*.out
+runs/pp_nc

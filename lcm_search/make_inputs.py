@@ -3,7 +3,7 @@ import sys, pathlib
 PSEUDO = "./pp"  # symlink to pslibrary 1.0.0 PAW sets generated with ld1.x (QE 7.4.1): pp/pbe and pp/rel-pbe
 BOHR = 0.529177210903
 
-def pw_input(B, calc, mag, a_ang=7.82, x=0.248, ecut=60, k=8, U=(3.0, 1.5), soc=False, nbnd=None, prefix=None, kpath=None, extra="", hyb=0, nq=2, ecutfock=120):
+def pw_input(B, calc, mag, a_ang=7.82, x=0.248, ecut=60, k=8, U=(3.0, 1.5), soc=False, nbnd=None, prefix=None, kpath=None, extra="", hyb=0, nq=2, ecutfock=120, nc=0):
     prefix = prefix or f"{B}_{mag}"
     fct = "rel-pbe" if soc else "pbe"
     sB = 0.4 if mag == "FM" else 0.4
@@ -28,12 +28,16 @@ def pw_input(B, calc, mag, a_ang=7.82, x=0.248, ecut=60, k=8, U=(3.0, 1.5), soc=
     cell = "&CELL\n  cell_dofree = 'ibrav'\n  press_conv_thr = 0.2\n/\n" if calc == "vc-relax" else ""
     kblock = f"K_POINTS automatic\n{k} {k} {k} 0 0 0\n" if kpath is None else kpath
     hub = "" if hyb else f"HUBBARD (ortho-atomic)\nU Cr-3d {U[0]}\nU {B}-{'5d' if B=='Os' else '4d'} {U[1]}\n"
+    if nc:  # PseudoDojo v0.4 scalar-relativistic ONCVPSP inputs, regenerated as UPF with oncvpsp.x
+        species = f"ATOMIC_SPECIES\nCr 51.996 Cr-sp.upf\n{B} {190.23 if B=='Os' else 101.07} {B}-sp.upf\nSr 87.62 Sr-sp.upf\nO  15.999 O.upf\n"
+    else:
+        species = f"ATOMIC_SPECIES\nCr 51.996 Cr.{fct}-spn-kjpaw_psl.1.0.0.UPF\n{B} {190.23 if B=='Os' else 101.07} {B}.{fct}-spn-kjpaw_psl.1.0.0.UPF\nSr 87.62 Sr.{fct}-spn-kjpaw_psl.0.2.3.UPF\nO  15.999 O.{fct}-n-kjpaw_psl.0.1.UPF\n"
     occ = "  occupations = 'smearing'\n  smearing = 'gaussian'\n  degauss = 0.005\n"
     return f"""&CONTROL
   calculation = '{calc}'
   prefix = '{prefix}'
   outdir = './tmp'
-  pseudo_dir = '{PSEUDO}/{fct}'
+  pseudo_dir = '{"./pp_nc" if nc else PSEUDO + "/" + fct}'
   tprnfor = .true.
   tstress = .true.
   verbosity = 'high'
@@ -46,18 +50,13 @@ def pw_input(B, calc, mag, a_ang=7.82, x=0.248, ecut=60, k=8, U=(3.0, 1.5), soc=
   nat = 10
   ntyp = 4
   ecutwfc = {ecut}
-  ecutrho = {8*ecut}
+  ecutrho = {(4 if nc else 8)*ecut}
 {occ}{sys_extra}{spin}{extra}/
 &ELECTRONS
   conv_thr = 1e-9
   mixing_beta = 0.3
 /
-{ions}{cell}ATOMIC_SPECIES
-Cr 51.996 Cr.{fct}-spn-kjpaw_psl.1.0.0.UPF
-{B} {190.23 if B=='Os' else 101.07} {B}.{fct}-spn-kjpaw_psl.1.0.0.UPF
-Sr 87.62 Sr.{fct}-spn-kjpaw_psl.0.2.3.UPF
-O  15.999 O.{fct}-n-kjpaw_psl.0.1.UPF
-ATOMIC_POSITIONS alat
+{ions}{cell}{species}ATOMIC_POSITIONS alat
 {pos}
 {kblock}{hub}"""
 
