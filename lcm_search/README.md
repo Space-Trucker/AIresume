@@ -66,3 +66,28 @@ Inputs are made by `make_inputs.py` and spin windows come from `analyze.py`. The
   2. HSE06 was not combined with spin–orbit coupling.
   3. T_C was not computed. The exchange energy is only an indicator.
   4. The main open issue is experimental: reported Cr/Ru antisite disorder. An antisite-energy calculation, and ordered growth such as layer-by-layer films, are the next steps.
+
+## Cr/Ru antisite energy (Sr2CrRuO6)
+- Setup: 40-atom conventional cell (4 f.u.); one nearest-neighbour Cr/Ru pair swapped, so 25% of B sites are disordered.
+  - PBE+U (U_Cr = 3, U_Ru = 1.5 eV), NC PseudoDojo, ecut 90 Ry, k = 2x2x2, fixed cell, ions relaxed (`antisite/`).
+- The ordered reference cell needed no relaxation (forces below the threshold).
+- Spin choice in the swapped cell (unrelaxed):
+
+  | Spins of the swapped atoms | Energy vs ordered (eV per pair) |
+  |---|---|
+  | follow the site they moved onto (AFM to their new neighbours) | 1.30 |
+  | follow the element | 1.41 |
+
+- Relaxation of the site-spin configuration:
+
+  | Ionic step | 0 | 1 | 2 | 3 | 4 | 5 | 6 | 7 |
+  |---|---|---|---|---|---|---|---|---|
+  | ΔE (eV per pair) | 1.304 | 1.158 | 1.048 | 1.048 | 1.019 | 0.995 | 0.972 | 0.957 |
+  | Total force (Ry/bohr) | 0.117 | 0.072 | 0.049 | 0.039 | 0.030 | 0.019 | 0.008 | — |
+
+  - Container restarts cut it off twice (`swap_site_relax_part1.out`, `swap_site_relax2.out`).
+  - Estimated relaxed value: about 0.93–0.95 eV per antisite pair. This is an upper bound; the last steps changed it by 15–25 meV each.
+- Interpretation:
+  - About 0.95 eV per pair is a large ordering driving force at this dense concentration. The ground state strongly favours rock-salt Cr/Ru order.
+  - Reported disorder in bulk Sr2CrRuO6 is therefore more likely kinetic, set by the synthesis, than thermodynamic. This suggests long annealing below the order–disorder transition, or ordered epitaxial growth.
+  - Caveats: high defect concentration and an isolated antisite not computed; no configurational entropy or order–disorder T computed; PBE+U only; the cell was not relaxed.
