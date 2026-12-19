@@ -1,10 +1,11 @@
 """Generate pw.x inputs for ordered Fm-3m Sr2CrBO6 (B = Os, Ru), 10-atom fcc primitive cell."""
 import sys, pathlib
-PSEUDO = "./pp"  # symlink to PseudoDojo v0.4 PBE FR standard UPFs
+PSEUDO = "./pp"  # symlink to pslibrary 1.0.0 PAW sets generated with ld1.x (QE 7.4.1): pp/pbe and pp/rel-pbe
 BOHR = 0.529177210903
 
-def pw_input(B, calc, mag, a_ang=7.82, x=0.248, ecut=100, k=8, U=(3.0, 1.5), soc=False, nbnd=None, prefix=None, kpath=None, extra=""):
+def pw_input(B, calc, mag, a_ang=7.82, x=0.248, ecut=60, k=8, U=(3.0, 1.5), soc=False, nbnd=None, prefix=None, kpath=None, extra=""):
     prefix = prefix or f"{B}_{mag}"
+    fct = "rel-pbe" if soc else "pbe"
     sB = 0.4 if mag == "FM" else 0.4
     sCr = 0.6 if mag == "FM" else -0.6
     sys_extra = ""
@@ -29,7 +30,7 @@ def pw_input(B, calc, mag, a_ang=7.82, x=0.248, ecut=100, k=8, U=(3.0, 1.5), soc
   calculation = '{calc}'
   prefix = '{prefix}'
   outdir = './tmp'
-  pseudo_dir = '{PSEUDO}'
+  pseudo_dir = '{PSEUDO}/{fct}'
   tprnfor = .true.
   tstress = .true.
   verbosity = 'high'
@@ -42,22 +43,23 @@ def pw_input(B, calc, mag, a_ang=7.82, x=0.248, ecut=100, k=8, U=(3.0, 1.5), soc
   nat = 10
   ntyp = 4
   ecutwfc = {ecut}
-{occ}{sys_extra}{spin}  lda_plus_u = .true.
-  Hubbard_U(1) = {U[0]}
-  Hubbard_U(2) = {U[1]}
-{extra}/
+  ecutrho = {8*ecut}
+{occ}{sys_extra}{spin}{extra}/
 &ELECTRONS
   conv_thr = 1e-9
   mixing_beta = 0.3
 /
 {ions}{cell}ATOMIC_SPECIES
-Cr 51.996 Cr-sp_r.upf
-{B} {190.23 if B=='Os' else 101.07} {B}-sp_r.upf
-Sr 87.62 Sr-sp_r.upf
-O  15.999 O_r.upf
+Cr 51.996 Cr.{fct}-spn-kjpaw_psl.1.0.0.UPF
+{B} {190.23 if B=='Os' else 101.07} {B}.{fct}-spn-kjpaw_psl.1.0.0.UPF
+Sr 87.62 Sr.{fct}-spn-kjpaw_psl.0.2.3.UPF
+O  15.999 O.{fct}-n-kjpaw_psl.0.1.UPF
 ATOMIC_POSITIONS alat
 {pos}
-{kblock}"""
+{kblock}HUBBARD (ortho-atomic)
+U Cr-3d {U[0]}
+U {B}-{'5d' if B=='Os' else '4d'} {U[1]}
+"""
 
 if __name__ == "__main__":
     B, calc, mag = sys.argv[1:4]
