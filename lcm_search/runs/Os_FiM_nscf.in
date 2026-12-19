@@ -1,0 +1,52 @@
+&CONTROL
+  calculation = 'nscf'
+  prefix = 'Os_FiM'
+  outdir = './tmp'
+  pseudo_dir = './pp/pbe'
+  tprnfor = .true.
+  tstress = .true.
+  verbosity = 'high'
+  etot_conv_thr = 1e-5
+  forc_conv_thr = 1e-4
+/
+&SYSTEM
+  ibrav = 2
+  celldm(1) = 14.896522
+  nat = 10
+  ntyp = 4
+  ecutwfc = 60
+  ecutrho = 480
+  occupations = 'smearing'
+  smearing = 'gaussian'
+  degauss = 0.005
+  nspin = 2
+  nbnd = 60
+  starting_magnetization(1) = -0.6
+  starting_magnetization(2) = 0.4
+/
+&ELECTRONS
+  conv_thr = 1e-9
+  mixing_beta = 0.3
+/
+ATOMIC_SPECIES
+Cr 51.996 Cr.pbe-spn-kjpaw_psl.1.0.0.UPF
+Os 190.23 Os.pbe-spn-kjpaw_psl.1.0.0.UPF
+Sr 87.62 Sr.pbe-spn-kjpaw_psl.0.2.3.UPF
+O  15.999 O.pbe-n-kjpaw_psl.0.1.UPF
+ATOMIC_POSITIONS alat
+Cr    0.00000000   0.00000000   0.00000000   0 0 0
+Os    0.50000000   0.50000000   0.50000000   0 0 0
+Sr    0.25000000   0.25000000   0.25000000   0 0 0
+Sr    0.75000000   0.75000000   0.75000000   0 0 0
+O     0.25076000   0.00000000   0.00000000   1 0 0
+O     0.00000000   0.25076000   0.00000000   0 1 0
+O     0.00000000   0.00000000   0.25076000   0 0 1
+O    -0.25076000   0.00000000   0.00000000   1 0 0
+O     0.00000000  -0.25076000   0.00000000   0 1 0
+O     0.00000000   0.00000000  -0.25076000   0 0 1
+K_POINTS automatic
+12 12 12 0 0 0
+HUBBARD (ortho-atomic)
+U Cr-3d 3.0
+U Os-5d 1.5
+
