@@ -2,3 +2,6 @@ runs/pp
 runs/tmp/
 runs/*.out
 runs/pp_nc
+antisite/pp_nc
+antisite/tmp/
+antisite/*.out
