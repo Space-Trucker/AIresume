@@ -1,0 +1,68 @@
+"""Generate pw.x inputs for ordered Fm-3m Sr2CrBO6 (B = Os, Ru), 10-atom fcc primitive cell."""
+import sys, pathlib
+PSEUDO = "./pp"  # symlink to PseudoDojo v0.4 PBE FR standard UPFs
+BOHR = 0.529177210903
+
+def pw_input(B, calc, mag, a_ang=7.82, x=0.248, ecut=100, k=8, U=(3.0, 1.5), soc=False, nbnd=None, prefix=None, kpath=None, extra=""):
+    prefix = prefix or f"{B}_{mag}"
+    sB = 0.4 if mag == "FM" else 0.4
+    sCr = 0.6 if mag == "FM" else -0.6
+    sys_extra = ""
+    if soc:
+        sys_extra = "  noncolin = .true.\n  lspinorb = .true.\n" \
+            f"  angle1(1) = {0 if mag=='FM' else 180}\n  angle1(2) = 0\n  angle2(1) = 0\n  angle2(2) = 0\n"
+        spin = "  starting_magnetization(1) = 0.6\n  starting_magnetization(2) = 0.4\n"
+    else:
+        sys_extra = "  nspin = 2\n"
+        spin = f"  starting_magnetization(1) = {sCr}\n  starting_magnetization(2) = {sB}\n"
+    if nbnd:
+        sys_extra += f"  nbnd = {nbnd}\n"
+    atoms = [("Cr", 0, 0, 0), (B, .5, .5, .5), ("Sr", .25, .25, .25), ("Sr", .75, .75, .75)]
+    for s in (1, -1):
+        atoms += [("O", s * x, 0, 0), ("O", 0, s * x, 0), ("O", 0, 0, s * x)]
+    pos = "\n".join(f"{e:3s} {p:12.8f} {q:12.8f} {r:12.8f}" + ("   0 0 0" if e in ("Cr", B, "Sr") else ("   1 0 0" if p else ("   0 1 0" if q else "   0 0 1"))) for e, p, q, r in atoms)
+    ions = "&IONS\n/\n" if calc in ("relax", "vc-relax") else ""
+    cell = "&CELL\n  cell_dofree = 'ibrav'\n  press_conv_thr = 0.2\n/\n" if calc == "vc-relax" else ""
+    kblock = f"K_POINTS automatic\n{k} {k} {k} 0 0 0\n" if kpath is None else kpath
+    occ = "  occupations = 'smearing'\n  smearing = 'gaussian'\n  degauss = 0.005\n"
+    return f"""&CONTROL
+  calculation = '{calc}'
+  prefix = '{prefix}'
+  outdir = './tmp'
+  pseudo_dir = '{PSEUDO}'
+  tprnfor = .true.
+  tstress = .true.
+  verbosity = 'high'
+  etot_conv_thr = 1e-5
+  forc_conv_thr = 1e-4
+/
+&SYSTEM
+  ibrav = 2
+  celldm(1) = {a_ang / BOHR:.6f}
+  nat = 10
+  ntyp = 4
+  ecutwfc = {ecut}
+{occ}{sys_extra}{spin}  lda_plus_u = .true.
+  Hubbard_U(1) = {U[0]}
+  Hubbard_U(2) = {U[1]}
+{extra}/
+&ELECTRONS
+  conv_thr = 1e-9
+  mixing_beta = 0.3
+/
+{ions}{cell}ATOMIC_SPECIES
+Cr 51.996 Cr-sp_r.upf
+{B} {190.23 if B=='Os' else 101.07} {B}-sp_r.upf
+Sr 87.62 Sr-sp_r.upf
+O  15.999 O_r.upf
+ATOMIC_POSITIONS alat
+{pos}
+{kblock}"""
+
+if __name__ == "__main__":
+    B, calc, mag = sys.argv[1:4]
+    kw = {}
+    for a in sys.argv[4:]:
+        k_, v = a.split("=")
+        kw[k_] = {"soc": lambda s: s == "1", "U": lambda s: tuple(map(float, s.split(","))), "prefix": str}.get(k_, float if k_ in ("a_ang", "x") else int)(v)
+    print(pw_input(B, calc, mag, **kw))

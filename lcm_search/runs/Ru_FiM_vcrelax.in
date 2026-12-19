@@ -1,0 +1,56 @@
+&CONTROL
+  calculation = 'vc-relax'
+  prefix = 'Ru_FiM'
+  outdir = './tmp'
+  pseudo_dir = './pp'
+  tprnfor = .true.
+  tstress = .true.
+  verbosity = 'high'
+  etot_conv_thr = 1e-5
+  forc_conv_thr = 1e-4
+/
+&SYSTEM
+  ibrav = 2
+  celldm(1) = 14.777658
+  nat = 10
+  ntyp = 4
+  ecutwfc = 100
+  occupations = 'smearing'
+  smearing = 'gaussian'
+  degauss = 0.005
+  nspin = 2
+  starting_magnetization(1) = -0.6
+  starting_magnetization(2) = 0.4
+  lda_plus_u = .true.
+  Hubbard_U(1) = 3.0
+  Hubbard_U(2) = 1.5
+/
+&ELECTRONS
+  conv_thr = 1e-9
+  mixing_beta = 0.3
+/
+&IONS
+/
+&CELL
+  cell_dofree = 'ibrav'
+  press_conv_thr = 0.2
+/
+ATOMIC_SPECIES
+Cr 51.996 Cr-sp_r.upf
+Ru 101.07 Ru-sp_r.upf
+Sr 87.62 Sr-sp_r.upf
+O  15.999 O_r.upf
+ATOMIC_POSITIONS alat
+Cr    0.00000000   0.00000000   0.00000000   0 0 0
+Ru    0.50000000   0.50000000   0.50000000   0 0 0
+Sr    0.25000000   0.25000000   0.25000000   0 0 0
+Sr    0.75000000   0.75000000   0.75000000   0 0 0
+O     0.24800000   0.00000000   0.00000000   1 0 0
+O     0.00000000   0.24800000   0.00000000   0 1 0
+O     0.00000000   0.00000000   0.24800000   0 0 1
+O    -0.24800000   0.00000000   0.00000000   1 0 0
+O     0.00000000  -0.24800000   0.00000000   0 1 0
+O     0.00000000   0.00000000  -0.24800000   0 0 1
+K_POINTS automatic
+8 8 8 0 0 0
+
