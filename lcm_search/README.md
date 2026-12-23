@@ -93,15 +93,28 @@ Inputs are made by `make_inputs.py` and spin windows come from `analyze.py`. The
   - Reported disorder in bulk Sr2CrRuO6 is therefore more likely kinetic, set by the synthesis, than thermodynamic. This suggests long annealing below the order–disorder transition, or ordered epitaxial growth.
   - Caveats: high defect concentration and an isolated antisite not computed; no configurational entropy or order–disorder T computed; PBE+U only; the cell was not relaxed.
 
-## Prior art check (web search, 2026-12-23)
-- **The core finding is not new.** Other groups predicted a compensated (near-zero net moment, SOC included) Sr2CrRuO6 in 2007–2009:
-  - Das, De Raychaudhury & Saha-Dasgupta, PRB 77, 115101 (2008), arXiv:0712.4308. They call Sr2CrRuO6 a "half (semi)metallic antiferromagnet". With SOC, the net moment practically vanishes because the Ru spin and orbital changes cancel. They found it semimetallic and noted it had not been made in ordered form.
-  - Lee & Pickett, "Compensated magnetism by design in double perovskite oxides", arXiv:0905.4199 (2009). They calculate isovalent Sr2CrRuO6 to be an antiferromagnetic insulator.
-  - arXiv:0807.4689 (2008) also calls it a magnetic insulator, gapless in one spin channel.
-  - Whether it is a semimetal or an insulator depends on the functional; with no U it is metallic, consistent with our plain-PBE step.
-- **Already a "Luttinger-compensated" magnetic semiconductor in the literature:** LaMn2SbO6, a synthesized double perovskite (arXiv:2504.09447, CPL 42, 070712 (2025)). Its ordering temperature was not checked here.
-- **Not found in this search** (so possibly new, but not proven):
-  1. A hybrid-functional (HSE06) band-edge analysis of ordered Sr2CrRuO6 in Luttinger-compensated terms: same-spin (unipolar) edges, 0.32 eV hole and 1.11 eV electron spin windows.
-  2. A computed Cr/Ru antisite energy (0.955 eV per pair) for Sr2CrRuO6.
-  3. Any experimental report of ordered Sr2CrRuO6. Closest analogue: Ca2CrRuO6 (J. Mater. Chem. C 2025, d5tc02498f), with about 20% antisite disorder and ferrimagnetic order at about 195 K.
-- Limits: web search only, with no access to arXiv full-text search, Google Scholar, or a citation index. Papers citing Das 2008 or Lee & Pickett 2009 should be checked before claiming novelty.
+## Prior art check (verified 2026-12-23; full texts read where reachable)
+Corrections to earlier notes: PRB 77, 115101 is by **K.-W. Lee & W. E. Pickett**, not "Das et al.". arXiv:0905.4199 is by **V. Pardo & W. E. Pickett**.
+
+| Paper | What it says about Sr2CrRuO6 | Verified from |
+|---|---|---|
+| Lee & Pickett, PRB 77, 115101 (2008), arXiv:0712.4308 | LSDA (FPLO), experimental Sr2CrOsO6 structures. Zero-gap semimetal without U; band insulator with U on Ru ≥ 0.5 eV; compensated at all U. With SOC: spin 0.025 μB, orbital −0.020 μB, net about 0.005 μB. "Not yet synthesized in ordered form"; proposes high-T synthesis or layer-by-layer epitaxy. R-3 distorted structure lower than cubic by 145 meV. | full text (arXiv PDF) |
+| Mandal, Felser, Greenblatt & Kübler, PRB 78, 134431 (2008), arXiv:0807.4689 | Fm-3m, a = 7.903 Å; "magnetic insulator", M_tot = 0.0 μB. Calculated T_C = 577 K (same method: 881 K for Sr2CrOsO6, measured 725 K). "Our attempts to prepare this phase under ambient pressure have not been successful." | full text (arXiv PDF) |
+| Pardo & Pickett, arXiv:0905.4199 (2009) | One sentence: "Sr2CrRuO6 is calculated to be an antiferromagnetic insulator." | full text (arXiv PDF) |
+| X. Li, X. Wu, Z. Li & J. Yang, PRB 92, 125202 (2015) | Abstract: A2CrMO6 (A = Ca, Sr, Ba; M = Ru, Os) predicted to be "asymmetric antiferromagnetic semiconductors": compensated, with room-temperature magnetic order and large spin polarization at the band edges. | abstract only (OpenAlex); APS full text blocked by a bot check |
+| X. Li & J. Yang, Natl. Sci. Rev. 3, 365 (2016) | A subagent reported that it calls A2CrRuO6 "half semiconductors" (both edges in one spin channel) and A2CrOsO6 bipolar. | **not verified**: the abstract does not say it; the PDF is behind a Cloudflare challenge |
+| Chen et al., Commun. Comput. Phys. 13, 526 (2013) | 406-compound Sr2BB'O6 screen; A2CrRuO6 are half-metallic AFM candidates, nearly Mott insulators with +U | subagent, abstract level |
+| Hou et al., arXiv:2504.09447 (2025) | LaMn2SbO6: compensated magnetic semiconductor, gap 1.57 eV; experimental T_N about 48 K, so not room temperature | full text (arXiv PDF) |
+| Solaiappan et al., J. Mater. Chem. C 13, 22384 (2025) | Ca2CrRuO6 (experiment): antisite disorder vs Cr–O–Ru superexchange | subagent, abstract level |
+| ScienceDirect S0304885321003115 | Sr2CoRuO6, **not** Sr2CrRuO6 (an earlier note cited it wrongly) | subagent, metadata |
+
+### Verdict on novelty
+- **Already published:**
+  - compensation surviving SOC, an insulating gap with U, and T_C above room temperature (Lee & Pickett 2008; Mandal et al. 2008);
+  - a room-temperature compensated semiconductor with spin-polarized band edges (Li et al. 2015).
+  - The unipolar (same-spin-edge) character is therefore at least anticipated by Li et al. 2015. Their functional, gaps and edge channels could not be checked without the full text.
+- **Not found anywhere:**
+  1. A computed Cr/Ru antisite energy (ours: 0.955 eV per pair, PBE+U, 25% disorder).
+  2. An explicit HSE06 band-edge table in Luttinger-compensated terms. This may exist inside Li et al. 2015.
+  3. Bulk experimental data on ordered Sr2CrRuO6. There is one failed ambient-pressure attempt (Mandal 2008), and only conference abstracts on "ordered SrRu0.5Cr0.5O3" films (Yamada, Chikamatsu, Hasegawa, U. Tokyo, JSAP 2015–16; data not retrieved).
+- **Gap in our own validation:** all our calculations use cubic Fm-3m, but Lee & Pickett find R-3 octahedral tilting lowers the energy by 145 meV. Whether the edges stay unipolar in R-3 is untested.
