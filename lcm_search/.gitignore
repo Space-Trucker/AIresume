@@ -5,3 +5,4 @@ runs/pp_nc
 antisite/pp_nc
 antisite/tmp/
 antisite/*.out
+antisite/resume.log
