@@ -92,3 +92,16 @@ Inputs are made by `make_inputs.py` and spin windows come from `analyze.py`. The
   - 0.955 eV per pair is a large ordering driving force at this dense concentration. The ground state strongly favours rock-salt Cr/Ru order.
   - Reported disorder in bulk Sr2CrRuO6 is therefore more likely kinetic, set by the synthesis, than thermodynamic. This suggests long annealing below the order–disorder transition, or ordered epitaxial growth.
   - Caveats: high defect concentration and an isolated antisite not computed; no configurational entropy or order–disorder T computed; PBE+U only; the cell was not relaxed.
+
+## Prior art check (web search, 2026-12-23)
+- **The core finding is not new.** Other groups predicted a compensated (near-zero net moment, SOC included) Sr2CrRuO6 in 2007–2009:
+  - Das, De Raychaudhury & Saha-Dasgupta, PRB 77, 115101 (2008), arXiv:0712.4308. They call Sr2CrRuO6 a "half (semi)metallic antiferromagnet". With SOC, the net moment practically vanishes because the Ru spin and orbital changes cancel. They found it semimetallic and noted it had not been made in ordered form.
+  - Lee & Pickett, "Compensated magnetism by design in double perovskite oxides", arXiv:0905.4199 (2009). They calculate isovalent Sr2CrRuO6 to be an antiferromagnetic insulator.
+  - arXiv:0807.4689 (2008) also calls it a magnetic insulator, gapless in one spin channel.
+  - Whether it is a semimetal or an insulator depends on the functional; with no U it is metallic, consistent with our plain-PBE step.
+- **Already a "Luttinger-compensated" magnetic semiconductor in the literature:** LaMn2SbO6, a synthesized double perovskite (arXiv:2504.09447, CPL 42, 070712 (2025)). Its ordering temperature was not checked here.
+- **Not found in this search** (so possibly new, but not proven):
+  1. A hybrid-functional (HSE06) band-edge analysis of ordered Sr2CrRuO6 in Luttinger-compensated terms: same-spin (unipolar) edges, 0.32 eV hole and 1.11 eV electron spin windows.
+  2. A computed Cr/Ru antisite energy (0.955 eV per pair) for Sr2CrRuO6.
+  3. Any experimental report of ordered Sr2CrRuO6. Closest analogue: Ca2CrRuO6 (J. Mater. Chem. C 2025, d5tc02498f), with about 20% antisite disorder and ferrimagnetic order at about 195 K.
+- Limits: web search only, with no access to arXiv full-text search, Google Scholar, or a citation index. Papers citing Das 2008 or Lee & Pickett 2009 should be checked before claiming novelty.
