@@ -118,3 +118,26 @@ Corrections to earlier notes: PRB 77, 115101 is by **K.-W. Lee & W. E. Pickett**
   2. An explicit HSE06 band-edge table in Luttinger-compensated terms. This may exist inside Li et al. 2015.
   3. Bulk experimental data on ordered Sr2CrRuO6. There is one failed ambient-pressure attempt (Mandal 2008), and only conference abstracts on "ordered SrRu0.5Cr0.5O3" films (Yamada, Chikamatsu, Hasegawa, U. Tokyo, JSAP 2015–16; data not retrieved).
 - **Gap in our own validation:** all our calculations use cubic Fm-3m, but Lee & Pickett find R-3 octahedral tilting lowers the energy by 145 meV. Whether the edges stay unipolar in R-3 is untested.
+
+## Octahedral tilt check (R-3 vs cubic)
+Lee & Pickett (2008) found an R-3 (a-a-a-) tilted structure lower than cubic. Tested in `rhombo/`, all with NC PseudoDojo and ecut 90 Ry.
+- **PBE+U** (U_Cr = 3, U_Ru = 1.5 eV), k = 4, full vc-relax of both structures:
+  - A 6° seed relaxes to a stable **6.6° tilt** with Cr–O 1.986 Å.
+  - The tilted structure is **31 meV/f.u. below cubic** (relaxed cubic a = 7.851 Å).
+  - Both structures have opposite-spin (bipolar) edges at this U:
+
+  | Structure | Gap (eV) | Hole window (eV) |
+  |---|---|---|
+  | R-3 | 0.84 | 0.18 |
+  | cubic | 0.79 | 0.16 |
+
+- **HSE06** (k = 2, nq = 2) at the PBE+U-relaxed geometries:
+
+  | Structure | Gap (eV) | Edges | Hole window (eV) | Electron window (eV) | Net moment (μB) |
+  |---|---|---|---|---|---|
+  | R-3 (6.6° tilt) | 2.07 | **unipolar** (both spin-down) | 0.30 | 1.12 | 0.00 |
+  | cubic | 2.01 | **unipolar** | 0.33 | 1.12 | 0.00 |
+
+  - This cubic result reproduces the earlier PAW-geometry HSE06 run: gap 2.02 eV, hole window 0.32 eV.
+  - With HSE06, the cubic structure is **36 meV/f.u. lower** than the PBE+U-relaxed R-3 geometry. The sign of the tilt energy therefore depends on the functional. A full HSE06 relaxation was not done.
+- **Conclusion:** the HSE06 result (unipolar edges, about 0.3 eV hole window, 2.0 eV gap, exact compensation) is robust to the octahedral tilt. Which structure is the true ground state remains open; experimentally, the sister compound Sr2CrOsO6 is cubic at room temperature and R-3 at low temperature.
