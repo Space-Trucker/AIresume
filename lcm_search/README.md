@@ -85,9 +85,10 @@ Inputs are made by `make_inputs.py` and spin windows come from `analyze.py`. The
   | ΔE (eV per pair) | 1.304 | 1.158 | 1.048 | 1.048 | 1.019 | 0.995 | 0.972 | 0.957 |
   | Total force (Ry/bohr) | 0.117 | 0.072 | 0.049 | 0.039 | 0.030 | 0.019 | 0.008 | — |
 
-  - Container restarts cut it off twice (`swap_site_relax_part1.out`, `swap_site_relax2.out`).
-  - Estimated relaxed value: about 0.93–0.95 eV per antisite pair. This is an upper bound; the last steps changed it by 15–25 meV each.
+  - Container restarts cut it off twice. It was finished with `antisite/resume_relax.sh`; the segments are `swap_site_relax1.out`, `swap_site_relax2.out` and `swap_site_relax3.out`.
+  - **Converged** (BFGS converged, total force 0.0018 Ry/bohr): **ΔE = 0.955 eV per antisite pair** (E_swap = −2863.63486567 Ry, E_ordered = −2863.70509308 Ry).
+  - The swapped cell keeps a small net moment of 0.22 μB per cell, a local imbalance around the defect pair.
 - Interpretation:
-  - About 0.95 eV per pair is a large ordering driving force at this dense concentration. The ground state strongly favours rock-salt Cr/Ru order.
+  - 0.955 eV per pair is a large ordering driving force at this dense concentration. The ground state strongly favours rock-salt Cr/Ru order.
   - Reported disorder in bulk Sr2CrRuO6 is therefore more likely kinetic, set by the synthesis, than thermodynamic. This suggests long annealing below the order–disorder transition, or ordered epitaxial growth.
   - Caveats: high defect concentration and an isolated antisite not computed; no configurational entropy or order–disorder T computed; PBE+U only; the cell was not relaxed.
