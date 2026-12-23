@@ -6,3 +6,6 @@ antisite/pp_nc
 antisite/tmp/
 antisite/*.out
 antisite/resume.log
+rhombo/pp_nc
+rhombo/tmp/
+rhombo/*.out
