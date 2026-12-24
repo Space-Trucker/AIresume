@@ -10,3 +10,4 @@ rhombo/pp_nc
 rhombo/tmp/
 rhombo/*.out
 rhombo/vc.log
+rhombo/rx.log
