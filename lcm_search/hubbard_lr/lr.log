@@ -1,2 +1,9 @@
 it0: U_in Cr 3.0 Ru 1.5 -> U_out Cr 5.4588 Ru 4.0230 (eV)
 it1: U_in Cr 5.4588 Ru 4.0230 -> U_out Cr 5.0652 Ru 3.9891 (eV)
+it2: U_in Cr 5.0652 Ru 3.9891 -> U_out Cr 5.1054 Ru 3.9921 (eV)
+converged
+final_k8.out
+  E = -1450.59264818 Ry  total mag = 0.0  abs mag = 5.86
+  up: VBM 10.701  CBM 13.120  spin gap 2.418 eV
+  dn: VBM 10.593  CBM 12.030  spin gap 1.437 eV
+  gap 1.328 eV | VBM spin up, CBM spin dn -> BIPOLAR | hole window 0.109 eV, electron window 1.090 eV
