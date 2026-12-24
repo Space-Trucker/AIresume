@@ -1,0 +1,61 @@
+&CONTROL
+  calculation = 'scf'
+  prefix = 'cub_v0_ax0.20'
+  outdir = './tmp'
+  pseudo_dir = './pp_nc'
+  verbosity = 'high'
+  tprnfor = .true.
+  tstress = .false.
+  etot_conv_thr = 1e-4
+  forc_conv_thr = 1e-3
+  nstep = 80
+/
+&SYSTEM
+  ibrav = 0
+  nat = 10
+  ntyp = 4
+  ecutwfc = 90
+  ecutrho = 360
+  occupations = 'smearing'
+  smearing = 'gaussian'
+  degauss = 0.005
+  nspin = 2
+  starting_magnetization(1) = -0.6
+  starting_magnetization(2) = 0.4
+  input_dft = 'hse'
+  exx_fraction = 0.20
+  nqx1 = 2
+  nqx2 = 2
+  nqx3 = 2
+  ecutfock = 120
+  exxdiv_treatment = 'gygi-baldereschi'
+  x_gamma_extrapolation = .true.
+  nbnd = 50
+/
+&ELECTRONS
+  conv_thr = 1e-9
+  mixing_beta = 0.3
+/
+ATOMIC_SPECIES
+Cr 51.996 Cr-sp.upf
+Ru 101.07 Ru-sp.upf
+Sr 87.62 Sr-sp.upf
+O  15.999 O.upf
+CELL_PARAMETERS angstrom
+-3.8941148713 0.0000000000 3.8941148713
+-0.0000000000 3.8941148713 3.8941148713
+-3.8941148713 3.8941148713 0.0000000000
+ATOMIC_POSITIONS crystal
+Cr 0.0000000000 0.0000000000 -0.0000000000
+Ru 0.5000000000 0.5000000000 0.5000000000
+Sr 0.7500000000 0.7500000000 0.7500000000
+Sr 0.2500000000 0.2500000000 0.2500000000
+O 0.7477387487 0.2522612513 0.7477387487
+O 0.7477387487 0.2522612513 0.2522612513
+O 0.2522612513 0.2522612513 0.7477387487
+O 0.2522612513 0.7477387487 0.2522612513
+O 0.2522612513 0.7477387487 0.7477387487
+O 0.7477387487 0.7477387487 0.2522612513
+K_POINTS automatic
+2 2 2 0 0 0
+
