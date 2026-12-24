@@ -20,3 +20,4 @@ hubbard_lr/extra.stdout
 hubbard_uv/*.out
 hubbard_uv/run_uv.stdout
 hubbard_uv/uv.Hubbard_parameters.dat
+__pycache__/
