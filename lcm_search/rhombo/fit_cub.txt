@@ -1,0 +1,6 @@
+cub_ev_0.98.out: V=768.39 bohr^3  E=-706.01258413 Ry
+cub_ev_0.99.out: V=792.15 bohr^3  E=-706.01906424 Ry
+cub_ev_1.00.out: V=816.40 bohr^3  E=-706.01650247 Ry
+parabola: V0=797.57 bohr^3  E0=-706.01929580 Ry  B0=185 GPa
+BM3 (B0'=4.5): V0=796.99 bohr^3 (a_cubic=7.7882 A)  E0=-706.01924494 Ry  B0=178 GPa
+V0=796.99 ok=1
