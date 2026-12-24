@@ -1,0 +1,5 @@
+lrU_hsegeom.out
+  E = -1450.58674253 Ry  total mag = 0.0  abs mag = 5.84
+  up: VBM 11.171  CBM 13.706  spin gap 2.534 eV
+  dn: VBM 10.961  CBM 12.527  spin gap 1.567 eV
+  gap 1.356 eV | VBM spin up, CBM spin dn -> BIPOLAR | hole window 0.211 eV, electron window 1.179 eV
