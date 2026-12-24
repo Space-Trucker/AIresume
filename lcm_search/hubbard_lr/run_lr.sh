@@ -12,13 +12,16 @@ UCR=${1:-3.0}; URU=${2:-1.5}
 for it in 0 1 2 3; do
   OUT=$SCR/it$it
   if ! grep -q "JOB DONE" hp_it$it.out 2>/dev/null; then
-    mkdir -p $OUT
-    python3 gen_gs.py smear $UCR $URU 4 $OUT lr gs1_it$it.in
-    $MPI $BIN/pw.x -nk 4 -in gs1_it$it.in > gs1_it$it.out 2>&1 || exit 1
-    NB=$(grep 'number of Kohn-Sham states' gs1_it$it.out | awk '{print $5}')
-    TM=$(grep 'total magnetization' gs1_it$it.out | tail -1 | awk '{printf "%d", ($4<0?$4-0.5:$4+0.5)}')
-    python3 gen_gs.py fixed $UCR $URU 4 $OUT lr gs2_it$it.in $NB $TM
-    $MPI $BIN/pw.x -nk 4 -in gs2_it$it.in > gs2_it$it.out 2>&1 || exit 1
+    if ! { grep -q "JOB DONE" gs2_it$it.out 2>/dev/null && [ -d $OUT/lr.save ]; }; then
+      mkdir -p $OUT
+      python3 gen_gs.py smear $UCR $URU 4 $OUT lr gs1_it$it.in
+      $MPI $BIN/pw.x -nk 4 -in gs1_it$it.in > gs1_it$it.out 2>&1 || exit 1
+      NB=$(grep 'number of Kohn-Sham states' gs1_it$it.out | awk '{print $5}')
+      TM=$(grep 'total magnetization' gs1_it$it.out | tail -1 | awk '{printf "%d", ($4<0?$4-0.5:$4+0.5)}')
+      python3 gen_gs.py fixed $UCR $URU 4 $OUT lr gs2_it$it.in $NB $TM
+      $MPI $BIN/pw.x -nk 4 -in gs2_it$it.in > gs2_it$it.out 2>&1 || exit 1
+    fi
+    rm -rf $OUT/HP
     sed "s#@OUT@#$OUT#" hp_template.in > hp_it$it.in
     rm -f lr.Hubbard_parameters.dat
     $MPI $BIN/hp.x -nk 4 -in hp_it$it.in > hp_it$it.out 2>&1 || exit 1
