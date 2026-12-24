@@ -168,7 +168,12 @@ Lee & Pickett (2008) found an R-3 (a-a-a-) tilted structure lower than cubic by 
 - **Tilt energy within the R-3 setting** (k = 2): E(R-3 relaxed) − E(cubic + 0.5°) = **−2.45 mRy = −33 meV per cell**; the tilt is favoured.
   - The forces agree. At 0.5° they push away from cubic (0.0004 Ry/bohr per O); at 7.8° they restore weakly (0.0018 Ry/bohr).
   - A quartic double well through these forces gives a depth of about −2.9 mRy.
-  - Caveat: in PBE+U the k = 2 grid overstates this energy by about 54 meV per cell, which is larger than the HSE06 value itself. HSE06 k = 4 single points in the R-3 setting will settle the sign: cubic + 0.5° is done (E = −706.026593 Ry, `cub_tilt05_k4.out`); the relaxed R-3 point (`r3_v0_k4`) is running (`run_alpha.sh`).
+  - Caveat: in PBE+U the k = 2 grid overstates this energy by about 54 meV per cell, which is larger than the HSE06 value itself.
+- **k = 4 check** (same setting, at the k = 2 geometries; `cub_tilt05_k4.out`, `r3_v0_k4.out`): E(R-3) − E(cubic + 0.5°) = **+0.10 mRy = +1.4 meV per cell**. As in PBE+U, the k = 2 tilt gain was mostly a k-sampling artefact.
+  - The forces still favour a small tilt. At 0.5° they push away from cubic (0.0002 Ry/bohr per O); at 7.8° they restore (0.0034 Ry/bohr).
+  - A quartic double well through these forces gives a depth of about −1.1 mRy (−15 meV per cell), with its minimum near Cr–O–Ru ≈ 171°. It predicts E(7.8°) ≈ E(cubic), as found directly (to 0.14 mRy). With only two force points, this is rough.
+  - At k = 4 the cubic structure still has an along-bond force of 0.0026 Ry/bohr per O (R-3: 0.0006). Re-relaxing at k = 4 would lower both energies slightly, the cubic one more.
+  - **Result:** in HSE06 the tilt instability is shallow, roughly a quarter of the PBE+U value (−62 meV per cell at k = 4).
 - **Band edges at the HSE06-relaxed geometries** (V0):
 
   | Structure | Gap (eV) | Edges | Hole window (eV) | Electron window (eV) | Net moment (μB) |
@@ -176,7 +181,8 @@ Lee & Pickett (2008) found an R-3 (a-a-a-) tilted structure lower than cubic by 
   | R-3 (Cr–O–Ru 167.25°) | 2.16 | **unipolar** (both spin-down) | 0.22 | 1.21 | 0.00 |
   | cubic | 2.13 | **unipolar** (both spin-down) | 0.23 | 1.21 | 0.00 |
 
-- **Conclusion:** the HSE06 result is robust to tilt and relaxation: unipolar edges, exact compensation, gap of about 2.1 eV, and electron window of about 1.2 eV. The hole window shrinks from about 0.3 to about 0.22 eV once HSE06 sets the bond lengths. Whether the tilted or cubic structure is the HSE06 ground state depends on the k = 4 check. Experimentally, the sister compound Sr2CrOsO6 is cubic at room temperature and R-3 at low temperature. The size of the gap depends strongly on the exact-exchange fraction; the unipolar edges do not (next section).
+  - At k = 4 (same geometries) the edges move by at most 0.02 eV: R-3 gap 2.19 eV, windows 0.23 / 1.22 eV; cubic + 0.5° gap 2.14 eV, windows 0.25 / 1.23 eV.
+- **Conclusion:** the HSE06 result is robust to tilt and relaxation: unipolar edges, exact compensation, gap of about 2.1 eV, and electron window of about 1.2 eV. The hole window shrinks from about 0.3 to about 0.22 eV once HSE06 sets the bond lengths. At k = 4 a small tilt is at most weakly favoured (about −15 meV per cell; PBE+U: −62). Experimentally, the sister compound Sr2CrOsO6 is cubic at room temperature and R-3 at low temperature. The size of the gap depends strongly on the exact-exchange fraction; the unipolar edges do not (next section).
 
 ## Exact-exchange fraction check (`rhombo/cub_v0_ax*.out`)
 - Question: is the unipolar result an artefact of HSE06's 25% exact exchange?
