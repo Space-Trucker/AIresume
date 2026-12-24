@@ -119,6 +119,7 @@ Corrections to earlier notes: PRB 77, 115101 is by **K.-W. Lee & W. E. Pickett**
   1. A computed Cr/Ru antisite energy (ours: 0.955 eV per pair, PBE+U, 25% disorder).
   2. An explicit HSE06 band-edge table in Luttinger-compensated terms. This may exist inside Li et al. 2015.
   3. Bulk experimental data on ordered Sr2CrRuO6. There is one failed ambient-pressure attempt (Mandal 2008), and only conference abstracts on "ordered SrRu0.5Cr0.5O3" films (Yamada, Chikamatsu, Hasegawa, U. Tokyo, JSAP 2015–16; data not retrieved).
+  4. Any first-principles Hubbard parameters for Sr2CrRuO6, or its Ca and Ba analogues: no linear-response U and no DFT+U+V (checked 2026-12-24). OpenAlex finds four works that mention Sr2CrRuO6 (Lee & Pickett 2008, Mandal et al. 2008, a 2012 A2CrFeO6 paper, a 2023 high-throughput oxygen-vacancy study), none with extended Hubbard terms. arXiv, Crossref, web searches and the Materials Cloud U+V datasets (Li-containing Fe/Mn compounds; 28 Ni/Mn/Fe materials) give nothing.
 - **Gap in our own validation (since closed):** our first calculations used cubic Fm-3m, while Lee & Pickett find R-3 tilting lowers the energy by 145 meV. The tilt check below shows the edges stay unipolar in R-3.
 
 ## Octahedral tilt check (R-3 vs cubic)
