@@ -117,13 +117,13 @@ Corrections to earlier notes: PRB 77, 115101 is by **K.-W. Lee & W. E. Pickett**
   1. A computed Cr/Ru antisite energy (ours: 0.955 eV per pair, PBE+U, 25% disorder).
   2. An explicit HSE06 band-edge table in Luttinger-compensated terms. This may exist inside Li et al. 2015.
   3. Bulk experimental data on ordered Sr2CrRuO6. There is one failed ambient-pressure attempt (Mandal 2008), and only conference abstracts on "ordered SrRu0.5Cr0.5O3" films (Yamada, Chikamatsu, Hasegawa, U. Tokyo, JSAP 2015–16; data not retrieved).
-- **Gap in our own validation:** all our calculations use cubic Fm-3m, but Lee & Pickett find R-3 octahedral tilting lowers the energy by 145 meV. Whether the edges stay unipolar in R-3 is untested.
+- **Gap in our own validation (since closed):** our first calculations used cubic Fm-3m, while Lee & Pickett find R-3 tilting lowers the energy by 145 meV. The tilt check below shows the edges stay unipolar in R-3.
 
 ## Octahedral tilt check (R-3 vs cubic)
-Lee & Pickett (2008) found an R-3 (a-a-a-) tilted structure lower than cubic. Tested in `rhombo/`, all with NC PseudoDojo and ecut 90 Ry.
+Lee & Pickett (2008) found an R-3 (a-a-a-) tilted structure lower than cubic by 145 meV (unit not stated; LSDA at the experimental Sr2CrOsO6 structure, not relaxed). Tested in `rhombo/`, all with NC PseudoDojo and ecut 90 Ry. Energies below are per 10-atom cell (one Sr2CrRuO6 formula unit); the earlier "meV/f.u." figures in this section were per perovskite unit (half a cell) and are restated here. "Tilt" = (180° − Cr–O–Ru)/2.
 - **PBE+U** (U_Cr = 3, U_Ru = 1.5 eV), k = 4, full vc-relax of both structures:
-  - A 6° seed relaxes to a stable **6.6° tilt** with Cr–O 1.986 Å.
-  - The tilted structure is **31 meV/f.u. below cubic** (relaxed cubic a = 7.851 Å).
+  - A 6° seed relaxes to a stable **6.6° tilt** (Cr–O–Ru 166.8°) with Cr–O 1.986 Å.
+  - The tilted structure is **62 meV per cell below cubic** (31 meV per perovskite unit; relaxed cubic a = 7.851 Å). k-convergence at these geometries: −116 (k = 2), −62.2 (k = 4), −61.6 meV (k = 6). **A k = 2 grid overstates the tilt gain by about 54 meV per cell.**
   - Both structures have opposite-spin (bipolar) edges at this U:
 
   | Structure | Gap (eV) | Hole window (eV) |
@@ -139,5 +139,41 @@ Lee & Pickett (2008) found an R-3 (a-a-a-) tilted structure lower than cubic. Te
   | cubic | 2.01 | **unipolar** | 0.33 | 1.12 | 0.00 |
 
   - This cubic result reproduces the earlier PAW-geometry HSE06 run: gap 2.02 eV, hole window 0.32 eV.
-  - With HSE06, the cubic structure is **36 meV/f.u. lower** than the PBE+U-relaxed R-3 geometry. The sign of the tilt energy therefore depends on the functional. A full HSE06 relaxation was not done.
-- **Conclusion:** the HSE06 result (unipolar edges, about 0.3 eV hole window, 2.0 eV gap, exact compensation) is robust to the octahedral tilt. Which structure is the true ground state remains open; experimentally, the sister compound Sr2CrOsO6 is cubic at room temperature and R-3 at low temperature.
+  - ~~With HSE06, the cubic structure is 36 meV/f.u. lower than the PBE+U-relaxed R-3 geometry.~~ **Withdrawn:** this compared runs in different symmetry settings, which carry an offset of about 7 mRy (see below).
+
+## HSE06 relaxation (`rhombo/`, k = 2, nq = 2, ecutfock 120 Ry)
+- **Variable-cell relaxation is not possible in this setup.**
+  - QE does not implement the stress for `ecutfock` < `ecutrho` (INPUT_PW). Confirmed here: at the R-3 PBE+U geometry QE printed P = +71 kbar, but the energy change on a 0.9% expansion at fixed fractional coordinates gives P ≈ −57 kbar (opposite sign).
+  - pw.x also crashed whenever the cell changed between ionic steps (segfault in the ACE re-initialisation; "incompatible FFT grid" on restart).
+  - Used instead: fixed-cell relaxations at several volumes, with an equation-of-state fit.
+- **Cubic E(V)** (O position relaxed at each volume; files `cub_ev_*.out`, fit `fit_cub.txt`):
+
+  | Lattice scale vs PBE+U | V (bohr³) | E (Ry) |
+  |---|---|---|
+  | 0.98 | 768.39 | −706.012584 |
+  | 0.99 | 792.15 | −706.019064 |
+  | 1.00 | 816.40 | −706.016502 |
+
+  - Birch–Murnaghan (B′ = 4.5): **V0 = 797.0 bohr³, a = 7.788 Å** (0.8% below PBE+U), B0 = 178 GPa. Relaxing at V0 reproduces the fitted E0 to 0.003 mRy.
+  - At V0: Cr–O 1.965 Å, Ru–O 1.929 Å. HSE06 shortens Ru–O relative to PBE+U (1.955 Å).
+- **R-3 at the same volume** (PBE+U cell shape, scaled; `r3_ev_v0.out`): four BFGS steps.
+  - The tilt survives: Cr–O–Ru 167.25° (tilt 6.4°), Cr–O 1.979 Å, Ru–O 1.940 Å.
+  - Stopped with 0.0056 Ry/bohr total residual force (about 0.06 eV/Å per O). The energy changed by 0.04 mRy per step, and the motion was along the soft tilt coordinate.
+- **Symmetry-setting artifact in the HSE06 total energy.**
+  - The relaxed cubic structure with a 0.5° tilt (R-3, 6 symmetry operations) gives E = −706.011995 Ry, **7.25 mRy above** the same structure in Fm-3m (48 operations). Yet the Γ eigenvalues agree to 0.02 eV and the Fock terms to 0.07 mRy.
+  - Identical with k-point pools instead of band groups, so this is not a parallelization problem.
+  - PBE+U shows no such offset (−0.05 mRy).
+  - A no-symmetry run gives the same eigenvalues (to 0.1 meV), but its outer-loop energies wander by about ±25 mRy, so it cannot serve as a reference.
+  - **Consequence:** HSE06 energies can only be compared within one symmetry setting. The cubic E(V) points share one setting (Fm-3m), so V0 is unaffected.
+- **Tilt energy within the R-3 setting** (k = 2): E(R-3 relaxed) − E(cubic + 0.5°) = **−2.45 mRy = −33 meV per cell**; the tilt is favoured.
+  - The forces agree. At 0.5° they push away from cubic (0.0004 Ry/bohr per O); at 7.8° they restore weakly (0.0018 Ry/bohr).
+  - A quartic double well through these forces gives a depth of about −2.9 mRy.
+  - Caveat: in PBE+U the k = 2 grid overstates this energy by about 54 meV per cell, which is larger than the HSE06 value itself. HSE06 k = 4 single points in the R-3 setting are running (`run_k4.sh`) to settle the sign.
+- **Band edges at the HSE06-relaxed geometries** (V0):
+
+  | Structure | Gap (eV) | Edges | Hole window (eV) | Electron window (eV) | Net moment (μB) |
+  |---|---|---|---|---|---|
+  | R-3 (Cr–O–Ru 167.25°) | 2.16 | **unipolar** (both spin-down) | 0.22 | 1.21 | 0.00 |
+  | cubic | 2.13 | **unipolar** (both spin-down) | 0.23 | 1.21 | 0.00 |
+
+- **Conclusion:** the HSE06 result is robust to tilt and relaxation: unipolar edges, exact compensation, gap of about 2.1 eV, and electron window of about 1.2 eV. The hole window shrinks from about 0.3 to about 0.22 eV once HSE06 sets the bond lengths. Whether the tilted or cubic structure is the HSE06 ground state depends on the k = 4 check. Experimentally, the sister compound Sr2CrOsO6 is cubic at room temperature and R-3 at low temperature.
