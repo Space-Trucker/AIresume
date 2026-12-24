@@ -62,7 +62,7 @@ Inputs are made by `make_inputs.py` and spin windows come from `analyze.py`. The
   - The gap is 2.0 eV, the compensation is exact without spin–orbit coupling, and the spin–orbit residual from PBE+U is about 0.02 μB.
 - On the computational side, this makes ordered Sr2CrRuO6 a candidate unipolar Luttinger-compensated magnetic semiconductor with strong exchange.
 - Caveats:
-  1. The k=2 grid was validated only at the PBE+U level.
+  1. The k=2 grid was validated only at the PBE+U level. (Since checked for the HSE06 band edges: k = 4 moves them by at most 0.02 eV; see the exact-exchange section.)
   2. HSE06 was not combined with spin–orbit coupling.
   3. T_C was not computed. The exchange energy is only an indicator.
   4. The main open issue is experimental: reported Cr/Ru antisite disorder. An antisite-energy calculation, and ordered growth such as layer-by-layer films, are the next steps.
@@ -168,7 +168,7 @@ Lee & Pickett (2008) found an R-3 (a-a-a-) tilted structure lower than cubic by 
 - **Tilt energy within the R-3 setting** (k = 2): E(R-3 relaxed) − E(cubic + 0.5°) = **−2.45 mRy = −33 meV per cell**; the tilt is favoured.
   - The forces agree. At 0.5° they push away from cubic (0.0004 Ry/bohr per O); at 7.8° they restore weakly (0.0018 Ry/bohr).
   - A quartic double well through these forces gives a depth of about −2.9 mRy.
-  - Caveat: in PBE+U the k = 2 grid overstates this energy by about 54 meV per cell, which is larger than the HSE06 value itself. HSE06 k = 4 single points in the R-3 setting are running (`run_k4.sh`) to settle the sign.
+  - Caveat: in PBE+U the k = 2 grid overstates this energy by about 54 meV per cell, which is larger than the HSE06 value itself. HSE06 k = 4 single points in the R-3 setting will settle the sign: cubic + 0.5° is done (E = −706.026593 Ry, `cub_tilt05_k4.out`); the relaxed R-3 point (`r3_v0_k4`) is running (`run_alpha.sh`).
 - **Band edges at the HSE06-relaxed geometries** (V0):
 
   | Structure | Gap (eV) | Edges | Hole window (eV) | Electron window (eV) | Net moment (μB) |
@@ -176,4 +176,37 @@ Lee & Pickett (2008) found an R-3 (a-a-a-) tilted structure lower than cubic by 
   | R-3 (Cr–O–Ru 167.25°) | 2.16 | **unipolar** (both spin-down) | 0.22 | 1.21 | 0.00 |
   | cubic | 2.13 | **unipolar** (both spin-down) | 0.23 | 1.21 | 0.00 |
 
-- **Conclusion:** the HSE06 result is robust to tilt and relaxation: unipolar edges, exact compensation, gap of about 2.1 eV, and electron window of about 1.2 eV. The hole window shrinks from about 0.3 to about 0.22 eV once HSE06 sets the bond lengths. Whether the tilted or cubic structure is the HSE06 ground state depends on the k = 4 check. Experimentally, the sister compound Sr2CrOsO6 is cubic at room temperature and R-3 at low temperature.
+- **Conclusion:** the HSE06 result is robust to tilt and relaxation: unipolar edges, exact compensation, gap of about 2.1 eV, and electron window of about 1.2 eV. The hole window shrinks from about 0.3 to about 0.22 eV once HSE06 sets the bond lengths. Whether the tilted or cubic structure is the HSE06 ground state depends on the k = 4 check. Experimentally, the sister compound Sr2CrOsO6 is cubic at room temperature and R-3 at low temperature. The size of the gap depends strongly on the exact-exchange fraction; the unipolar edges do not (next section).
+
+## Exact-exchange fraction check (`rhombo/cub_v0_ax*.out`)
+- Question: is the unipolar result an artefact of HSE06's 25% exact exchange?
+- Setup: the HSE06-relaxed cubic structure at V0 (Fm-3m), k = 2, nq = 2, ecutfock 120 Ry.
+  - Only `exx_fraction` (α) changes. The screening length stays at the HSE06 value, and the geometry is not re-relaxed.
+  - The α = 0 row is the plain-PBE stage of the same run: the SCF before exact exchange is switched on, read from the output truncated at the first "EXX: now go back".
+
+  | α | Gap (eV) | Edges | Hole window (eV) | Electron window (eV) | Absolute moment (μB/cell) |
+  |---|---|---|---|---|---|
+  | 0 (plain PBE) | 0.17 | unipolar | 0.24 | 0.93 | 5.08 |
+  | 0.10 | 0.88 | unipolar | 0.28 | 1.10 | 5.45 |
+  | 0.15 | 1.28 | unipolar | 0.27 | 1.15 | 5.58 |
+  | 0.20 | 1.70 | unipolar | 0.25 | 1.19 | 5.68 |
+  | 0.25 (HSE06) | 2.13 | unipolar | 0.23 | 1.21 | 5.77 |
+  | 0.30 | 2.57 | unipolar | 0.21 | 1.22 | 5.84 |
+
+  - Both edges are spin-down, and the net moment is 0.00 μB, at every α.
+- **Unipolarity does not depend on α.** Plain PBE at the PBE+U geometry agrees: gap 0.13 eV, windows 0.28 / 0.85 eV (PBE stage of `runs/Ru_FiM_nc_hse_k2.out`).
+- **The gap does.** It rises by about 0.4 eV per 0.05 of α, from 0.17 eV (PBE) to 2.57 eV. The 2.1 eV HSE06 gap is therefore not a firm prediction.
+  - At α = 0 the k = 2 grid may miss the true band extrema. Lee & Pickett found a zero-gap semimetal in LSDA.
+- **The hole window**, the smaller of the two, stays at 0.21–0.28 eV (8–11 k_BT at 300 K). Above α = 0.10 it shrinks slowly; a straight line through the last two points reaches zero only near α ≈ 0.75.
+- **k-check:** at k = 4 (cubic + 0.5°, `cub_tilt05_k4.out`) the HSE06 edges move by at most 0.02 eV: gap 2.14 eV, windows 0.25 / 1.23 eV.
+- **Where the method still matters: PBE+U.** With U_Cr = 3 eV, PBE+U gives bipolar edges for U_Ru ≤ 1.5 eV (Results table, same geometry).
+  - Only the valence-band maximum flips. As U_Ru goes from 0.5 to 3 eV, the spin-up valence top moves down by 0.45 eV, so it is Ru-derived. The spin-down top moves by less than 0.01 eV (`runs/Ru_FiM_scf*.out`).
+  - Signed hole window (spin-down top − spin-up top): −0.37 eV (U_Ru = 0.5), −0.18 eV (1.5), +0.08 eV (3.0). It changes sign near U_Ru ≈ 2.5 eV.
+  - This is not a pseudopotential effect: the NC set reproduces the U_Ru = 3 eV result (0.077 / 1.03 eV, `runs/Ru_FiM_nc_k2_UB3.0.out`).
+  - A larger U on 3d Cr than on 4d Ru is the usual choice, so this is a genuine method dependence, not a set-up error.
+  - Hybrids apply the same exchange to both ions and give unipolar edges at every α. PBE+U with U_Cr = 3 eV gives them only if U_Ru ≳ 2.5 eV.
+- **Next check that would settle it within DFT+U:** first-principles U_Cr and U_Ru from linear response (QE `hp.x`).
+- **Not done:**
+  - spin–orbit coupling on the band edges (the PBE+U SOC run checked only the moment);
+  - re-relaxing at each α;
+  - varying the screening length.
