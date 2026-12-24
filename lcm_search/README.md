@@ -18,6 +18,7 @@ Inputs are made by `make_inputs.py` and spin windows come from `analyze.py`. The
 - Without spin–orbit coupling (SOC), the net moment is 0.00 μB in both compounds.
 - The ferrimagnetic state is about 270 meV per magnetic ion below the ferromagnetic state (U_B = 1.5). This is consistent with the measured T_C of 725 K for Sr2CrOsO6.
 - With SOC (k = 6, U_B = 1.5), the residual net spin moment is −0.20 μB/f.u. for Os and −0.02 μB/f.u. for Ru. Orbital moments were not computed.
+- With first-principles (linear-response) U_Cr = 5.11 eV and U_Ru = 3.99 eV, Sr2CrRuO6 is bipolar: gap 1.33 eV, windows 0.11 / 1.09 eV (see Linear-response U).
 
 ## Verdict
 - Sr2CrOsO6 is a known, synthesized room-temperature compensated ferrimagnetic semiconductor (Das et al., PRB 77, 115101 (2008); Meetei et al., Sci. Rep. 5, 15010 (2015)).
@@ -66,6 +67,7 @@ Inputs are made by `make_inputs.py` and spin windows come from `analyze.py`. The
   2. HSE06 was not combined with spin–orbit coupling.
   3. T_C was not computed. The exchange energy is only an indicator.
   4. The main open issue is experimental: reported Cr/Ru antisite disorder. An antisite-energy calculation, and ordered growth such as layer-by-layer films, are the next steps.
+  5. PBE+U with first-principles U (U_Cr = 5.11, U_Ru = 3.99 eV) gives bipolar edges, with the spin-up valence top 0.11 eV higher. The disagreement comes down to how deep the occupied Cr t2g band lies; see Linear-response U.
 
 ## Cr/Ru antisite energy (Sr2CrRuO6)
 - Setup: 40-atom conventional cell (4 f.u.); one nearest-neighbour Cr/Ru pair swapped, so 25% of B sites are disordered.
@@ -211,8 +213,54 @@ Lee & Pickett (2008) found an R-3 (a-a-a-) tilted structure lower than cubic by 
   - This is not a pseudopotential effect: the NC set reproduces the U_Ru = 3 eV result (0.077 / 1.03 eV, `runs/Ru_FiM_nc_k2_UB3.0.out`).
   - A larger U on 3d Cr than on 4d Ru is the usual choice, so this is a genuine method dependence, not a set-up error.
   - Hybrids apply the same exchange to both ions and give unipolar edges at every α. PBE+U with U_Cr = 3 eV gives them only if U_Ru ≳ 2.5 eV.
-- **Next check that would settle it within DFT+U:** first-principles U_Cr and U_Ru from linear response (QE `hp.x`).
+- **Linear-response U (next section):** U_Cr = 5.11 and U_Ru = 3.99 eV. PBE+U then stays bipolar, because U_Cr this large pushes the occupied Cr t2g band below O 2p.
 - **Not done:**
   - spin–orbit coupling on the band edges (the PBE+U SOC run checked only the moment);
   - re-relaxing at each α;
   - varying the screening length.
+
+## Linear-response U (`hubbard_lr/`)
+- Question: which U values do first principles give for Cr 3d and Ru 4d, and does PBE+U with them agree with the hybrids (unipolar edges)?
+- Method: density-functional perturbation theory for U, QE 7.4.1 `hp.x` (Timrov, Marzari & Cococcioni, PRB 98, 085127 (2018) and PRB 103, 045141 (2021)).
+  - Same PAW set, ortho-atomic projectors and cubic PBE+U geometry (a = 7.8525 Å) as the Results table. k = 4, q = 2×2×2 (3 irreducible q-points), `conv_thr_chi` = 1e-6.
+  - Ground state: a smearing SCF, then a fixed-occupation SCF (the `hp.x` recipe for magnetic insulators), then `hp.x` (`run_lr.sh`).
+  - Self-consistent in U: each U_out becomes the next U_in, until both change by less than 0.1 eV. The structure is not re-relaxed between iterations.
+
+  | Iteration | U_in Cr / Ru (eV) | U_out Cr / Ru (eV) |
+  |---|---|---|
+  | 0 | 3.00 / 1.50 | 5.46 / 4.02 |
+  | 1 | 5.46 / 4.02 | 5.07 / 3.99 |
+  | 2 | 5.07 / 3.99 | **5.11 / 3.99** |
+
+  - Every perturbation (2 atoms × 3 q-points) converged to a residue below 1e-6, with no warnings. Each `hp.x` run took 42–68 min on 4 cores (`hp_it*.out`, `hub_it*.dat`, `lr.log`).
+- Band edges at these U (k = 8, smearing as in the Results table; `final_k8.out`, `lrU_*.out`, `extra.log`). W is the signed hole window, spin-down valence top − spin-up valence top; W > 0 means unipolar.
+
+  | U_Cr / U_Ru (eV) | Geometry | Gap (eV) | Edges | W (eV) | Electron window (eV) |
+  |---|---|---|---|---|---|
+  | **5.11 / 3.99** | PBE+U | 1.33 | bipolar | −0.11 | 1.09 |
+  | 5.11 / 3.99 | HSE06 (a = 7.788 Å) | 1.36 | bipolar | −0.21 | 1.18 |
+  | 4.61 / 3.99 | PBE+U | 1.32 | bipolar | −0.12 | 1.06 |
+  | 5.61 / 3.99 | PBE+U | 1.34 | bipolar | −0.10 | 1.12 |
+  | 5.11 / 3.49 | PBE+U | 1.23 | bipolar | −0.18 | 1.13 |
+  | 5.11 / 4.49 | PBE+U | 1.42 | bipolar | −0.04 | 1.04 |
+
+  - The net moment is 0.00 μB in every run (absolute moment 5.82–5.90 μB per cell). The k = 4 ground states give the same edges to 0.01 eV.
+- **Result: with first-principles U, PBE+U is bipolar.** The spin-up valence top lies 0.11 eV above the spin-down top (0.21 eV at the HSE06 geometry).
+  - The conduction-band minimum is spin-down in every run, 1.0–1.2 eV below the spin-up one, as in PBE and the hybrids. Only the valence side is in dispute.
+  - The result holds for ±0.5 eV on either U. Near the computed values W depends almost only on U_Ru (+0.14 eV per eV; U_Cr: +0.015 eV per eV). It would turn positive only for U_Ru ≳ 4.8 eV (linear extrapolation), 0.8 eV above the computed value.
+  - The earlier threshold (U_Ru ≈ 2.5 eV) applied only at U_Cr = 3 eV. At U_Ru ≈ 3 eV, raising U_Cr from 3 to 5.1 eV lowers W by about 0.3 eV (extrapolating the U_Ru = 3.49 eV run).
+- **Why the methods disagree.** Löwdin projections of the two valence tops (`projwfc.x`; `band_character.py`, `band_character.txt`):
+
+  | Method | Spin-down valence top | Spin-up valence top |
+  |---|---|---|
+  | HSE06 (HSE06 geometry, k = 2) | X: O 2p 0.53, Cr t2g 0.44 | X: O 2p 0.66, Ru t2g 0.32 |
+  | PBE+U, U = 3.0 / 0.5 and 3.0 / 3.0 | X: O 2p 0.56–0.58, Cr t2g 0.41 | X: O 2p 0.59–0.70, Ru t2g 0.28–0.39 |
+  | PBE+U, U = 5.11 / 3.99 (linear response) | Γ: O 2p 1.00 | X: O 2p 0.74, Ru t2g 0.23 |
+
+  - At U_Cr = 5.1 eV the occupied Cr t2g band sinks below the O 2p band. The spin-down valence top becomes a non-bonding O 2p state at Γ, which is why W stops depending on U_Cr.
+  - In HSE06, and in PBE+U at U_Cr = 3 eV, the spin-down top is a Cr t2g–O 2p state.
+  - Experiment on the closest analogue favours the second picture. In LaCrO3 (also Cr3+ in corner-sharing octahedra), valence-band photoemission finds a "Cr 3d t2g-derived top of the valence band" (Zhang, Du, Sushko, …, Chambers, arXiv:1502.01404, abstract read). They reproduce it with DFT+U at U = 3.0 eV, in their own code and projectors. This is an analogue, not a measurement on Sr2CrRuO6.
+- **Reading:** the linear-response check does not settle the question in favour of unipolar edges. It narrows the disagreement to one physical question: how deep the occupied Cr t2g band lies relative to O 2p.
+  - Linear-response U is defined from the curvature of the total energy, not fitted to spectra. For strongly covalent oxides the method's developers add intersite terms (DFT+U+V), which `hp.x` can also compute.
+  - Experimentally, valence-band or resonant (Cr 2p→3d) photoemission on ordered material would decide it, as it did for LaCrO3.
+- **Not done:** DFT+U+V; q-grid convergence of U (2×2×2 only); re-relaxing the structure within the U cycle; spin–orbit coupling.
