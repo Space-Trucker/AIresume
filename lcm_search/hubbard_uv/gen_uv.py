@@ -19,6 +19,11 @@ head, rest = src.split("ATOMIC_POSITIONS alat\n")
 pos, tail = rest.split("K_POINTS")
 order = {"Cr": 0, "Ru": 1, "O": 2, "Sr": 3}
 pos = "".join(sorted(pos.splitlines(True), key=lambda l: order[l.split()[0]]))
+# Ru at the equivalent site (-1/2, 1/2, 1/2) a: at (1/2, 1/2, 1/2) a three of its six O neighbours lie outside the
+# 3x3x3 block of cells in which pw.x and hp.x look for V partners, so hp.x wrote only three Ru-O lines (iteration 0).
+ru_old = "Ru    0.50000000   0.50000000   0.50000000"
+assert pos.count(ru_old) == 1
+pos = pos.replace(ru_old, "Ru   -0.50000000   0.50000000   0.50000000")
 src = head + "ATOMIC_POSITIONS alat\n" + pos + "K_POINTS" + tail
 if mode == "smear":
     src = src.replace("conv_thr = 1e-9", "conv_thr = 1e-10")

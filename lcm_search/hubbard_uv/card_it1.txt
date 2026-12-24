@@ -1,0 +1,17 @@
+# Iteration-0 hp.x values (hub_it0.dat). hp.x listed only three of Ru's six O bonds (card_it1_hpx.txt), because Ru
+# sat at (1/2,1/2,1/2) a; with Ru at the equivalent (-1/2,1/2,1/2) a (gen_uv.py) all six are written here.
+HUBBARD {ortho-atomic}
+V Cr-3d Cr-3d 1 1 5.9565
+V Cr-3d O-2p 1 3 1.2748
+V Cr-3d O-2p 1 4 1.2748
+V Cr-3d O-2p 1 5 1.2748
+V Cr-3d O-2p 1 6 1.2748
+V Cr-3d O-2p 1 7 1.2748
+V Cr-3d O-2p 1 8 1.2748
+V Ru-4d Ru-4d 2 2 4.6984
+V Ru-4d O-2p 2 145 1.2034
+V Ru-4d O-2p 2 166 1.2034
+V Ru-4d O-2p 2 177 1.2034
+V Ru-4d O-2p 2 224 1.2034
+V Ru-4d O-2p 2 233 1.2034
+V Ru-4d O-2p 2 258 1.2034
