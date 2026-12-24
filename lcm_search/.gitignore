@@ -13,3 +13,5 @@ rhombo/vc.log
 rhombo/rx.log
 rhombo/ev.log
 rhombo/chain.log
+hubbard_lr/*.out
+hubbard_lr/run_lr.stdout
