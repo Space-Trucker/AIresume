@@ -1,0 +1,7 @@
+&inputhp
+  prefix = 'lr'
+  outdir = '/tmp/claude-0/s/913831062499/scratchpad/lr_tmp/it2'
+  nq1 = 2, nq2 = 2, nq3 = 2
+  conv_thr_chi = 1.0d-6
+  iverbosity = 2
+/
