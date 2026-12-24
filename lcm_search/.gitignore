@@ -17,3 +17,6 @@ hubbard_lr/*.out
 hubbard_lr/run_lr.stdout
 hubbard_lr/lr.Hubbard_parameters.dat
 hubbard_lr/extra.stdout
+hubbard_uv/*.out
+hubbard_uv/run_uv.stdout
+hubbard_uv/uv.Hubbard_parameters.dat
