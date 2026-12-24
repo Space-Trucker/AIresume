@@ -13,6 +13,13 @@ src = re.sub(r"K_POINTS automatic\n.*\n", f"K_POINTS automatic\n{k} {k} {k} 0 0 
 hub = [l.strip() for l in open(card).read().splitlines() if l.strip() and not l.lstrip().startswith("#")]
 assert hub[0].upper().startswith("HUBBARD") and len(hub) > 1 and all(l.split()[0] in ("U", "V") for l in hub[1:]), card
 src = src[: src.index("HUBBARD")] + "\n".join(hub) + "\n"
+# hp.x needs every Hubbard atom (here Cr, Ru and the six O) before the others: move the two Sr to the end.
+# Atom indices are then Cr 1, Ru 2, O 3-8, Sr 9-10 (used by the V lines of the cards).
+head, rest = src.split("ATOMIC_POSITIONS alat\n")
+pos, tail = rest.split("K_POINTS")
+order = {"Cr": 0, "Ru": 1, "O": 2, "Sr": 3}
+pos = "".join(sorted(pos.splitlines(True), key=lambda l: order[l.split()[0]]))
+src = head + "ATOMIC_POSITIONS alat\n" + pos + "K_POINTS" + tail
 if mode == "smear":
     src = src.replace("conv_thr = 1e-9", "conv_thr = 1e-10")
 else:

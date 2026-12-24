@@ -1,6 +1,6 @@
 # Starting card: on-site U from the U-only cycle (../hubbard_lr: 5.1054 / 3.9921 eV); a vanishing Cr-O V switches on
-# DFT+U+V and makes O 2p a Hubbard manifold (hp.x example10 recipe). Atom 1 = Cr, 2 = Ru, 5 = O (Cr-O bond).
+# DFT+U+V and makes O 2p a Hubbard manifold (hp.x example10 recipe). Atom 1 = Cr, 2 = Ru, 3 = O at (0.251,0,0) a.
 HUBBARD {ortho-atomic}
 V Cr-3d Cr-3d 1 1 5.1054
 V Ru-4d Ru-4d 2 2 3.9921
-V Cr-3d O-2p 1 5 0.0001
+V Cr-3d O-2p 1 3 0.0001
