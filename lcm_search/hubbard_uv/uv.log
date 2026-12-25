@@ -1,1 +1,12 @@
 it0: in U_Cr 5.1054 U_Ru 3.9921 V_CrO 0.0001 V_RuO 0.0000 -> out U_Cr 5.9565 U_Ru 4.6984 V_CrO 1.2748 V_RuO 1.2034 (eV)
+it1: in U_Cr 5.9565 U_Ru 4.6984 V_CrO 1.2748 V_RuO 1.2034 -> out U_Cr 5.9466 U_Ru 4.7453 V_CrO 1.2859 V_RuO 1.2033 (eV)
+converged
+final_k8.out
+  E = -1450.70968989 Ry  total mag = 0.0  abs mag = 5.8
+  up: VBM 10.649  CBM 13.398  spin gap 2.748 eV
+  dn: VBM 10.579  CBM 12.552  spin gap 1.973 eV
+  gap 1.903 eV | VBM spin up, CBM spin dn -> BIPOLAR | hole window 0.071 eV, electron window 0.846 eV
+VBM up (10.649 eV; 2 states at k = 0.0000000000 -1.0000000000 0.0000000000): O-p 0.76, Ru-t2g 0.22
+VBM dn (10.579 eV; 3 states at k = 0.0000000000 0.0000000000 0.0000000000): O-p 1.00
+CBM up (13.398 eV; 3 states at k = 0.0000000000 0.0000000000 0.0000000000, 0.0000000000 0.2500000000 0.0000000000): Cr-eg 0.39, Ru-eg 0.38, O-p 0.11, O-s 0.10
+CBM dn (12.552 eV; 1 states at k = 0.5000000000 -0.5000000000 0.5000000000): Ru-t2g 0.64, O-p 0.26, Sr-p 0.03, Sr-s 0.03, O-s 0.02, Ru-s 0.00

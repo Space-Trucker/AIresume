@@ -1,0 +1,5 @@
+&projwfc
+  prefix = 'uvfin'
+  outdir = '/tmp/claude-0/s/913831062499/scratchpad/uv_tmp/final'
+  filpdos = '/tmp/claude-0/s/913831062499/scratchpad/uv_tmp/final/uvfin'
+/

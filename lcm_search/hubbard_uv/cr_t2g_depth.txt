@@ -1,0 +1,13 @@
+# Occupied spin-down Cr t2g band relative to the spin-down valence-band top (cr_t2g_depth.py, Loewdin weights).
+# Band centre: weight-averaged over occupied spin-down states within 8 eV of the VBM (irreducible k-points, unweighted).
+HSE06, HSE06 geometry, k = 2 (rhombo/cub_v0_nk) | top Cr-t2g state (weight >= 0.25): -0.000 eV (weight 0.44); Cr-t2g band centre: -2.55 eV (relative to the spin-down VBM)
+PBE+U 3.0/0.5, k = 8 (runs/Ru_FiM_scf_UB0.5) | top Cr-t2g state (weight >= 0.25): +0.000 eV (weight 0.41); Cr-t2g band centre: -2.57 eV (relative to the spin-down VBM)
+PBE+U 3.0/3.0, k = 8 (runs/Ru_FiM_scf_UB3.0) | top Cr-t2g state (weight >= 0.25): +0.000 eV (weight 0.41); Cr-t2g band centre: -2.57 eV (relative to the spin-down VBM)
+PBE+U 5.11/3.99, linear-response U, k = 8 (../hubbard_lr/final_k8) | top Cr-t2g state (weight >= 0.25): -0.098 eV (weight 0.26); Cr-t2g band centre: -3.51 eV (relative to the spin-down VBM)
+PBE+U+V 5.95/4.75, V 1.29/1.20, k = 8 (final_k8) | top Cr-t2g state (weight >= 0.25): -0.071 eV (weight 0.25); Cr-t2g band centre: -3.66 eV (relative to the spin-down VBM)
+
+# Band-edge character, DFT+U+V (final_k8; band_character.py)
+VBM up (10.649 eV; 2 states at k = 0.0000000000 -1.0000000000 0.0000000000): O-p 0.76, Ru-t2g 0.22
+VBM dn (10.579 eV; 3 states at k = 0.0000000000 0.0000000000 0.0000000000): O-p 1.00
+CBM up (13.398 eV; 3 states at k = 0.0000000000 0.0000000000 0.0000000000, 0.0000000000 0.2500000000 0.0000000000): Cr-eg 0.39, Ru-eg 0.38, O-p 0.11, O-s 0.10
+CBM dn (12.552 eV; 1 states at k = 0.5000000000 -0.5000000000 0.5000000000): Ru-t2g 0.64, O-p 0.26, Sr-p 0.03, Sr-s 0.03, O-s 0.02, Ru-s 0.00
