@@ -1,0 +1,12 @@
+# Predicted photoemission fingerprint of ordered cubic Sr2CrRuO6 (pes_fingerprint.py). Binding energies in eV
+# below the valence-band top. Cr 3d centroid and t2g centroid: occupied Cr 3d (t2g) weight within 8 eV.
+# 'Cr 3d within 1 eV': share of that weight in the top 1 eV. Cr-resonant spectrum (FWHM 0.4 eV): top peak =
+# maximum within 0-1.2 eV, deep peak = maximum within 3.5-6 eV, ratio = top / deep height (scale-free).
+# Cr share of XPS/UPS: Cr 3d part of the cross-section-weighted intensity, 0-8 eV.
+run | gap | Cr 3d centroid | Cr t2g centroid | Cr 3d within 1 eV | top peak | deep peak | top/deep | Cr share Al Ka | Cr share He II
+HSE06 (k = 4) | 2.14 | 3.01 | 2.56 | 31% | 0.34 | 4.36 | 0.84 | 7% | 9%
+DFT+U+V, linear response | 1.90 | 3.75 | 3.62 | 14% | 0.35 | 4.98 | 0.27 | 6% | 9%
+PBE+U, U_Cr = U_Ru = 3 eV | 1.02 | 2.92 | 2.56 | 26% | 0.42 | 4.06 | 0.81 | 6% | 9%
+PBE+U, linear-response U | 1.33 | 3.61 | 3.51 | 13% | 0.41 | 4.85 | 0.24 | 6% | 9%
+HSE06 (k = 2) | 2.13 | 3.04 | 2.59 | 28% | 0.55 | 4.34 | 0.71 | 6% | 9%
+PBE+U, U_Cr = 3, U_Ru = 0.5 eV | 0.57 | 3.29 | 2.93 | 19% | 0.79 | 4.41 | 0.81 | 6% | 9%

@@ -1,0 +1,67 @@
+{
+ "alka": {
+  "energy": "1486.6 eV",
+  "citation": "Yeh, J.J. and Lindau, I. (1985) Atomic Data and Nuclear Data Tables 32 pp 1-155",
+  "link": "https://doi.org/10.1016/0092-640X(85)90016-6",
+  "comment": "These values are for 1486.6 eV photons (i.e. Al Kalpha)",
+  "Mb_per_electron": {
+   "Cr": {
+    "d": 0.000176,
+    "f": null,
+    "p": 0.0025,
+    "s": 0.00018
+   },
+   "Ru": {
+    "d": 0.0013,
+    "f": null,
+    "p": 0.0035,
+    "s": 0.00022
+   },
+   "O": {
+    "d": null,
+    "f": null,
+    "p": 6.000000000000001e-05,
+    "s": 0.00095
+   },
+   "Sr": {
+    "d": 0.006900000000000001,
+    "f": null,
+    "p": 0.0016666666666666668,
+    "s": 0.00015
+   }
+  }
+ },
+ "he2": {
+  "energy": "40.8 eV",
+  "citation": "Yeh, J.J. and Lindau, I. (1985) Atomic Data and Nuclear Data Tables 32 pp 1-155",
+  "link": "https://doi.org/10.1016/0092-640X(85)90016-6",
+  "comment": "These values are for 40.8 eV photons (i.e. UPS He II)",
+  "Mb_per_electron": {
+   "Cr": {
+    "d": 1.7079999999999997,
+    "f": null,
+    "p": null,
+    "s": 0.047
+   },
+   "Ru": {
+    "d": 2.9414285714285717,
+    "f": null,
+    "p": null,
+    "s": 0.038
+   },
+   "O": {
+    "d": null,
+    "f": null,
+    "p": 1.7039999999999997,
+    "s": 0.4171
+   },
+   "Sr": {
+    "d": null,
+    "f": null,
+    "p": 0.5511666666666667,
+    "s": 0.038
+   }
+  }
+ },
+ "source": "Values copied from galore 0.10.0 (Jackson et al., JOSS 3, 773 (2018)), galore/data/cross_sections*.json, which tabulates Yeh & Lindau (1985) per electron. Only read as data; galore's code was not run."
+}

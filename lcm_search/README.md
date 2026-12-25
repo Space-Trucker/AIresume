@@ -126,7 +126,7 @@ Corrections to earlier notes: PRB 77, 115101 is by **K.-W. Lee & W. E. Pickett**
 ### Next-step check (2026-12-25): which further computations already exist
 | Possible next computation | Already done here | Already done elsewhere | Verdict |
 |---|---|---|---|
-| Valence-band photoemission fingerprint | Orbital projections and Cr t2g band centres for HSE06 (k = 2), PBE+U, linear-response U and U+V (`hubbard_lr/`, `hubbard_uv/`). HSE06 k = 4 wavefunctions are on disk (`rhombo/tmp/cub_tilt05_k4.save`). | No photoemission on ordered Sr2CrRuO6 or SrCr0.5Ru0.5O3 found. Resonant PES on SrRu0.9Cr0.1O3 films finds Cr t2g hybridized with Ru t2g, in a metallic Ru4+ host (Kurita et al., arXiv:1509.03804). At Al Kα the Cr 3d cross-section is about 10× smaller than Ru 4d (Brar et al., arXiv:2210.16036), so the Cr band needs resonant (Cr 2p→3d) PES. | Only post-processing is left: broadening, plotting, and one `projwfc.x` run on the k = 4 HSE06 wavefunctions. |
+| Valence-band photoemission fingerprint | Orbital projections and Cr t2g band centres for HSE06 (k = 2), PBE+U, linear-response U and U+V (`hubbard_lr/`, `hubbard_uv/`). HSE06 k = 4 wavefunctions are on disk (`rhombo/tmp/cub_tilt05_k4.save`). | No photoemission on ordered Sr2CrRuO6 or SrCr0.5Ru0.5O3 found. Resonant PES on SrRu0.9Cr0.1O3 films finds Cr t2g hybridized with Ru t2g, in a metallic Ru4+ host (Kurita et al., arXiv:1509.03804). At Al Kα the Cr 3d cross-section is about 10× smaller than Ru 4d (Brar et al., arXiv:2210.16036), so the Cr band needs resonant (Cr 2p→3d) PES. | Only post-processing was left. Done: see Photoemission fingerprint. |
 | GW or DFT+DMFT | — | None found for Sr2CrRuO6, Sr2CrOsO6 or Ca2CrOsO6. | Would be new. One-shot G0W0 inherits the PBE+U-versus-hybrid starting-point ambiguity, and self-consistent GW or DMFT is beyond this machine. |
 | Screening for other room-temperature LCM semiconductors | — | Cui, Liu, Delin & Wang, arXiv:2606.00409 (2026): 37,163 Materials Project magnets give 11 LCFs, all insulating. With a 0.10 eV window of 100% polarization, none has same-spin edges on both sides: AlFeO3 and Co2SiO4 qualify on both sides, but with opposite spins. Guo et al., arXiv:2502.18136 (PRB 2025): Mn(CN)2 and Co(CN)2 (bipolarized). Wang et al., arXiv:2411.04481 (2024): 19 ferrimagnetic semiconductors with net moments. Vals ledger: YBaMnFeO5 and KV[Cr(CN)6], with an oxide "trilemma" (room-temperature order, sublattice inequivalence fixed by chemistry, eV-scale edge windows). Sr2CrRuO6 appears neither in Cui et al. nor in the ledger. | A new broad screen would largely repeat Cui et al. A targeted screen of ordered d3/d3 (or other isoelectronic) double perovskites missing from the Materials Project's magnetic set would not. |
 | T_C | Exchange energy only (FM − FiM, PBE+U and HSE06) | Mandal et al. 2008: T_C = 577 K (the same method gives 881 K for Sr2CrOsO6, measured 725 K). | Done elsewhere. |
@@ -324,3 +324,38 @@ Lee & Pickett (2008) found an R-3 (a-a-a-) tilted structure lower than cubic by 
   - The deciding quantity, the position of the filled Cr t2g band, can be measured by valence-band or resonant (Cr 2p→3d) photoemission on ordered Sr2CrRuO6. The analogue LaCrO3 favours the hybrid picture.
   - Computationally, the next level would be a many-body method such as GW or DFT+DMFT.
 - **Not done:** q-grid convergence; re-relaxing the structure with U+V; spin–orbit coupling.
+
+## Photoemission fingerprint (`pes/`)
+- Question: what would photoemission on ordered Sr2CrRuO6 see in each picture? In the hybrid picture Cr t2g sits at the valence-band top; in the Hubbard picture it sits about 1 eV deeper. No photoemission data exist on the ordered compound (Next-step check).
+- Method (`aggregate_pdos.py`, `pes_fingerprint.py`): occupied Kohn–Sham PDOS from `projwfc.x` (Löwdin, both spins), aligned at the valence-band top and Gaussian-broadened.
+  - Cr-resonant photoemission (Cr 2p→3d, on minus off resonance) ≈ the occupied Cr 3d PDOS, FWHM 0.4 eV.
+  - Al Kα XPS and He II UPS: the PDOS weighted by Yeh–Lindau cross-sections per electron, FWHM 0.5 and 0.3 eV.
+    - The values (`cross_sections_yeh_lindau.json`) were read from the galore 0.10.0 data files; galore's code was not run.
+    - Sr d is left out, because its tabulated value refers to the 3d core level.
+  - Runs:
+    - HSE06 at k = 4: a new `projwfc.x` run on the saved `rhombo/cub_tilt05_k4` wavefunctions (cubic + 0.5° tilt). HSE06 at k = 2 as a check.
+    - PBE+U at U_Cr = 3 eV, with U_Ru = 3 and 0.5 eV.
+    - PBE+U with linear-response U, and DFT+U+V.
+    - Compact PDOS tables are in `pes/pdos/`.
+- Fingerprint (`pes_fingerprint.txt`, `pes_spectra.csv`, figure `pes_fingerprint.png`). Binding energies are below the valence-band top.
+
+  | Method | Cr t2g centroid (eV) | Cr 3d weight in the top 1 eV | Near-top / deep Cr peak | Cr share of Al Kα / He II intensity |
+  |---|---|---|---|---|
+  | HSE06 (k = 4) | 2.56 | 31% | 0.84 | 7% / 9% |
+  | PBE+U, U_Cr = U_Ru = 3 eV | 2.56 | 26% | 0.81 | 6% / 9% |
+  | PBE+U, linear-response U | 3.51 | 13% | 0.24 | 6% / 9% |
+  | DFT+U+V, linear response | 3.62 | 14% | 0.27 | 6% / 9% |
+
+  - Near-top peak: the maximum of the Cr-resonant spectrum within 1.2 eV of the top. It lies 0.34–0.42 eV below the top in every method.
+  - Deep peak: the maximum within 3.5–6 eV. It lies at 4.1–4.4 eV for HSE06 and PBE+U at U = 3 eV, and at 4.9–5.0 eV with linear-response parameters.
+  - Checks: HSE06 at k = 2 gives 2.59 eV, 28% and 0.71. PBE+U with U_Ru = 0.5 eV gives 2.93 eV, 19% and 0.81.
+- **Prediction:** resonant photoemission at the Cr 2p→3d edge separates the two pictures by a factor of about 3 in a number that does not depend on the intensity scale.
+  - Hybrid picture: the Cr signal just below the valence-band top (about 0.4 eV) is nearly as strong as the deep Cr peak (ratio about 0.8).
+  - Hubbard picture (linear-response U and U+V): the near-top Cr signal is about a quarter of the deep peak (ratio about 0.25), and the deep peak sits about 0.6 eV lower (about 5.0 eV versus 4.4 eV).
+- **Off-resonance spectra cannot decide it.** Cr 3d gives only 6–9% of the Al Kα and He II intensity; Ru 4d dominates XPS and O 2p dominates UPS.
+  - In He II UPS the two pictures differ in the O 2p-dominated top 2 eV: HSE06 peaks at 2.0 eV, while DFT+U+V shows a plateau at 0.3–1.5 eV. Those features also depend on other approximations.
+- **Caveats:**
+  - Kohn–Sham eigenvalues are not quasiparticle energies.
+  - The model has no Cr multiplet or satellite structure (important for d3 Cr at the L edge), no matrix elements and no lifetime broadening.
+  - It covers the ordered cubic structure only.
+  - An experiment must locate the valence-band top from the leading edge of the off-resonance spectrum.
