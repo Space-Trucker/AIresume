@@ -68,6 +68,7 @@ Inputs are made by `make_inputs.py` and spin windows come from `analyze.py`. The
   3. T_C was not computed. The exchange energy is only an indicator.
   4. The main open issue is experimental: reported Cr/Ru antisite disorder. An antisite-energy calculation, and ordered growth such as layer-by-layer films, are the next steps.
   5. PBE+U with first-principles U (U_Cr = 5.11, U_Ru = 3.99 eV) gives bipolar edges, with the spin-up valence top 0.11 eV higher. The disagreement comes down to how deep the occupied Cr t2g band lies; see Linear-response U.
+  6. Self-consistent DFT+U+V (U_Cr 5.95, U_Ru 4.75, V 1.29 / 1.20 eV) is bipolar as well, by 0.07 eV (marginal: unipolar for U_Ru ≳ 5.3 eV). The two Hubbard functionals put the filled Cr t2g band about 1 eV deeper than HSE06 does; see DFT+U+V.
 
 ## Cr/Ru antisite energy (Sr2CrRuO6)
 - Setup: 40-atom conventional cell (4 f.u.); one nearest-neighbour Cr/Ru pair swapped, so 25% of B sites are disordered.
@@ -264,4 +265,53 @@ Lee & Pickett (2008) found an R-3 (a-a-a-) tilted structure lower than cubic by 
 - **Reading:** the linear-response check does not settle the question in favour of unipolar edges. It narrows the disagreement to one physical question: how deep the occupied Cr t2g band lies relative to O 2p.
   - Linear-response U is defined from the curvature of the total energy, not fitted to spectra. For strongly covalent oxides the method's developers add intersite terms (DFT+U+V), which `hp.x` can also compute.
   - Experimentally, valence-band or resonant (Cr 2p→3d) photoemission on ordered material would decide it, as it did for LaCrO3.
-- **Not done:** DFT+U+V; q-grid convergence of U (2×2×2 only); re-relaxing the structure within the U cycle; spin–orbit coupling.
+- **Not done:** q-grid convergence of U (2×2×2 only); re-relaxing the structure within the U cycle; spin–orbit coupling. DFT+U+V: next section.
+
+## DFT+U+V (`hubbard_uv/`)
+- Question: do intersite Cr–O and Ru–O terms (DFT+U+V) bring the Cr t2g–O 2p state back to the top of the spin-down valence band, as in HSE06? No earlier DFT+U+V work on this compound was found (Prior art check, item 4).
+- Method: QE 7.4.1 `hp.x`, following its LiCoO2 U+V example. U acts on Cr 3d and Ru 4d, and V couples each of them to its six O 2p neighbours. O 2p is a Hubbard manifold but gets no on-site U.
+  - Same geometry, PAW set, ortho-atomic projectors, k = 4, q = 2×2×2 and `conv_thr_chi` as the linear-response U.
+  - `hp.x` perturbs Cr, Ru and O; O needs 4 irreducible q-points. Each `hp.x` run took 1.8–2.0 h on 4 cores.
+  - The cycle starts from the U-only result with V ≈ 0. That ground state reproduces the U-only band edges to 0.002 eV.
+  - Two set-up fixes (`gen_uv.py`):
+    - `hp.x` requires the Hubbard atoms to be listed first, so Sr moved to the end.
+    - Ru now sits at the equivalent site (−½, ½, ½) a. At (½, ½, ½) a three of its O neighbours lie outside the 3×3×3 block of cells searched for V partners, and `hp.x` wrote only three Ru–O bonds. The iteration-1 card was rebuilt from the iteration-0 values with all six bonds (`card_it1.txt`; `hp.x`'s own card is `card_it1_hpx.txt`). Iteration 1 then wrote all six bonds itself.
+
+  | Iteration | U_Cr (eV) | U_Ru (eV) | V Cr–O (eV) | V Ru–O (eV) |
+  |---|---|---|---|---|
+  | start (U-only result) | 5.11 | 3.99 | 0 | 0 |
+  | 0 | 5.96 | 4.70 | 1.27 | 1.20 |
+  | 1 | **5.95** | **4.75** | **1.29** | **1.20** |
+
+  - Converged: iteration 1 changed U by at most 0.05 eV and V by about 0.01 eV (`uv.log`, `hub_it*.dat`, `card_it*.txt`). `hp.x` also returns U(O 2p) = 8.7 eV, which is not applied.
+- Band edges (k = 8, PBE+U geometry; `final_k8.out`, `uv_*.out`, `extra.log`). W = spin-down valence top − spin-up valence top.
+
+  | Parameters | Gap (eV) | Edges | W (eV) | Electron window (eV) |
+  |---|---|---|---|---|
+  | **converged U+V** | 1.90 | bipolar | −0.07 | 0.85 |
+  | U_Ru − 0.5 eV | 1.82 | bipolar | −0.14 | 0.88 |
+  | U_Ru + 0.5 eV | 1.99 | bipolar (marginal) | −0.01 | 0.81 |
+  | both V + 0.2 eV | 1.98 | bipolar | −0.08 | 0.81 |
+
+  - The net moment is 0.00 μB in every run.
+- **Result: DFT+U+V is bipolar too, but more narrowly than DFT+U.** The spin-up valence top lies 0.07 eV above the spin-down top; with U alone it was 0.11 eV.
+  - W turns positive only for U_Ru ≳ 5.3 eV, about 0.6 eV above the computed value. A larger V makes W slightly more negative.
+  - The spin-down valence top is still the pure O 2p state at Γ, and the spin-up top is the Ru t2g–O 2p state at X (O 2p 0.76, Ru t2g 0.22).
+  - The conduction-band minimum is again the spin-down Ru t2g state (Ru t2g 0.64), 0.85 eV below the spin-up one.
+- **Where the methods differ: the depth of the filled Cr t2g band.** Values relative to the spin-down valence top (`cr_t2g_depth.py`, `cr_t2g_depth.txt`):
+
+  | Method | Cr t2g band centre (eV) | Spin-down valence top |
+  |---|---|---|
+  | HSE06 (k = 2) | −2.55 | Cr t2g–O 2p (Cr t2g 0.44) |
+  | PBE+U, U_Cr = 3 eV | −2.57 | Cr t2g–O 2p (Cr t2g 0.41) |
+  | PBE+U, linear-response U | −3.51 | O 2p |
+  | PBE+U+V, linear-response U and V | −3.66 | O 2p |
+
+  - Both Hubbard functionals with first-principles parameters put the filled Cr t2g band about 1 eV deeper than HSE06 does. Adding V does not undo this: U_Cr rises to 5.95 eV and the band sits slightly deeper still.
+  - HSE06 places the band where PBE+U with U_Cr = 3 eV does. For LaCrO3, valence-band photoemission finds Cr t2g at the top of the valence band, and Zhang et al. (arXiv:1502.01404) reproduce it with DFT+U at U = 3 eV (their own code and projectors).
+- **Reading:** the method dependence now splits cleanly into two families.
+  - Hubbard functionals with linear-response parameters (U and U+V) give bipolar edges, by 0.07–0.11 eV.
+  - Semilocal and hybrid functionals (PBE; HSE with α = 0.10–0.30) give unipolar edges, by 0.21–0.28 eV.
+  - The deciding quantity, the position of the filled Cr t2g band, can be measured by valence-band or resonant (Cr 2p→3d) photoemission on ordered Sr2CrRuO6. The analogue LaCrO3 favours the hybrid picture.
+  - Computationally, the next level would be a many-body method such as GW or DFT+DMFT.
+- **Not done:** q-grid convergence; re-relaxing the structure with U+V; spin–orbit coupling.

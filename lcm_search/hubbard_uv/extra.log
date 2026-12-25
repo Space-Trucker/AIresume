@@ -1,0 +1,15 @@
+uv_Ru-0.5.out
+  E = -1450.74147041 Ry  total mag = 0.0  abs mag = 5.79
+  up: VBM 10.713  CBM 13.410  spin gap 2.697 eV
+  dn: VBM 10.577  CBM 12.527  spin gap 1.950 eV
+  gap 1.815 eV | VBM spin up, CBM spin dn -> BIPOLAR | hole window 0.136 eV, electron window 0.883 eV
+uv_Ru+0.5.out
+  E = -1450.67795854 Ry  total mag = 0.0  abs mag = 5.8
+  up: VBM 10.590  CBM 13.384  spin gap 2.794 eV
+  dn: VBM 10.581  CBM 12.579  spin gap 1.999 eV
+  gap 1.989 eV | VBM spin up, CBM spin dn -> BIPOLAR | hole window 0.010 eV, electron window 0.805 eV
+uv_V+0.2.out
+  E = -1450.74208764 Ry  total mag = -0.0  abs mag = 5.77
+  up: VBM 10.656  CBM 13.436  spin gap 2.780 eV
+  dn: VBM 10.573  CBM 12.630  spin gap 2.057 eV
+  gap 1.975 eV | VBM spin up, CBM spin dn -> BIPOLAR | hole window 0.083 eV, electron window 0.805 eV
