@@ -1,7 +1,7 @@
 # Experimental benchmarks for the method calibration (collected 2026-12-29)
 
 `benchmarks.json`: 59 published measurements gathered by four literature agents. An adversarial checker re-located
-each source and returned a verdict per item (52 confirmed, 4 plausible, 3 corrected, 0 refuted). Each entry keeps
+each source and returned a verdict per item (53 confirmed, 3 plausible, 3 corrected, 0 refuted). Each entry keeps
 the citation, a verbatim quote or figure location and the access level (full text / abstract / secondhand).
 
 Values used as calibration targets:
