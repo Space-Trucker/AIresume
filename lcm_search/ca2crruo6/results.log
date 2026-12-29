@@ -1,0 +1,5 @@
+scf_U3.out
+  E = -2394.80219202 Ry  total mag = -0.0  abs mag = 11.38
+  up: VBM 10.415  CBM 12.592  spin gap 2.178 eV
+  dn: VBM 10.263  CBM 11.163  spin gap 0.900 eV
+  gap 0.748 eV | VBM spin up, CBM spin dn -> BIPOLAR | hole window 0.152 eV, electron window 1.430 eV
