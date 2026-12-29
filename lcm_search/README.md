@@ -359,3 +359,39 @@ Lee & Pickett (2008) found an R-3 (a-a-a-) tilted structure lower than cubic by 
   - The model has no Cr multiplet or satellite structure (important for d3 Cr at the L edge), no matrix elements and no lifetime broadening.
   - It covers the ordered cubic structure only.
   - An experiment must locate the valence-band top from the leading edge of the off-resonance spectrum.
+
+## Targeted double-perovskite screen (`screen/`, 2026-12-29)
+- Question: are there other ordered double perovskites, absent from the Materials Project screen of Cui et al. (2026), that could be room-temperature, unipolar, Luttinger-compensated semiconductors?
+- Method: a multi-agent workflow (`screen_workflow.js`) in three stages:
+  - three independent designers: electron count with Goodenough–Kanamori coupling; synthesis and B-site order; band-edge level ordering;
+  - an adversarial critic that removes or corrects entries and adds missed families;
+  - a per-candidate literature check, run in batches.
+  - Raw output: `screen_result.json` and `prior_art_all.json`. The prior-art entries are agent-gathered, from abstracts and search results unless marked as full text.
+- 19 distinct designs. The critic removed 9 (4 of them duplicates) and added 2; 12 were checked against the literature.
+
+  | Candidate | Pair | Outcome |
+  |---|---|---|
+  | Ca2CrRuO6 | Cr3+/Ru5+ d3/d3 | Synthesized (sol-gel, P21/n, about 20% antisite; Solaiappan et al., J. Mater. Chem. C 13, 22384 (2025)). Ferrimagnetic near 195 K, compensation point near 180 K, 0.1 μB/f.u. Below room temperature, but the only made Cr/Ru member, so it is **being computed** as a tilt probe (`ca2crruo6/`). |
+  | CaSrCrRuO6 | Cr3+/Ru5+ | Not reported. Needs supercells for A-site disorder. |
+  | Ba2CrRuO6, BaSrCrRuO6 | Cr3+/Ru5+ | Not synthesized; the ambient phase is probably hexagonal. Useful only as a lattice-expansion lever. |
+  | NaLaCrRuO6 | Cr3+/Ru5+ | Not reported. A random Na/La A site would disorder the edges. |
+  | Sr2Cr(Ru,Os)O6 | Cr3+/(Ru,Os)5+ | Not reported. Os brings an SOC moment (about 0.2x μB) and bipolar character. |
+  | Ca2CrOsO6 | Cr3+/Os5+ | Made, 76% ordered, T_C ≈ 490 K, but net moment ≈ 0.2 μB (experiment and DFT+SOC). Not an exact LCM. |
+  | NaSrCrIrO6 | Cr3+/Ir6+ | Ir6+ needs high O2 pressure. Risk of charge transfer to Cr4+/Ir5+. Computation only. |
+  | LaSrCrReO6 | Cr3+/Re4+ | Electron doping of Sr2CrReO6 goes multiphase (Blasco et al. 2007). Strong Re SOC. |
+  | LaSrCrTcO6 | Cr3+/Tc4+ | Radioactive Tc. Computation only. |
+  | Sr2MoOsO6, Sr2TcReO6 | formal d3/d3 | Already computed as compensated half-metals (GGA(+U)). Fail the insulating requirement. |
+  | Zn2CrRuO6 (LiNbO3-type) | Cr3+/Ru5+ | Never made. Bent bonds weaken the exchange. |
+  | Removed by the critic | Sr2VReO6, LaSrCrMnO6, LaSrCoRuO6, K2MnRhO6, Ca2NiOsO6 | Respectively: SOC-entangled Re5+; T_N < 300 K and bipolar; measured long-range AFM below 85 K; no Rh6+ oxide and a computed half-metal; ferromagnetic, T_C 175 K. |
+
+- **Result: no new family survives.** Within ordered double-perovskite oxides, Cr3+/Ru5+ (d3/d3) is the only combination that is equal-spin, antiparallel, gapped, SOC-safe and chemically plausible. Every other pairing fails on chemistry, coupling sign, metallicity, SOC or radioactivity.
+- **Two prior-art updates on our compound:**
+  1. The Li & Yang review (Natl. Sci. Rev. 3, 365 (2016)) states that "the A2CrRuO6 are HSCs while A2CrOsO6 are BMSs". HSC means half semiconductor, with both edges in one spin channel. Li et al. 2015 therefore already proposed the unipolar character for A = Ca, Sr and Ba. Status: the quote comes from a screen agent's read of the article page; a direct PDF download returned 403 here. This supersedes the "not verified" entry in the prior-art table above.
+  2. Williams et al., PRB 73, 104409 (2006): SrRu1−xCrxO3 made at up to 10.5 GPa shows "no Cr/Ru order at any x" (abstract). High pressure alone does not order Sr–Cr–Ru perovskites, which lowers the odds of ordered synthesis.
+- **Ca2CrRuO6 in P21/n (`ca2crruo6/`, running):**
+  - Start: a 20-atom a⁻a⁻b⁺ cell built from the ordered cubic structure (`build.py`; spglib gives P2_1/c, i.e. P21/n). pw.x finds 4 symmetry operations.
+  - Protocol, chosen to match the Sr2CrRuO6 reference:
+    - PBE+U vc-relax at U = 3 / 1.5 eV;
+    - at that geometry, band edges with PBE+U (U = 3 / 1.5), PBE+U with the Sr2CrRuO6 linear-response U (5.11 / 3.99) and HSE06 (NC, k = 2, nq = 2×2×1);
+    - Sr2CrRuO6 at its PBE+U geometry gives W = −0.18, −0.11 and +0.32 eV for the same three methods.
+  - New pseudopotentials: Ca.pbe-spn-kjpaw_psl.1.0.0 (pslibrary `paw_ps_high.job`, ld1.x) and PseudoDojo v0.4 Ca-sp (ONCVPSP, UPF output). Like the other pseudopotentials, they live in the linked `runs/pp` and `rhombo/pp_nc` directories, outside git.

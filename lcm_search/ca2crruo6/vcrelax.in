@@ -1,0 +1,70 @@
+&CONTROL
+  calculation = 'vc-relax'
+  prefix = 'ca_vc'
+  outdir = '/tmp/claude-0/s/913831062499/scratchpad/ca_tmp'
+  pseudo_dir = '/home/user/AIresume/lcm_search/runs/pp/pbe'
+  verbosity = 'high'
+  tprnfor = .true.
+  tstress = .true.
+  etot_conv_thr = 1e-5
+  forc_conv_thr = 5e-4
+  nstep = 80
+/
+&SYSTEM
+  ibrav = 0
+  nat = 20
+  ntyp = 4
+  ecutwfc = 60
+  ecutrho = 480
+  occupations = 'smearing'
+  smearing = 'gaussian'
+  degauss = 0.005
+  nspin = 2
+  starting_magnetization(1) = -0.6
+  starting_magnetization(2) = 0.4
+/
+&ELECTRONS
+  conv_thr = 1e-8
+  mixing_beta = 0.3
+/
+&IONS
+/
+&CELL
+  cell_dofree = 'all'
+  press_conv_thr = 0.5
+/
+ATOMIC_SPECIES
+Cr 51.996 Cr.pbe-spn-kjpaw_psl.1.0.0.UPF
+Ru 101.07 Ru.pbe-spn-kjpaw_psl.1.0.0.UPF
+Ca 40.078 Ca.pbe-spn-kjpaw_psl.1.0.0.UPF
+O  15.999 O.pbe-n-kjpaw_psl.0.1.UPF
+CELL_PARAMETERS angstrom
+  3.86000000 3.86000000 0.00000000
+  -3.86000000 3.86000000 0.00000000
+  0.00000000 0.00000000 7.72000000
+ATOMIC_POSITIONS crystal
+Cr 0.00000000 -0.00000000 0.00000000
+Cr 0.50000000 0.50000000 0.50000000
+Ru 0.00000000 -0.00000000 0.50000000
+Ru 0.50000000 0.50000000 0.00000000
+Ca 0.50000000 -0.00000000 0.25000000
+Ca 0.50000000 -0.00000000 0.75000000
+Ca 0.00000000 0.50000000 0.25000000
+Ca 0.00000000 0.50000000 0.75000000
+O  0.28926991 0.78926991 0.96509341
+O  0.21073009 0.28926991 0.03490659
+O  0.00000000 0.93018683 0.25000000
+O  0.28926991 0.78926991 0.53490659
+O  0.21073009 0.28926991 0.46509341
+O  0.00000000 0.06981317 0.75000000
+O  0.71073009 0.21073009 0.03490659
+O  0.78926991 0.71073009 0.96509341
+O  0.50000000 0.56981317 0.25000000
+O  0.71073009 0.21073009 0.46509341
+O  0.78926991 0.71073009 0.53490659
+O  0.50000000 0.43018683 0.75000000
+K_POINTS automatic
+4 4 3 0 0 0
+HUBBARD (ortho-atomic)
+U Cr-3d 3.0
+U Ru-4d 1.5

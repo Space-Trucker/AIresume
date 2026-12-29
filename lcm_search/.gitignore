@@ -22,3 +22,5 @@ hubbard_uv/run_uv.stdout
 hubbard_uv/uv.Hubbard_parameters.dat
 __pycache__/
 hubbard_uv/extra_uv.stdout
+ca2crruo6/*.out
+ca2crruo6/run_ca.stdout

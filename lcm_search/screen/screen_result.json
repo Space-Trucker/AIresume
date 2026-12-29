@@ -1,0 +1,528 @@
+{
+ "candidates": [
+  {
+   "formula": "Ca2CrRuO6",
+   "B": "Cr",
+   "B_ox": 3,
+   "B_dn": 3,
+   "Bp": "Ru",
+   "Bp_ox": 5,
+   "Bp_dn": 3,
+   "spin_B": 1.5,
+   "spin_Bp": 1.5,
+   "coupling": "Antiparallel. The pair is t2g3(eg0)-O-t2g3(eg0) at 180 degrees nominal. Half-filled to half-filled t2g pi superexchange is AFM and dominates the weak FM t2g->empty-eg Hund term, the same physics as Sr2CrRuO6 (FiM about 265 meV/ion below FM). The tilts in P21/n bend Cr-O-Ru to about 150-155 deg, which weakens J. Expect T_C below the Sr value but still above 300 K: Ca2CrOsO6 orders at 490 K against 725 K for Sr2CrOsO6. The 2025 JMCC sample shows a ferrimagnetic hysteresis loop at 300 K.",
+   "unipolar_case": "The mechanism is the same as in Sr2CrRuO6. The CBM is Ru minority t2g, which lies in the Cr-majority channel (robust, about 1 eV window in Sr). The VBM is Cr majority t2g / O 2p, provided the occupied Ru t2g-up band top stays below it. Tilting narrows both t2g manifolds. The Ru t2g band is the more covalent and broader one, so it should lose more width and its top should drop relative to Cr, which would widen the hole window (0.22 eV HSE06 in Sr; bipolar by 0.07-0.11 eV in LR-U / U+V). That expected gain is unverified. This is the cheapest direct test: rerun the existing HSE06, LR-U and U+V workflow in P21/n and see whether the Hubbard methods flip to unipolar.",
+   "ordering": "Already synthesized: Solaiappan et al., J. Mater. Chem. C 13, 22384 (2025), sol-gel, P21/n, about 20% Cr/Ru antisite, net moment about 0.1 muB/f.u. at 5 and 300 K. It is partially ordered at ambient pressure, unlike Sr2CrRuO6, whose ambient attempt failed (Mandal 2008). The charge difference is 2 and the radius difference small (Cr3+ 0.615, Ru5+ 0.565 A), so the ordering driver is weak. Improve it with long low-T anneals (our antisite energy of 0.96 eV/pair in Sr says order is thermodynamically favoured) or with high-pressure synthesis. Tolerance factor t is about 0.97.",
+   "soc_risk": "Low. Both ions are orbital singlets (4A2, quenched L). Ru 4d has moderate SOC, and the Sr analogue leaves a spin residual of about 0.02 muB under SOC. The measured 0.1 muB is most likely from antisites, not SOC. Lower crystal symmetry may add a small canting or DM term, which is weak for L-quenched ions.",
+   "priority": 1,
+   "proposed_by": [
+    "electron-count",
+    "synthesis",
+    "band-edges"
+   ],
+   "critic_fix": "The experimental claim is wrong. Solaiappan et al., J. Mater. Chem. C 13, 22384 (2025) (sol-gel, P21/n, about 20% Cr/Ru antisite) report ferrimagnetic order near 195 K, a compensation temperature near 180 K and a net moment of about 0.099 muB/f.u. There is no ferrimagnetic loop at 300 K. Their Raman data suggest partial long-range B-site order. Compare Ca2CrOsO6, which orders at 490 K with a similar 76% order parameter. Cr-O-Ru exchange is therefore much weaker than Cr-O-Os, and T_C > 300 K for the Ca end member is unlikely even in better-ordered samples. Prior art: X. Li, X. Wu, Z. Li and J. Yang, PRB 92, 125202 (2015) already predict A2CrMO6 (A = Ca, Sr, Ba; M = Ru, Os) as compensated 'asymmetric AFM semiconductors' with room-temperature order. Li and Yang, Natl. Sci. Rev. 3, 365 (2016) may already call A2CrRuO6 'half semiconductors' (unverified). The compound is not new. The new contribution would be the HSE06 vs LR-U/U+V edge test in P21/n. Keep it as the cheapest test of the tilt lever (it is the only synthesized Cr/Ru member), but downgrade it from a room-temperature candidate to a mechanism probe.",
+   "prior_art": {
+    "formula": "Ca2CrRuO6",
+    "synthesized": "Yes (verified, abstract level): sol-gel bulk powder, Solaiappan, Behera, Jakubcin, Skorvanek, Roy & Nagappan Nair, J. Mater. Chem. C 13, 22384 (2025), DOI 10.1039/d5tc02498f, title 'Spin-phonon coupling and antisite disorder in ferrimagnetic double perovskite Ca2CrRuO6'. The authors call it a 'novel double perovskite'. Pressure and atmosphere are unknown because the RSC full text returned 403. No thin-film or high-pressure report found.",
+    "structure": "Monoclinic P21/n (Rietveld on XRD, from the abstract as returned by search).",
+    "b_site_order": "Partial. The abstract gives about 20% Cr/Ru antisite disorder. Raman peaks near 874 and 898 cm-1 are offered as evidence of long-range B-site order. Correction to the note: Morrow's 76.2% for Ca2CrOsO6 is an order parameter eta = 2*theta - 1, which means about 12% of Os sits on Cr sites. If the 20% here is the fraction of mis-sited cations, eta is about 60%. Ca2CrRuO6 is then noticeably less ordered than Ca2CrOsO6, not 'similar'. The definition Solaiappan used is unverified.",
+    "magnetism_exp": "Ferrimagnetic order near 195 K, compensation temperature near 180 K, net moment about 0.099 muB/f.u. (abstract level). CONFLICT with the note: two separate search returns of the abstract say hysteresis loops 'at 5 K and 300 K' show ferrimagnetic behaviour with 0.099 muB/f.u. The note's claim of 'no ferrimagnetic loop at 300 K' is therefore not supported by the abstract text I could see. A loop at 300 K, above T_C = 195 K, would point to a secondary phase or short-range clusters, not bulk order. This cannot be settled without the full text. The Cr3+/Ru5+ assignment is the authors'. Dilute Cr in CaRuO3 was argued to be Cr4+ (Durairaj et al. 2005), so the valence should be checked (XAS) if this is used as the reference.",
+    "transport_gap_exp": "unknown (no resistivity or optical gap in the abstract as seen)",
+    "computed": "Li, Wu, Li & Yang, PRB 92, 125202 (2015) (abstract verified via OpenAlex): first-principles calculations predict A2CrMO6 (A = Ca, Sr, Ba; M = Ru, Os) to be 'asymmetric AFM semiconductors' with room-temperature order and large spin polarization around E_F from d-orbital mismatch. Functional, gaps, edge spin channels and the Ca P21/n treatment are unverified (APS full text not reachable). Li & Yang, Natl. Sci. Rev. 3, 365 (2016): the abstract is a general review and does not mention A2CrRuO6. The 'half semiconductor' claim is still UNVERIFIED (OUP PDF behind a Cloudflare challenge). Of the 35 OpenAlex works citing Li 2015, none is a follow-up on Ca2CrRuO6 band edges; the only double-perovskite follow-ups are Ba2MRuO6 and Ba2XRuO6 DFT (2017). No HSE06, linear-response U or U+V calculation for Ca2CrRuO6 was found. arXiv API has zero hits for Ca2CrRuO6. No Ca2CrRuO6 T_C calculation was found.",
+    "in_prior_screens": "Cui et al. arXiv:2606.00409: NOT present (verified; their 47-entry table lists only AlFeO3, Co2SiO4, Fe(SbO2)2, Nb2Co4O9, Fe2(SeO4)3, Fe2BO4, FeSbO4, MnP2O7, Cr(PO3)2, GaFeO3 and BiNiO3 as LCF candidates, and no Cr/Ru or Cr/Os perovskite appears anywhere in the text). Vals ledger: not checked (unknown). Materials Project: unknown (MP and OPTIMADE hosts blocked by this session's network).",
+    "already_answered": "partly. Li et al. 2015 already predicted compensation, a gap and spin-polarized edges for Ca2CrRuO6. Whether both edges sit in one spin channel, and how that depends on the functional (HSE06 vs LR-U/U+V), has not been shown in any source I could open.",
+    "verdict": "Worth computing, but as a mechanism probe, not a room-temperature candidate (agree with the downgrade). It is the only synthesized Cr/Ru member, so an HSE06 vs LR-U/U+V edge test in the real P21/n structure is the cheapest experimentally anchored test of the tilt lever. Two corrections before using it: (1) do not cite 'no FiM loop at 300 K', because the abstract appears to say the opposite (most likely an impurity or cluster signal); (2) do not call its order 'similar' to Ca2CrOsO6, which is about 12% vs about 20% antisite. The low 195 K T_C may therefore owe as much to disorder as to weaker Cr-O-Ru exchange, so 'T_C > 300 K unlikely even when ordered' is plausible but not established.",
+    "sources": [
+     "https://pubs.rsc.org/en/content/articlelanding/2025/tc/d5tc02498f",
+     "https://api.openalex.org/works/doi:10.1039/d5tc02498f",
+     "https://api.openalex.org/works/doi:10.1103/physrevb.92.125202",
+     "https://api.openalex.org/works/doi:10.1093/nsr/nww026",
+     "https://academic.oup.com/nsr/article-pdf/3/3/365/31566317/nww026.pdf",
+     "https://arxiv.org/html/2606.00409v1",
+     "https://api.openalex.org/works/doi:10.48550/arxiv.cond-mat/0509084",
+     "https://arxiv.org/abs/1509.00901v1"
+    ]
+   }
+  },
+  {
+   "formula": "CaSrCrRuO6",
+   "B": "Cr",
+   "B_ox": 3,
+   "B_dn": 3,
+   "Bp": "Ru",
+   "Bp_ox": 5,
+   "Bp_dn": 3,
+   "spin_B": 1.5,
+   "spin_Bp": 1.5,
+   "coupling": "Antiparallel t2g3-t2g3 pi superexchange, as in the end members. With intermediate tilt (Cr-O-Ru about 160-165 deg), T_C should fall between Sr2CrRuO6 (about 580 K predicted) and the Ca end member, so it is comfortably above 300 K.",
+   "unipolar_case": "A tuning knob between the Sr compound (unipolar in HSE06, marginally bipolar in LR-U and U+V) and Ca2CrRuO6. Use the A-site average radius to find the tilt at which the Ru t2g-up top falls clearly below the Cr t2g-up top while J stays large. The CBM (Ru minority t2g in the Cr-majority channel) is robust throughout.",
+   "ordering": "Same charge contrast as the end members. Ca substitution is the known route to partial order (the Ca end member was made at ambient pressure). The A-site Ca/Sr mixture is random, so it adds A-site disorder but keeps the two B ions inequivalent. Treat it as an Sr2-xCaxCrRuO6 solid-solution series (x about 0.5-1.5).",
+   "soc_risk": "Low (L-quenched d3/d3, Ru 4d).",
+   "priority": 2,
+   "proposed_by": [
+    "electron-count"
+   ],
+   "critic_fix": "Merge the three Ca/Sr entries into this one. Set the T_C bracket from data, not extrapolation. The Ca end is measured at about 195 K (20% antisite). The Sr end has only a calculated 577 K (Mandal et al. 2008), and the same method gives 881 K for Sr2CrOsO6, measured at 660 K (Morrow 2016) to 725 K (Krockenberger 2007), so it overestimates by about 20-35%. A realistic Sr-end estimate is about 400-470 K for an ordered sample. That makes 'above 300 K for x <= 1' plausible only near x <= 0.5 and only if B-site order is good. Drop the unsupported 450-520 K figure. The note on A-site disorder (B-level fluctuations of about 0.05 eV, comparable to the hole window) is correct and should be kept as a required SQS check.",
+   "prior_art": {
+    "formula": "CaSrCrRuO6",
+    "synthesized": "No report found (web search, OpenAlex for Sr2-xCaxCrRuO6, CaSrCrRuO6, SrCaCrRuO6 and (Ca,Sr)2CrRuO6, and arXiv API all return nothing). Closest related phases are Cr-doped ruthenates: CaRu1-xCrxO3 (x <= 0.36) and SrRu1-xCrxO3 (x <= 0.30) single crystals. These are itinerant ferromagnets with T_C up to 290 K for Sr x = 0.30 and Cr argued to be Cr4+ (Durairaj et al., cond-mat/0509084). There are also CaRu1-xCrxO3 films (x <= 0.2) and ceramics (Kesarwani 2024, ferrimagnetic clusters, VRH for x >= 0.1). None reaches the x = 0.5 ordered double perovskite.",
+    "structure": "unknown (expected P21/n or I2/m between the Ca P21/n and the Sr R-3/cubic ends; inference)",
+    "b_site_order": "unknown (not made). The Sr end has only B-site-disordered reported samples; the Ca end has about 20% antisite.",
+    "magnetism_exp": "unknown. Bracket from data (my arithmetic, inference). The Mandal 2008 method overestimates Sr2CrOsO6 by 881/725 = 1.22 to 881/660 = 1.33, so the Sr2CrRuO6 estimate is 577 x (0.75-0.82), about 430-475 K (the note's 400-470 K is consistent). Ca end: measured 195 K (disordered). If ordered, scaling by the measured Os-family ratio Ca/Sr = 490/660 = 0.74 (same lab, similar order) gives about 320-350 K. Linear interpolation for the x = 1 midpoint is about 315-335 K with the disordered Ca end and about 375-410 K with the ordered estimate. So x = 1 is marginal-to-plausible above 300 K, and only with good B-site order. The note's 'only near x <= 0.5' is a conservative version of this. The 450-520 K figure should indeed be dropped.",
+    "transport_gap_exp": "unknown",
+    "computed": "None found for the mixed A-site compound (no DFT, no SQS, no T_C). Only the end members are covered: Li et al. 2015 (Ca, Sr, Ba; abstract level), and Lee & Pickett 2008 and Mandal et al. 2008 for Sr2CrRuO6 (verified earlier in this project's README). An analogous mixed-A study exists for the osmate (El-harrar et al., JMMM 2025, Sr2-xCaxCrOsO6, x = 0 and 0.5; abstract unavailable, probably DFT/Monte Carlo).",
+    "in_prior_screens": "Cui et al. arXiv:2606.00409: not present (verified). Vals ledger: unknown. Materials Project: unknown (host blocked); a mixed-A ordered quaternary is unlikely to be there (inference).",
+    "already_answered": "no",
+    "verdict": "Worth computing as the main tunable candidate, with the T_C bracket set from data as above. Required checks: an SQS or several A-site configurations to measure the B-level fluctuation (about 0.05 eV, comparable to the hole window) against the unipolar valence margin; the edge test in HSE06 and LR-U/U+V; and the Cr3+/Ru5+ vs Cr4+/Ru4+ charge state, which Cr-doped ruthenates suggest can compete. Experimentally, B-site order is the gating unknown, since the Sr end failed at ambient pressure and the Ca end orders only partially.",
+    "sources": [
+     "https://api.openalex.org/works?search=Sr2-xCaxCrOsO6",
+     "https://api.openalex.org/works/doi:10.1016/j.jmmm.2025.173441",
+     "https://api.openalex.org/works/doi:10.48550/arxiv.cond-mat/0509084",
+     "https://api.openalex.org/works/doi:10.1088/1361-648x/ad3707",
+     "https://api.openalex.org/works/doi:10.1063/1.4869977",
+     "https://arxiv.org/abs/1509.00901v1",
+     "https://arxiv.org/html/2606.00409v1"
+    ]
+   }
+  },
+  {
+   "formula": "Ca2CrOsO6",
+   "B": "Cr",
+   "B_ox": 3,
+   "B_dn": 3,
+   "Bp": "Os",
+   "Bp_ox": 5,
+   "Bp_dn": 3,
+   "spin_B": 1.5,
+   "spin_Bp": 1.5,
+   "coupling": "Antiparallel t2g3-t2g3. Measured as a ferrimagnetic insulator with T_C = 490 K (Morrow et al., arXiv:1509.00901; P21/n).",
+   "unipolar_case": "Sr2CrOsO6 is bipolar because the occupied Os 5d t2g-up band (broad, strongly covalent) rises above the Cr t2g-up top, so the VBM moves to the Os-majority channel. The CBM (Os minority t2g) stays in the Cr-majority channel. Strong Ca tilting narrows the 5d band most, which could push the Os t2g-up top below Cr. That is the only route to unipolarity here, and it is a long shot given hole windows of 0.6-1.1 eV of the wrong sign in Sr2CrOsO6 (PBE+U).",
+   "ordering": "Synthesized. About 76/24 Cr/Os site occupancy, i.e. significant antisites. The charge difference of 2 gives only modest order.",
+   "soc_risk": "High. Measured saturation magnetization is about 0.2 muB/f.u., and our Sr2CrOsO6 SOC run leaves -0.20 muB of spin alone. Os 5d SOC mixes t2g-down into the occupied manifold and induces an orbital moment, so compensation is not protected even in a perfectly ordered sample. Mainly a benchmark for the tilt effect on the edges, not a final candidate.",
+   "priority": 3,
+   "proposed_by": [
+    "electron-count",
+    "synthesis",
+    "band-edges"
+   ],
+   "critic_fix": "The data are confirmed by Morrow et al., J. Solid State Chem. (2016), arXiv:1509.00901: P21/n, FiM insulator, T_C = 490 K, order parameter 76.2%. Note, however, that the same paper measures a saturation magnetization near 0.2 muB for both Ca2CrOsO6 and Sr2CrOsO6 (Sr2CrOsO6 orders at 660 K in that work; 725 K is the Krockenberger 2007 value). The real compensation is broken by SOC (our SOC calculation gives -0.20 muB for Sr2CrOsO6) and by antisite disorder. Also predicted in Li et al. 2015. Priority 4 at best: wrong-sign hole window plus an SOC moment.",
+   "prior_art": {
+    "formula": "Ca2CrOsO6",
+    "synthesized": "Yes (verified, full text arXiv:1509.00901). Ambient-pressure solid-state reaction of CaO, CrO3 and Os metal in a sealed silica ampoule with PbO2 as an in-situ O2 source, 950 C for 48 h. No high pressure. Morrow, Soliz, Hauser, Gallagher, Susner, Sumption, Aczel, Yan, Yang & Woodward, J. Solid State Chem. 238, 46 (2016).",
+    "structure": "Monoclinic P21/n (Sr2CrOsO6 is R-3).",
+    "b_site_order": "Order parameter eta = 2*theta - 1 = 76.2(5)% from lab XRD, so about 88% of Cr on its own site and about 12% antisite. Sr2CrOsO6 in the same work: 80.2(4)%.",
+    "magnetism_exp": "Ferrimagnetic insulator, T_C about 490 K (susceptibility 300-600 K, monotonic, unlike Sr2CrOsO6 at 660 K). Net moment: M(H) at 5 K and 300 K up to 140 kOe does NOT saturate. The 'approximately 0.2 muB/f.u.' is assumed by analogy with Sr2CrOsO6 (0.22 muB/f.u. at 350 kOe), not measured to saturation. Morrow attributes the net moment in the Cr/Os family to an Os orbital contribution (SOC) and differing sublattice temperature dependences.",
+    "transport_gap_exp": "Insulating. Variable-range-hopping (T^-1/4) resistivity measured 70-335 K, significantly lower than Sr2CrOsO6 (8.6e2 Ohm cm at 300 K); no gap value.",
+    "computed": "Bhandari et al., RSC Adv. 10, 16179 (2020) (abstract verified via OpenAlex): DFT with SOC and U; ferrimagnetic insulator, gap about 0.6 eV, net moment about 0.23 muB per cell from combined SOC and correlation. So DFT already shows SOC breaking compensation, in line with our -0.20 muB for Sr2CrOsO6. Zu, Li & Ai, JMMM (2018): structure, electronics and pressure-induced half-metallicity in Ca2AOsO6 (A = Cr, Mo) (title only; abstract unavailable). Li et al. PRB 2015: includes Ca2CrOsO6 among the predicted AAFMSs (abstract). Edge spin channels in any of these: unknown (full texts 403). No HSE06 band-edge study found.",
+    "in_prior_screens": "Cui et al. arXiv:2606.00409: not present (verified). Vals ledger: unknown. Materials Project: unknown (host blocked).",
+    "already_answered": "yes, largely, in the negative. Experiment (about 0.2 muB, unsaturated) and DFT+SOC (about 0.23 muB) both show the compensation is broken, so it is not an exact-zero LCM, and our PBE+U finds bipolar edges for the Sr analogue.",
+    "verdict": "Low priority (priority 4 at most, agreeing with the note). It is synthesized, ordered to 76%, insulating and orders at 490 K, but the net moment from SOC is established experimentally and computationally, and the hole window has the wrong sign. Use it only as an experimental benchmark: an Os analogue with the same P21/n tilt pattern as Ca2CrRuO6, for checking T_C trends and disorder effects. It is not a candidate.",
+    "sources": [
+     "https://arxiv.org/abs/1509.00901v1",
+     "https://arxiv.org/pdf/1509.00901v1",
+     "https://api.openalex.org/works/doi:10.1016/j.jssc.2016.02.025",
+     "https://api.openalex.org/works/doi:10.1039/c9ra10775d",
+     "https://api.openalex.org/works?search=Ca2CrOsO6",
+     "https://arxiv.org/html/2606.00409v1"
+    ]
+   }
+  },
+  {
+   "formula": "BaSrCrRuO6",
+   "B": "Cr",
+   "B_ox": 3,
+   "B_dn": 3,
+   "Bp": "Ru",
+   "Bp_ox": 5,
+   "Bp_dn": 3,
+   "spin_B": 1.5,
+   "spin_Bp": 1.5,
+   "coupling": "Antiparallel t2g3-t2g3 with straight 180 deg bonds. Lattice expansion reduces the pd overlap, so J and T_C fall somewhat but probably stay above 300 K (FiM-FM about 265 meV/ion in Sr).",
+   "unipolar_case": "Expansion at fixed (untilted) topology increases the ionic character. The opposite trend to Ca, and the direction is not obvious. A smaller pd-sigma/pi lowers the Ru t2g-up bonding-antibonding top, but it also narrows the Cr band. It mainly serves as the other end of a bracket: if the Sr hole window grows under tensile strain in DFT, this or tensile epitaxial films are the route.",
+   "ordering": "Tolerance factor about 1.04 (about 1.07 for Ba2CrRuO6). Ba-rich Cr/Ru oxides risk hexagonal polytypes; Ba2CoOsO6 adopts a 6L structure. B-site rock-salt order would still rest only on the charge-2 contrast. Practically, a strain analogue of tensile-strained Sr2CrRuO6 or SrCr0.5Ru0.5O3 (111) superlattice films (layer-by-layer growth, as Lee and Pickett suggested) is more realistic than bulk BaSr.",
+   "soc_risk": "Low (L-quenched d3/d3).",
+   "priority": 3,
+   "proposed_by": [
+    "electron-count"
+   ],
+   "critic_fix": "Merge with the duplicate. The tolerance factor is about 1.04 (Shannon XII radii), so the cubic perovskite is plausible. Pure Ba2CrRuO6 is not (see the next correction). The sign of the volume effect on the hole window should first be established by a volume or biaxial-strain scan of the existing Sr2CrRuO6 HSE06 and U+V setup before any Ba compound is modelled. Covered by Li et al. 2015 only through the Ba end member.",
+   "prior_art": null
+  },
+  {
+   "formula": "Sr2Cr(Ru1-xOsx)O6 (x ~ 0.3-0.5)",
+   "B": "Cr",
+   "B_ox": 3,
+   "B_dn": 3,
+   "Bp": "Ru/Os",
+   "Bp_ox": 5,
+   "Bp_dn": 3,
+   "spin_B": 1.5,
+   "spin_Bp": 1.5,
+   "coupling": "Antiparallel. Both Cr-O-Ru and Cr-O-Os are t2g3-t2g3 AFM. Sr2CrOsO6 orders at 660-725 K, and the Sr2CrRuO6 calculated T_C is ~577 K, so the alloy should stay well above 300 K.",
+   "unipolar_case": "Ru and Os are isoelectronic d3 with S = 3/2, so the spin-only electron count still forces M = 0 on the insulating side, and the B' sublattice stays antiparallel to Cr. The CBM stays B' minority t2g. The VBM competition (Cr majority vs B' majority t2g) is bipolar in Sr2CrOsO6 (PBE+U) and contested in Sr2CrRuO6, so the alloy is unlikely to beat the Ru end on unipolarity. Its role is a synthesis bridge: test whether Os, which forms ordered Sr2CrOsO6 at ambient or sealed-tube conditions, templates rock-salt Cr/(Ru,Os) order at a Ru-rich composition.",
+   "ordering": "Charge difference 2. Sr2CrOsO6 is synthesized ordered (Krockenberger 2007; Morrow et al., JSSC 238, 46 (2016), R-3 below ~500 K, insulating, Ms ~0.2 muB). An epitaxial phase-pure Sr2CrOsO6 film is reported (APS MAR10). Ru/Os mixing on B' is harmless to the B/B' rock-salt pattern. The thermodynamic order driver should be similar to the 0.955 eV/pair Cr/Ru antisite energy.",
+   "soc_risk": "Medium and scales with x. Os 5d SOC gives a PBE+U+SOC residual of ~0.20 muB/f.u. for Sr2CrOsO6 against ~0.02 for Ru, and the measured Ms is ~0.2 muB. At x ~ 0.3 expect ~0.05-0.08 muB, so compensation is approximate.",
+   "priority": 3,
+   "proposed_by": [
+    "synthesis"
+   ],
+   "critic_fix": "Use 660-725 K for Sr2CrOsO6 (Morrow 2016 / Krockenberger 2007). Os carries the SOC-induced moment: Sr2CrOsO6 has a measured saturation of about 0.2 muB and our SOC calculation gives -0.20 muB/f.u. The residual moment should therefore scale roughly with x, which conflicts with exact compensation. State that x should be kept small (about 0.1-0.2) if the aim is templating B-site order rather than electronic tuning.",
+   "prior_art": null
+  },
+  {
+   "formula": "Zn2CrRuO6 (LiNbO3-type, polar R3)",
+   "B": "Cr3+",
+   "B_ox": 3,
+   "B_dn": 3,
+   "Bp": "Ru5+",
+   "Bp_ox": 5,
+   "Bp_dn": 3,
+   "spin_B": 1.5,
+   "spin_Bp": 1.5,
+   "coupling": "Antiparallel expected. In the ordered LiNbO3/Ni3TeO6-type A2BB'O6 structure, Cr and Ru octahedra are corner-linked with B-O-B' angles of about 130-140 deg. The t2g3-t2g3 pi superexchange stays AFM at these angles, and both eg are empty, so there is no competing half-filled-eg FM sigma channel. The analogue Zn2FeOsO6 (Fe-O-Os in the same topology) is predicted to be a room-temperature ferrimagnet (PRL 114, 147204 (2015)). T_C for Cr/Ru is uncertain and probably lower, given the weak Cr-O-Ru exchange seen in Ca2CrRuO6. No report of Zn2CrRuO6 or Zn2CrOsO6 was found (search 2026-12-29).",
+   "unipolar_case": "Same edge mechanism: VBM from Cr t2g-up/O 2p, CBM from Ru minority t2g, both in the Cr-majority channel. The strongly bent bonds narrow the more covalent Ru t2g band more than the Cr band. That is the tilt lever of Ca2CrRuO6 pushed further, and it could open the contested hole window in the Hubbard methods. Zn 4s/4p lie well above the Ru t2g-down CBM (ZnO-like gap) and do not reach the edges. Polar R3 symmetry adds non-relativistic spin splitting in a polar LCM. The Os analogue Zn2CrOsO6 is a second test of whether extreme bending can rescue the 5d case.",
+   "ordering": "B-site order in LiNbO3-type A2BB'O6 is set by the structure (separate crystallographic sites) and is reinforced by the charge difference of 2, so it does not rely on rock-salt ordering kinetics, which is the failure point of Sr2CrRuO6. It needs high-pressure synthesis (LN-type Mn2FeMO6 and Zn2FeTaO6-type phases are made at about 7 GPa, 1300 C), and it competes with ilmenite or corundum polymorphs. Zn/Cr site exchange must be checked.",
+   "soc_risk": "Low to moderate. 4d3 t2g3 has a quenched orbital moment to first order. The residual SOC moment should be of the order of Sr2CrRuO6 (-0.02 muB/f.u. in our SOC calculation), far below the Os analogue (-0.2 muB).",
+   "priority": 3,
+   "proposed_by": [
+    "critic"
+   ],
+   "prior_art": {
+    "formula": "Zn2CrRuO6 (LiNbO3-type, polar R3)",
+    "structure": "Hypothetical. It would be a corundum-derived LiNbO3 (LN)-type A2BB'O6, not a rock-salt-ordered perovskite. Cr and Ru would connect through corner, edge and face sharing at strongly bent M-O-M angles, unlike the 180-degree Cr-O-Ru paths of Sr2CrRuO6 (structural inference). Ordered R3 (Cr/Ru ordered) is not guaranteed. In the experimental analogue Zn2FeTaO6 the B site is shared, with '(Fe/Ta)O6 octahedra' (JACS 2014 abstract). Zn2FeSbO6 and Zn2MnSbO6 instead form intergrown Ni3TeO6-type and ordered-ilmenite structures (Chem. Mater. 2024 abstract).",
+    "synthesized": "No report found. Web searches, OpenAlex full-text search ('Zn2CrRuO6' and 'Zn2CrOsO6': 0 hits) and an extended web search found nothing. Any route would almost certainly be high pressure: Zn2FeTaO6 was made at 9 GPa and 1623 K, and Zn2FeSbO6 and Zn2MnSbO6 under high-pressure, high-temperature conditions. Stabilizing Ru5+ would also need oxidizing conditions (inference).",
+    "b_site_order": "Unknown (never made). Analogues: Fe/Ta disordered in Zn2FeTaO6; mixed Ni3TeO6-type and ordered-ilmenite intergrowth in Zn2FeSbO6.",
+    "magnetism_exp": "Unknown. Zn analogues order magnetically only at low temperature: Zn2FeTaO6 T_N about 22 K; Zn2FeSbO6 T_N 9 K with spin-glass behaviour (abstracts verified). Zn2FeOsO6 is predicted to be a room-temperature ferrimagnet (Wang, Ren, Bellaiche, Xiang, PRL 114, 147204, 2015) but has not been synthesized. A 2024 arXiv paper on CaZnFeOsO6 (2408.11114) disputes the R3 ground state and finds P21.",
+    "transport_gap_exp": "Unknown",
+    "computed": "None found for Zn2CrRuO6 or any Cr/Ru LN-type or corundum-type oxide. The only related first-principles work is the Zn2FeOsO6 prediction (d5/d3, not isoelectronic d3/d3).",
+    "in_prior_screens": "Not in Cui et al. 2606.00409, which mentions no LiNbO3-type compounds (checked in the HTML). Vals ledger: not checked directly. Materials Project: not checkable (network blocked); likely absent given zero literature hits (inference).",
+    "already_answered": "no",
+    "verdict": "Not a priority for the room-temperature unipolar-LCM goal; only a speculative side branch. It is genuinely unexplored. Its polar R3 symmetry would make a ferroelectric, Luttinger-compensated combination conceptually new. Against it: (1) in the bent corundum geometry the strong 180-degree Cr-O-Ru t2g superexchange behind the 500-700 K order in the perovskites is lost, and every measured Zn2BB'O6 analogue orders below about 25 K; (2) Cr/Ru order on the B sites is not guaranteed and was absent in Zn2FeTaO6; (3) synthesis needs about 9 GPa plus oxidizing conditions for Ru5+. If computed at all, do a cheap first screen: PBE+U energies of the R3 LN-type, ordered-ilmenite and Ni3TeO6-type orderings, plus the FiM-FM exchange energy as a T_N proxy. Check band edges only if the exchange is comparable to Sr2CrRuO6 (265 meV/ion).",
+    "sources": [
+     "https://api.openalex.org/works/doi:10.1021/ja502774v",
+     "https://api.openalex.org/works/doi:10.1103/physrevlett.114.147204",
+     "https://arxiv.org/pdf/1409.8430",
+     "https://arxiv.org/html/2408.11114v1",
+     "https://api.openalex.org/works/doi:10.1021/acs.chemmater.4c02146",
+     "https://pure.psu.edu/en/publications/znsub2submnsbosub6sub-and-znsub2subfesbosub6sub-two-new-polar-hig/",
+     "https://arxiv.org/html/2606.00409",
+     "https://api.openalex.org/works?filter=fulltext.search:Zn2CrRuO6"
+    ]
+   }
+  },
+  {
+   "formula": "NaSrCrIrO6",
+   "B": "Cr",
+   "B_ox": 3,
+   "B_dn": 3,
+   "Bp": "Ir",
+   "Bp_ox": 6,
+   "Bp_dn": 3,
+   "spin_B": 1.5,
+   "spin_Bp": 1.5,
+   "coupling": "Antiparallel t2g3-t2g3 pi superexchange (both eg0). The 5d3 Ir6+ is very covalent, so J could be large, as for Os5+ (725 K).",
+   "unipolar_case": "Ir6+ is the deepest 5d3 level available. Its occupied t2g-up should sit lower than Os5+, which is what killed unipolarity in Sr2CrOsO6. Its empty minority t2g should form a low CBM in the Cr-majority channel. With the VBM on Cr t2g-up, both edges would be in the Cr-majority channel. The caveat is that very deep Ir6+ minority states could fall into the Cr t2g-up band, giving charge transfer to Cr4+/Ir5+ (metallic or bipolar).",
+   "ordering": "Charge difference 3 (Cr3+/Ir6+) is a much stronger rock-salt driver than the 2 of Cr/Ru. The A site sums to 3 (Na+ + Sr2+); K+Ba2+ or Na+Ca2+ are alternatives. Ir6+ exists in Sr2MgIrO6 and Sr2CaIrO6-type double perovskites, made under high O2 pressure. Pairing it with oxidizable Cr3+ is chemically questionable: Ir6+ may oxidize Cr3+ toward Cr4+ or chromate. No synthesis is known; this is a computational design. Prior art: Pardo and Pickett's K2MnRhO6 (Mn4+/Rh6+, d3/d3) is in the same high-valence spirit and came out half-metallic in GGA.",
+   "soc_risk": "Moderate to high. 4A2 is L-quenched to first order, but Ir 5d SOC is the largest of any candidate here. Expect a residual spin plus orbital moment of order 0.1-0.3 muB, as in Cr/Os. Must be checked with SOC including orbital moments.",
+   "priority": 4,
+   "proposed_by": [
+    "electron-count",
+    "band-edges"
+   ],
+   "critic_fix": "Downgrade to priority 5 (computation only). Ir6+ (5d3) double perovskites need high-O2-pressure synthesis and closed-shell B partners (e.g. Sr2MgIrO6, Sr2CaIrO6). Under those conditions Cr3+ oxidizes (to Cr4+ or chromate Cr6+). The likely electronic ground state is Cr4+/Ir5+ (d2 S = 1 against d4 J ~ 0), which gives unequal moments and no LCM. Use the DFT check only to see where the Cr3+/Ir6+ charge transfer sets in. The 5d3 Ir6+ also adds a non-negligible SOC orbital moment.",
+   "prior_art": {
+    "formula": "NaSrCrIrO6",
+    "synthesized": "No report found. OpenAlex searches for 'NaSrCrIrO6' and 'LaSrCrIrO6' returned nothing, and web search found no Cr-Ir6+ oxide. The only work on the related Sr2CrIrO6 is Monte Carlo model papers (Physica A 2019 and others, 2016-2020) with no synthesis. Known Ir6+ double perovskites need high O2 pressure and closed-shell partners. Sr2CaIrO6 and Sr2MgIrO6 were made under oxygen pressure (JSSC 1995; Kayser et al., Eur. J. Inorg. Chem. 2014). XAS gives Ir6+ in the Ca compound but mixed Ir6+/Ir5+ and oxygen understoichiometry in the Mg compound (search snippet; full texts not opened). Inference: Cr3+ would not survive these oxidizing conditions.",
+    "b_site_order": "unknown (not synthesized)",
+    "magnetism_exp": "none. Ir6+ references: Sr2CaIrO6 has canted AFM with T_N about 55-58 K and 1.33 muB on Ir; Sr2MgIrO6 has T_N about 74-80 K. Both are non-metallic (search snippets).",
+    "computed": "No DFT of NaSrCrIrO6 found. Sr2CrIrO6 (Cr3+/Ir5+, d3/d4) appears only in Monte Carlo spin-model studies, which treat it as a high-T_C ferrimagnet with 'compensation behaviour' in the thermodynamic, temperature-dependent sense, not as a Luttinger-compensated compound. No band-edge or HSE study was found.",
+    "already_answered": "no",
+    "verdict": "Computation only, priority 5, as the brief proposed. Use a single PBE+U(+SOC) and HSE check to see whether Cr3+/Ir6+ is stable against charge transfer to Cr4+/Ir5+, which would give unequal moments and no LCM. Do not expect experimental realization: Ir6+ needs high O2 pressure and closed-shell B partners, and even Sr2MgIrO6 ends up partly Ir5+. 5d3 SOC will also leave a nonzero orbital moment.",
+    "in_prior_screens": "Not in Cui et al. arXiv:2606.00409 (no Cr-Ir in the candidate table). Vals ledger and Materials Project: not determinable.",
+    "structure": "hypothetical (rock-salt B-site order, Na/Sr A-site)",
+    "transport_gap_exp": "none",
+    "sources": [
+     "https://api.openalex.org/works?search=NaSrCrIrO6",
+     "https://api.openalex.org/works?search=Sr2CrIrO6",
+     "https://ideas.repec.org/a/eee/phsmap/v523y2019icp714-722.html",
+     "https://pure.skku.edu/en/publications/high-oxygen-pressure-and-the-preparation-of-new-iridium-vi-oxides/",
+     "https://docta.ucm.es/entities/publication/d28d5b93-5709-418c-ba18-f25ccbe2fc2d/full",
+     "https://arxiv.org/pdf/1906.03311",
+     "https://arxiv.org/html/2606.00409"
+    ]
+   }
+  },
+  {
+   "formula": "LaSrCrReO6",
+   "B": "Cr",
+   "B_ox": 3,
+   "B_dn": 3,
+   "Bp": "Re",
+   "Bp_ox": 4,
+   "Bp_dn": 3,
+   "spin_B": 1.5,
+   "spin_Bp": 1.5,
+   "coupling": "Antiparallel t2g3-t2g3 (both eg0). The parent Sr2CrReO6 (Cr3+/Re5+, d3/d2) is a ferrimagnet with T_C about 635 K, so Cr-O-Re AFM coupling is strong. Electron doping by La is expected to keep the sign.",
+   "unipolar_case": "Probably unfavourable. Re4+ is a low-valent 5d ion, so its occupied t2g-up lies higher than Os5+. The VBM would likely be Re-majority t2g, opposite in channel to the CBM (Re minority t2g in the Cr-majority channel). That makes it bipolar, likely more strongly than Sr2CrOsO6. Include it as the electron-count member that completes the d3/d3 5d series (Re4+, Os5+, Ir6+). It brackets where the Cr/5d valence-edge crossover sits.",
+   "ordering": "Charge difference only 1, so weak rock-salt order and high antisite risk. Re4+ alongside La/Sr is uncertain: SrLaMReO6 compounds show Re5+, so Re4+ may disproportionate, or Cr may go to Cr2+/Cr4+. No report of LaSrCrReO6 was found.",
+   "soc_risk": "High (5d, broad bands). Expect a residual moment comparable to Cr/Os.",
+   "priority": 4,
+   "proposed_by": [
+    "electron-count",
+    "synthesis",
+    "band-edges"
+   ],
+   "critic_fix": "Sr2CrReO6 (T_C about 635 K) is a metallic or half-metallic Cr3+/Re5+ (d3/d2) ferrimagnet. Its T_C does not show that a d3/d3 insulating state at La/Sr = 1 orders strongly, and electron doping may instead give a metal with mixed Re4+/Re5+. 5d3 Re4+ has a weaker exchange splitting and a larger SOC than Os5+, so expect both bipolar edges and a residual orbital moment. Keep it as a trend point only (priority 5).",
+   "prior_art": {
+    "formula": "LaSrCrReO6",
+    "synthesized": "No, not as the stoichiometric Re4+ compound. Verified from the Blasco et al. PRB 76, 144402 (2007) abstract: 'Our attempts at electron doping of Sr2CrReO6 led to multiphasic systems. Single phases are only obtained with the stoichiometric formula Sr2-xLnxCr1+x/2Re1-x/2O6' (x \u2264 0.5, Ln = La, Nd, Sm). XAS shows Cr3+ and Re5+ in all compounds: 'replacing Sr by Ln does not affect the electronic state of both Cr3+ and Re5+'. Michalik et al., Solid State Sci. 2010 (La, Nd, Sm substitution; abstract not available) is a follow-up. Inference: the lattice offsets La by raising the Cr/Re ratio, not by reducing Re, so the x = 1 Cr3+/Re4+ ordered compound is not accessible by ambient solid-state routes.",
+    "b_site_order": "For the Sr2-xLaxCr1+x/2Re1-x/2O6 (x \u2264 0.5) phases: fcc cell, Cr/Re distribution refined by XRD. Antisite defects increase with Ln content. For LaSrCrReO6 itself: unknown.",
+    "magnetism_exp": "Sr2-xLnxCr1+x/2Re1-x/2O6 (x \u2264 0.5): spontaneous magnetization at room temperature, large coercive fields. T_C only slightly changed from Sr2CrReO6 (about 635 K), and saturation moment decreases with antisite defects (Blasco 2007 abstract). Ferrimagnetic, not compensated. LaSrCrReO6: unknown.",
+    "computed": "Miao, Yuan & Chen, Acta Phys.-Chim. Sin. 2008, 'Electronic Structure and Magnetism of Double Perovskite Sr2-xLaxCrReO6' (DFT on La doping). Its abstract could not be opened because the host is not reachable, so the results are unknown. Mandal, Felser, Greenblatt & K\u00fcbler, PRB 78, 134431 (2008) give ab initio T_C for Sr2CrB'' with 4d/5d B''. No HSE or band-edge-channel study of the d3/d3 La/Sr = 1 composition was found.",
+    "already_answered": "no (but the experimental route is already shown to fail)",
+    "verdict": "Do not compute beyond an optional trend point (priority 5). Experiment shows electron doping of Sr2CrReO6 does not reduce Re5+ to Re4+ and instead goes multiphase or shifts the Cr/Re ratio. The d3/d3 state at La/Sr = 1 is therefore not chemically accessible. Re4+ 5d3 also brings strong SOC (orbital moment, so the net moment is not exactly zero) and weak exchange splitting, so bipolar edges are expected, as for Sr2CrOsO6.",
+    "in_prior_screens": "Not in Cui et al. arXiv:2606.00409 (checked candidate table; no Cr-Re). Vals ledger and Materials Project: not determinable.",
+    "structure": "Sr2-xLnxCr1+x/2Re1-x/2O6: face-centred cubic cell (x \u2264 0.5). LaSrCrReO6: unknown.",
+    "transport_gap_exp": "Not found for LaSrCrReO6. Parent Sr2CrReO6 is metallic or half-metallic.",
+    "sources": [
+     "https://api.openalex.org/works/doi:10.1103/physrevb.76.144402",
+     "https://api.openalex.org/works/doi:10.1016/j.solidstatesciences.2010.04.010",
+     "https://api.openalex.org/works/doi:10.3866/pku.whxb20080317",
+     "https://api.openalex.org/works/doi:10.1103/physrevb.78.134431",
+     "https://par.nsf.gov/servlets/purl/10512989",
+     "https://arxiv.org/html/2606.00409"
+    ]
+   }
+  },
+  {
+   "formula": "Ba2CrRuO6",
+   "B": "Cr",
+   "B_ox": 3,
+   "B_dn": 3,
+   "Bp": "Ru",
+   "Bp_ox": 5,
+   "Bp_dn": 3,
+   "spin_B": 1.5,
+   "spin_Bp": 1.5,
+   "coupling": "Antiparallel (d3-d3 pi). Cubic Fm-3m with 180 deg bonds but a longer B-O distance: J is probably somewhat lower than in Sr, but T_C should still exceed 300 K if the cubic phase can be made (Li et al. PRB 92, 125202 list A = Ba as room-temperature).",
+   "unipolar_case": "Edges as in Sr2CrRuO6. Lattice expansion reduces t_pd without tilting. By the level-repulsion argument this should also lift the Cr majority top relative to the Ru majority band, though with a different balance than tilting because the bands stay cubic and dispersive. Ba 5d/6s states sit several eV up in the conduction band and do not reach the edges. Uncertain sign of the net effect on the hole window; worth one HSE06 and one U+V calculation.",
+   "ordering": "Problem: tolerance factor about 1.07 favours hexagonal polytypes (as for BaRuO3 and BaCrO3), with face-sharing Ru-Ru or Cr-Ru dimers that destroy the 3D rock-salt motif. A cubic perovskite would need high pressure (cubic BaRuO3 was obtained at about 18 GPa) or epitaxial stabilization. No synthesis report found.",
+   "soc_risk": "Low (4d3).",
+   "priority": 4,
+   "proposed_by": [
+    "band-edges"
+   ],
+   "critic_fix": "The tolerance factor is about 1.07 (Ba 1.61, mean B 0.59, O 1.40 A). Ba-based perovskites with t > 1.06 and small B cations form hexagonal face-sharing polytypes (compare BaRuO3 9R/4H and the hexagonal BaCrO3 polytypes), not cubic Fm-3m. Face-sharing Cr-Ru dimers would change both the exchange and the edge physics. Prior art: Li et al. PRB 92, 125202 (2015) already list Ba2CrRuO6. Keep it only as a hypothetical cubic strain end point (priority 4-5). The physical route is tensile-strained Sr2CrRuO6 films or BaSrCrRuO6.",
+   "prior_art": {
+    "formula": "Ba2CrRuO6",
+    "synthesized": "No report found. Verified: Musa Saad (arXiv:1912.06843) calls the A2NRuO6 compounds 'new ordered double perovskites', and its cubic Fm-3m structure comes from SPuDS bond-valence prediction, not from experiment. OpenAlex search for 'Ba2CrRuO6' returned nothing. Searches for Ba(Cr,Ru)O3 hexagonal phases found none. Inference: the parent BaRuO3 and BaCrO3 are hexagonal at ambient pressure. BaCrO3 becomes cubic 3C only at 19-22 GPa and BaRuO3 only at high pressure, so an ambient-pressure Ba2CrRuO6 would most likely be a hexagonal face-sharing polytype. Related compound: Ca2CrRuO6 was made by sol-gel (J. Mater. Chem. C 2025, D5TC02498F). It is ferrimagnetic near 195 K with antisite disorder (from a search snippet; the paper itself was not opened).",
+    "b_site_order": "unknown (never made). 1912.06843 assumes full rock-salt order.",
+    "magnetism_exp": "none (not synthesized)",
+    "computed": "(1) Li, Wu, Li & Yang, PRB 92, 125202 (2015), abstract verified via OpenAlex: first-principles calculations predict A2CrMO6 (A = Ca, Sr, Ba; M = Ru, Os) to be 'asymmetric antiferromagnetic semiconductors'. In these, Cr3+ and M5+ (3 muB each) couple antiparallel, the net moment cancels, and spin polarization comes from d-orbital mismatch. (2) The Li & Yang review, Natl. Sci. Rev. 3, 365 (2016), text opened, states that 'the A2CrRuO6 are HSCs while A2CrOsO6 are BMSs'. It defines an HSC as 'semiconductors in one spin channel but insulators in the other spin channel', which means both band edges are in the same spin channel, i.e. unipolar. It also says 'N\u00e9el temperatures were estimated to be as high as 500 K' and that doping gives n- or p-type carriers with high spin polarization. The functional, the gap values and the per-compound numbers could not be read from the review. (3) Musa Saad, arXiv:1912.06843 (FP-LMTO), text read: Ba2CrRuO6 is ferrimagnetic. It is a semiconductor in GGA (spin-up gap about 0.94 eV in a partly garbled table) but half-metallic in GGA+U. BaLaCrRuO6 is half-metallic. It does not discuss compensation, and the band-edge channel analysis is qualitative. There are two further Musa Saad papers (Mater. Chem. Phys. 2017, Ba2MRuO6 and Ba2(V,Cr)RuO6, 'half-metallic and insulating natures'); abstracts were not available.",
+    "already_answered": "partly. The qualitative unipolar compensated prediction (an HSC) for A2CrRuO6 including Ba, together with the BMS (bipolar) result for A2CrOsO6, is already published in Li et al. PRB 2015 and repeated in NSR 2016. Neither Ba2CrRuO6 specifically nor HSE-level edge ordering has been settled in sources I could read. This also matters for the reference case: the Sr2CrRuO6 unipolar-compensated idea and the Sr2CrOsO6 bipolar result were proposed in 2015, so they must be cited and cannot be claimed as new.",
+    "verdict": "Low priority (4-5), as the brief proposed. Li et al. 2015 already covers the cubic hypothetical, and the real ambient-pressure phase is probably hexagonal. Worth computing only as a strain end point that maps how the edge ordering (HSE vs U+V) depends on lattice constant for Sr2CrRuO6 films or BaSrCrRuO6. Any write-up must cite Li et al. PRB 92, 125202 and NSR 2016 for the A2CrRuO6 half-semiconductor prediction.",
+    "in_prior_screens": "Not in Cui et al. arXiv:2606.00409: I checked its 47-compound table and it has no double perovskites and does not cite Li et al. 2015. Vals ledger: not determinable (not opened). Materials Project: not determinable (no API access).",
+    "structure": "Hypothetical cubic Fm-3m (SPuDS, a \u2248 8.0 \u00c5, t \u2248 1.07 per brief). Likely hexagonal polytype in reality (inference).",
+    "transport_gap_exp": "none",
+    "sources": [
+     "https://arxiv.org/abs/1912.06843",
+     "https://arxiv.org/pdf/1912.06843",
+     "https://api.openalex.org/works/doi:10.1103/PhysRevB.92.125202",
+     "https://ui.adsabs.harvard.edu/abs/2015PhRvB..92l5202L",
+     "https://academic.oup.com/nsr/article/3/3/365/2460339",
+     "https://arxiv.org/html/2606.00409",
+     "https://pubs.rsc.org/en/Content/ArticleLanding/2025/TC/D5TC02498F",
+     "https://www.osti.gov/scitech/biblio/22573983",
+     "https://arxiv.org/pdf/2006.05864",
+     "https://ar5iv.arxiv.org/html/0712.4308"
+    ]
+   }
+  },
+  {
+   "formula": "NaLaCrRuO6",
+   "B": "Cr",
+   "B_ox": 3,
+   "B_dn": 3,
+   "Bp": "Ru",
+   "Bp_ox": 5,
+   "Bp_dn": 3,
+   "spin_B": 1.5,
+   "spin_Bp": 1.5,
+   "coupling": "Antiparallel (same d3/d3 pair, so the same AFM pi superexchange). The Na/La A-site average size is close to Ca, so tilts are similar; expect T_C comparable to Ca2CrRuO6.",
+   "unipolar_case": "Same Cr majority top and Ru minority bottom. The added lever is the A-site Madelung field: in layered Na/La order each Cr and Ru sees asymmetric La3+ and Na+ planes. Since Cr and Ru are not inequivalent with respect to the layers, the main effect is a polar crystal field rather than a systematic shift of one ion. The reason to include it: layered NaLa order breaks inversion (as in NaLaMgWO6), which adds spin splitting in a polar LCM. The effect on the hole window is unknown.",
+   "ordering": "Speculative. Layered A-site plus rock-salt B-site order (as in NaLaMgWO6-type phases) usually needs a large B-site charge difference (2+/6+). Cr3+/Ru5+ (charge difference 2) is borderline. Na volatility and Ru5+ stability under the needed oxidizing conditions are concerns. No report found.",
+   "soc_risk": "Low (4d3). Polar symmetry permits DM canting, adding a small net moment.",
+   "priority": 4,
+   "proposed_by": [
+    "band-edges"
+   ],
+   "critic_fix": "Merge with the duplicate and remove the claim that 'the La3+ layer next to the Ru site lowers Ru levels'. In NaLaMgWO6-type order, every B and B' octahedron bridges one Na plane and one La plane, so there is no Ru-selective shift (the second entry is right). Layered A-site order in this family needs a large B-site charge difference and a second-order Jahn-Teller d0 B' cation (W6+, Nb5+, Ta5+, Te6+). Cr3+/Ru5+ (charge difference 2, Ru5+ not SOJT-active) is expected to give A-site disorder and only partial B-site order. In La2NaRuO6, Na sits on the B site next to Ru5+, which is a real competing phase. The average A radius (about 1.375 A) lies between Ca and Sr, so T_C should be estimated from the Ca2CrRuO6 data (195 K at 80% order), not as 300-450 K. Priority 4-5.",
+   "prior_art": null
+  },
+  {
+   "formula": "LaSrCrTcO6",
+   "B": "Cr",
+   "B_ox": 3,
+   "B_dn": 3,
+   "Bp": "Tc",
+   "Bp_ox": 4,
+   "Bp_dn": 3,
+   "spin_B": 1.5,
+   "spin_Bp": 1.5,
+   "coupling": "Antiparallel t2g3-t2g3. Tc4+ (4d3) perovskites order at very high T (SrTcO3 T_N about 1000 K), so the Cr-O-Tc AFM coupling should be strong.",
+   "unipolar_case": "The isoelectronic 4d partner one step shallower than Ru5+. Comparing it with Sr2CrRuO6 tells how sensitive the hole window is to the depth of the B' t2g-up level. Expect the Tc t2g-up top to be higher than Ru5+, so the compound is more likely bipolar. Only useful as a trend point.",
+   "ordering": "Charge difference 1, so weak ordering. Tc is radioactive and impractical. Computation only.",
+   "soc_risk": "Low to moderate (4d, L-quenched).",
+   "priority": 5,
+   "proposed_by": [
+    "electron-count",
+    "band-edges"
+   ],
+   "critic_fix": "99Tc is radioactive, so this is a computation-only trend point with no synthesis route in ordinary labs. Mark it priority 5. Also note that the SrTcO3 T_N of about 1000 K reflects Tc-Tc exchange, which does not transfer to Cr-O-Tc.",
+   "prior_art": null
+  },
+  {
+   "formula": "Sr2MoOsO6 (and Sr2TcReO6)",
+   "B": "Mo3+",
+   "B_ox": 3,
+   "B_dn": 3,
+   "Bp": "Os5+",
+   "Bp_ox": 5,
+   "Bp_dn": 3,
+   "spin_B": 1.5,
+   "spin_Bp": 1.5,
+   "coupling": "Nominally antiparallel t2g3-t2g3 pi superexchange. This is prior art: Chen et al., Commun. Comput. Phys. 13, 526 (2013) list A2MoOsO6 and A2TcReO6 (A = Ca, Sr, Ba) among the half-metallic antiferromagnet candidates, together with A2CrRuO6. Listed here so the 4d3/5d3 combinations are not re-proposed as new.",
+   "unipolar_case": "Unfavourable. Both ions are 4d/5d with small Hund splitting and broad t2g bands, so the exchange gap is small and the GGA ground state is half-metallic. Mo3+ is strongly reducing next to Os5+, so the likely charge state is Mo4+/Os4+ (d2/d4, S = 1/S = 1, orbitally active), which loses the d3/d3 count. It has no 3d ion to supply a high-lying, narrow majority t2g valence top.",
+   "ordering": "Charge difference of 2 and similar radii (Mo3+ 0.69, Os5+ 0.575 A). Neither compound has been reported. Tc is radioactive.",
+   "soc_risk": "High. With two heavy ions and a likely d2/d4 charge state, orbital moments of several tenths of muB are expected.",
+   "priority": 5,
+   "proposed_by": [
+    "critic"
+   ],
+   "prior_art": null
+  }
+ ],
+ "critic": {
+  "remove": [
+   {
+    "formula": "LaSrCoRuO6",
+    "reason": "Fails the screen on experiment. Bos and Attfield (Chem. Mater. 2004, neutron diffraction) find a long-range AFM with k = (1/2 0 1/2) below 85 K, not a Co-antiparallel-Ru ferrimagnet. GK also gives a frustrated or FM Co eg2 to Ru eg0 sigma channel. High-spin Co2+ (t2g5 eg2) has a large unquenched orbital moment, so spin-only compensation fails even if the order were right. The designers rejected it themselves; it should not stay on a candidate list."
+   },
+   {
+    "formula": "K2MnRhO6",
+    "reason": "Prior art (Pardo and Pickett, PRB 80, 054415 (2009), arXiv:0905.4199), where it is a compensated half-metal in GGA, not an insulator. No oxide containing Rh6+ is known (Rh6+ exists only in RhF6). K+ A sites with a B-site charge sum of 10 also have no precedent in perovskites. It is not a synthesizable LCM semiconductor. Keep it only as a citation."
+   },
+   {
+    "formula": "Ca2NiOsO6",
+    "reason": "Measured T_C = 175 K (Morrow et al., Woodward group; the attribution in the entry is correct), well below 300 K. The Ni eg2-O-Os t2g2 bond is FM at 180 deg (Ba2NiOsO6 is FM near 100 K), and AFM appears only through tilting. 5d2 Os6+ has a strong SOC and an unquenched orbital moment, so the net moment is not fixed at zero. The entry's statement that t2g2 is 'partly filled in the minority sense' is wrong: in t2g2 the majority t2g is partly filled and the minority is empty."
+   },
+   {
+    "formula": "Sr2VReO6",
+    "reason": "Not a valid equal-moment pair. Both ions are orbitally degenerate t2g2. 5d2 Re5+ is spin-orbit entangled (J = 2 manifold, large orbital moment antiparallel to spin), while 3d2 V3+ is nearly spin-only. The effective moments are therefore unequal, and the S = 1/S = 1 count does not give Luttinger compensation. The V3+/Re5+ assignment competes with V4+/Re4+ (d1/d3, unequal spins). The coupling sign is admitted to be uncertain, there is a high metal risk, and no synthesis was found. Related d2/d4 V-Ru double perovskites (LaAVRuO6, Park, Kwon and Min PRB 65, 174401 (2002)) are half-metallic, not insulating."
+   },
+   {
+    "formula": "LaSrCrMnO6",
+    "reason": "Fails two hard criteria by the designers' own analysis: T_N is expected below 300 K (3d-3d exchange; LaCrO3 290 K, CaMnO3 125 K), and the edges are bipolar (Mn eg-up CBM). With charge difference 1 there is no driver for rock-salt B order, and Cr3+/Mn4+ competes with Cr4+/Mn3+. It is a control calculation, not a candidate, and costs a slot."
+   },
+   {
+    "formula": "SrCaCrRuO6 (Sr2-xCaxCrRuO6, x ~ 0.5-1.5)",
+    "reason": "Duplicate of CaSrCrRuO6 (same compound, same mechanism). Merged into the CaSrCrRuO6 entry; see corrections."
+   },
+   {
+    "formula": "SrCaCrRuO6",
+    "reason": "Second duplicate of CaSrCrRuO6. Its T_C estimate of 450-520 K is unsupported (see the CaSrCrRuO6 correction). Merged."
+   },
+   {
+    "formula": "BaSrCrRuO6 (Ba-substituted Sr2CrRuO6)",
+    "reason": "Duplicate of BaSrCrRuO6. Merged."
+   },
+   {
+    "formula": "NaLaCrRuO6 (A-site layered / B-site rock-salt)",
+    "reason": "Duplicate of NaLaCrRuO6. The two entries also contradict each other on whether the La layer shifts Ru selectively. Merged; see the NaLaCrRuO6 correction."
+   }
+  ],
+  "corrections": [
+   {
+    "formula": "Ca2CrRuO6",
+    "fix": "The experimental claim is wrong. Solaiappan et al., J. Mater. Chem. C 13, 22384 (2025) (sol-gel, P21/n, about 20% Cr/Ru antisite) report ferrimagnetic order near 195 K, a compensation temperature near 180 K and a net moment of about 0.099 muB/f.u. There is no ferrimagnetic loop at 300 K. Their Raman data suggest partial long-range B-site order. Compare Ca2CrOsO6, which orders at 490 K with a similar 76% order parameter. Cr-O-Ru exchange is therefore much weaker than Cr-O-Os, and T_C > 300 K for the Ca end member is unlikely even in better-ordered samples. Prior art: X. Li, X. Wu, Z. Li and J. Yang, PRB 92, 125202 (2015) already predict A2CrMO6 (A = Ca, Sr, Ba; M = Ru, Os) as compensated 'asymmetric AFM semiconductors' with room-temperature order. Li and Yang, Natl. Sci. Rev. 3, 365 (2016) may already call A2CrRuO6 'half semiconductors' (unverified). The compound is not new. The new contribution would be the HSE06 vs LR-U/U+V edge test in P21/n. Keep it as the cheapest test of the tilt lever (it is the only synthesized Cr/Ru member), but downgrade it from a room-temperature candidate to a mechanism probe."
+   },
+   {
+    "formula": "CaSrCrRuO6",
+    "fix": "Merge the three Ca/Sr entries into this one. Set the T_C bracket from data, not extrapolation. The Ca end is measured at about 195 K (20% antisite). The Sr end has only a calculated 577 K (Mandal et al. 2008), and the same method gives 881 K for Sr2CrOsO6, measured at 660 K (Morrow 2016) to 725 K (Krockenberger 2007), so it overestimates by about 20-35%. A realistic Sr-end estimate is about 400-470 K for an ordered sample. That makes 'above 300 K for x <= 1' plausible only near x <= 0.5 and only if B-site order is good. Drop the unsupported 450-520 K figure. The note on A-site disorder (B-level fluctuations of about 0.05 eV, comparable to the hole window) is correct and should be kept as a required SQS check."
+   },
+   {
+    "formula": "BaSrCrRuO6",
+    "fix": "Merge with the duplicate. The tolerance factor is about 1.04 (Shannon XII radii), so the cubic perovskite is plausible. Pure Ba2CrRuO6 is not (see the next correction). The sign of the volume effect on the hole window should first be established by a volume or biaxial-strain scan of the existing Sr2CrRuO6 HSE06 and U+V setup before any Ba compound is modelled. Covered by Li et al. 2015 only through the Ba end member."
+   },
+   {
+    "formula": "Ba2CrRuO6",
+    "fix": "The tolerance factor is about 1.07 (Ba 1.61, mean B 0.59, O 1.40 A). Ba-based perovskites with t > 1.06 and small B cations form hexagonal face-sharing polytypes (compare BaRuO3 9R/4H and the hexagonal BaCrO3 polytypes), not cubic Fm-3m. Face-sharing Cr-Ru dimers would change both the exchange and the edge physics. Prior art: Li et al. PRB 92, 125202 (2015) already list Ba2CrRuO6. Keep it only as a hypothetical cubic strain end point (priority 4-5). The physical route is tensile-strained Sr2CrRuO6 films or BaSrCrRuO6."
+   },
+   {
+    "formula": "Ca2CrOsO6",
+    "fix": "The data are confirmed by Morrow et al., J. Solid State Chem. (2016), arXiv:1509.00901: P21/n, FiM insulator, T_C = 490 K, order parameter 76.2%. Note, however, that the same paper measures a saturation magnetization near 0.2 muB for both Ca2CrOsO6 and Sr2CrOsO6 (Sr2CrOsO6 orders at 660 K in that work; 725 K is the Krockenberger 2007 value). The real compensation is broken by SOC (our SOC calculation gives -0.20 muB for Sr2CrOsO6) and by antisite disorder. Also predicted in Li et al. 2015. Priority 4 at best: wrong-sign hole window plus an SOC moment."
+   },
+   {
+    "formula": "Sr2Cr(Ru1-xOsx)O6 (x ~ 0.3-0.5)",
+    "fix": "Use 660-725 K for Sr2CrOsO6 (Morrow 2016 / Krockenberger 2007). Os carries the SOC-induced moment: Sr2CrOsO6 has a measured saturation of about 0.2 muB and our SOC calculation gives -0.20 muB/f.u. The residual moment should therefore scale roughly with x, which conflicts with exact compensation. State that x should be kept small (about 0.1-0.2) if the aim is templating B-site order rather than electronic tuning."
+   },
+   {
+    "formula": "NaLaCrRuO6",
+    "fix": "Merge with the duplicate and remove the claim that 'the La3+ layer next to the Ru site lowers Ru levels'. In NaLaMgWO6-type order, every B and B' octahedron bridges one Na plane and one La plane, so there is no Ru-selective shift (the second entry is right). Layered A-site order in this family needs a large B-site charge difference and a second-order Jahn-Teller d0 B' cation (W6+, Nb5+, Ta5+, Te6+). Cr3+/Ru5+ (charge difference 2, Ru5+ not SOJT-active) is expected to give A-site disorder and only partial B-site order. In La2NaRuO6, Na sits on the B site next to Ru5+, which is a real competing phase. The average A radius (about 1.375 A) lies between Ca and Sr, so T_C should be estimated from the Ca2CrRuO6 data (195 K at 80% order), not as 300-450 K. Priority 4-5."
+   },
+   {
+    "formula": "NaSrCrIrO6",
+    "fix": "Downgrade to priority 5 (computation only). Ir6+ (5d3) double perovskites need high-O2-pressure synthesis and closed-shell B partners (e.g. Sr2MgIrO6, Sr2CaIrO6). Under those conditions Cr3+ oxidizes (to Cr4+ or chromate Cr6+). The likely electronic ground state is Cr4+/Ir5+ (d2 S = 1 against d4 J ~ 0), which gives unequal moments and no LCM. Use the DFT check only to see where the Cr3+/Ir6+ charge transfer sets in. The 5d3 Ir6+ also adds a non-negligible SOC orbital moment."
+   },
+   {
+    "formula": "LaSrCrReO6",
+    "fix": "Sr2CrReO6 (T_C about 635 K) is a metallic or half-metallic Cr3+/Re5+ (d3/d2) ferrimagnet. Its T_C does not show that a d3/d3 insulating state at La/Sr = 1 orders strongly, and electron doping may instead give a metal with mixed Re4+/Re5+. 5d3 Re4+ has a weaker exchange splitting and a larger SOC than Os5+, so expect both bipolar edges and a residual orbital moment. Keep it as a trend point only (priority 5)."
+   },
+   {
+    "formula": "LaSrCrTcO6",
+    "fix": "99Tc is radioactive, so this is a computation-only trend point with no synthesis route in ordinary labs. Mark it priority 5. Also note that the SrTcO3 T_N of about 1000 K reflects Tc-Tc exchange, which does not transfer to Cr-O-Tc."
+   }
+  ],
+  "add": [
+   {
+    "formula": "Zn2CrRuO6 (LiNbO3-type, polar R3)",
+    "B": "Cr3+",
+    "B_ox": 3,
+    "B_dn": 3,
+    "Bp": "Ru5+",
+    "Bp_ox": 5,
+    "Bp_dn": 3,
+    "spin_B": 1.5,
+    "spin_Bp": 1.5,
+    "coupling": "Antiparallel expected. In the ordered LiNbO3/Ni3TeO6-type A2BB'O6 structure, Cr and Ru octahedra are corner-linked with B-O-B' angles of about 130-140 deg. The t2g3-t2g3 pi superexchange stays AFM at these angles, and both eg are empty, so there is no competing half-filled-eg FM sigma channel. The analogue Zn2FeOsO6 (Fe-O-Os in the same topology) is predicted to be a room-temperature ferrimagnet (PRL 114, 147204 (2015)). T_C for Cr/Ru is uncertain and probably lower, given the weak Cr-O-Ru exchange seen in Ca2CrRuO6. No report of Zn2CrRuO6 or Zn2CrOsO6 was found (search 2026-12-29).",
+    "unipolar_case": "Same edge mechanism: VBM from Cr t2g-up/O 2p, CBM from Ru minority t2g, both in the Cr-majority channel. The strongly bent bonds narrow the more covalent Ru t2g band more than the Cr band. That is the tilt lever of Ca2CrRuO6 pushed further, and it could open the contested hole window in the Hubbard methods. Zn 4s/4p lie well above the Ru t2g-down CBM (ZnO-like gap) and do not reach the edges. Polar R3 symmetry adds non-relativistic spin splitting in a polar LCM. The Os analogue Zn2CrOsO6 is a second test of whether extreme bending can rescue the 5d case.",
+    "ordering": "B-site order in LiNbO3-type A2BB'O6 is set by the structure (separate crystallographic sites) and is reinforced by the charge difference of 2, so it does not rely on rock-salt ordering kinetics, which is the failure point of Sr2CrRuO6. It needs high-pressure synthesis (LN-type Mn2FeMO6 and Zn2FeTaO6-type phases are made at about 7 GPa, 1300 C), and it competes with ilmenite or corundum polymorphs. Zn/Cr site exchange must be checked.",
+    "soc_risk": "Low to moderate. 4d3 t2g3 has a quenched orbital moment to first order. The residual SOC moment should be of the order of Sr2CrRuO6 (-0.02 muB/f.u. in our SOC calculation), far below the Os analogue (-0.2 muB).",
+    "priority": 3
+   },
+   {
+    "formula": "Sr2MoOsO6 (and Sr2TcReO6)",
+    "B": "Mo3+",
+    "B_ox": 3,
+    "B_dn": 3,
+    "Bp": "Os5+",
+    "Bp_ox": 5,
+    "Bp_dn": 3,
+    "spin_B": 1.5,
+    "spin_Bp": 1.5,
+    "coupling": "Nominally antiparallel t2g3-t2g3 pi superexchange. This is prior art: Chen et al., Commun. Comput. Phys. 13, 526 (2013) list A2MoOsO6 and A2TcReO6 (A = Ca, Sr, Ba) among the half-metallic antiferromagnet candidates, together with A2CrRuO6. Listed here so the 4d3/5d3 combinations are not re-proposed as new.",
+    "unipolar_case": "Unfavourable. Both ions are 4d/5d with small Hund splitting and broad t2g bands, so the exchange gap is small and the GGA ground state is half-metallic. Mo3+ is strongly reducing next to Os5+, so the likely charge state is Mo4+/Os4+ (d2/d4, S = 1/S = 1, orbitally active), which loses the d3/d3 count. It has no 3d ion to supply a high-lying, narrow majority t2g valence top.",
+    "ordering": "Charge difference of 2 and similar radii (Mo3+ 0.69, Os5+ 0.575 A). Neither compound has been reported. Tc is radioactive.",
+    "soc_risk": "High. With two heavy ions and a likely d2/d4 charge state, orbital moments of several tenths of muB are expected.",
+    "priority": 5
+   }
+  ]
+ },
+ "missing_prior_art": [
+  "BaSrCrRuO6",
+  "Sr2Cr(Ru1-xOsx)O6 (x ~ 0.3-0.5)",
+  "NaLaCrRuO6",
+  "LaSrCrTcO6",
+  "Sr2MoOsO6 (and Sr2TcReO6)"
+ ]
+}
