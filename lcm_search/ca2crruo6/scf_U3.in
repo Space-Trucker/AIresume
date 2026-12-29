@@ -1,0 +1,64 @@
+&CONTROL
+  calculation = 'scf'
+  prefix = 'ca_u3'
+  outdir = '/tmp/claude-0/s/913831062499/scratchpad/ca_tmp'
+  pseudo_dir = '/home/user/AIresume/lcm_search/runs/pp/pbe'
+  verbosity = 'high'
+  tprnfor = .true.
+  tstress = .true.
+  etot_conv_thr = 1e-5
+  forc_conv_thr = 5e-4
+  nstep = 80
+/
+&SYSTEM
+  ibrav = 0
+  nat = 20
+  ntyp = 4
+  ecutwfc = 60
+  ecutrho = 480
+  occupations = 'smearing'
+  smearing = 'gaussian'
+  degauss = 0.005
+  nspin = 2
+  starting_magnetization(1) = -0.6
+  starting_magnetization(2) = 0.4
+/
+&ELECTRONS
+  conv_thr = 1e-9
+  mixing_beta = 0.3
+/
+ATOMIC_SPECIES
+Cr 51.996 Cr.pbe-spn-kjpaw_psl.1.0.0.UPF
+Ru 101.07 Ru.pbe-spn-kjpaw_psl.1.0.0.UPF
+Ca 40.078 Ca.pbe-spn-kjpaw_psl.1.0.0.UPF
+O  15.999 O.pbe-n-kjpaw_psl.0.1.UPF
+CELL_PARAMETERS angstrom
+   3.890695739   3.890695739  -0.000000000
+  -3.799790795   3.799790795  -0.001662206
+   0.001594353  -0.001594353   7.662392646
+ATOMIC_POSITIONS crystal
+Cr               0.0000000000       -0.0000000000       -0.0000000000
+Cr               0.5000000000        0.5000000000        0.5000000000
+Ru              -0.0000000000       -0.0000000000        0.5000000000
+Ru               0.5000000000        0.5000000000        0.0000000000
+Ca               0.4486339134        0.0114819484        0.2489733774
+Ca               0.5513660866       -0.0114819484        0.7510266226
+Ca              -0.0513660866        0.4885180516        0.2510266226
+Ca               0.0513660866        0.5114819484        0.7489733774
+O                0.2965942449        0.7958795906        0.9562174237
+O                0.2071509257        0.2990458079        0.0456224319
+O                0.0227187695        0.9134163470        0.2513225406
+O                0.2928490743        0.7990458079        0.5456224319
+O                0.2034057551        0.2958795906        0.4562174237
+O               -0.0227187695        0.0865836530        0.7486774594
+O                0.7034057551        0.2041204094        0.0437825763
+O                0.7928490743        0.7009541921        0.9543775681
+O                0.5227187695        0.5865836530        0.2486774594
+O                0.7071509257        0.2009541921        0.4543775681
+O                0.7965942449        0.7041204094        0.5437825763
+O                0.4772812305        0.4134163470        0.7513225406
+K_POINTS automatic
+6 6 4 0 0 0
+HUBBARD (ortho-atomic)
+U Cr-3d 3.0
+U Ru-4d 1.5
