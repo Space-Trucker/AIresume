@@ -1,0 +1,6 @@
+# Starting U+V card: on-site U = converged U-only value (filled in by run_cr2o3.sh), vanishing Cr2-O8 V (1.965 A,
+# home cell) switches on DFT+U+V and makes O 2p a Hubbard manifold (hp.x example10 recipe, as in ../hubbard_uv).
+HUBBARD {ortho-atomic}
+V Cr1-3d Cr1-3d 1 1 @U@
+V Cr2-3d Cr2-3d 2 2 @U@
+V Cr2-3d O-2p 2 8 0.0001
