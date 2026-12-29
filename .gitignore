@@ -2,3 +2,7 @@ lcm_search/ca2crruo6/mem_hse.log
 lcm_search/ca2crruo6/hse_k2.exit
 lcm_search/cr2o3/*.out
 lcm_search/cr2o3/run_cr2o3.stdout
+lcm_search/tc_mc/*.out
+lcm_search/tc_mc/*.stdout
+lcm_search/queue.stdout
+lcm_search/cr2o3/run_cr2o3.stdout2

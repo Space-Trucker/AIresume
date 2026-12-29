@@ -25,6 +25,7 @@ scf() {  # label occ k hub [nk]
 scf pbe smear 6 0 || exit 1
 scf u3 smear 6 3.0 || exit 1
 scf hse hse 4 0 "-nk 1" || exit 1
+[ "$1" = A ] && exit 0
 # B: U-only linear response
 U=3.0
 for it in 0 1 2 3; do
