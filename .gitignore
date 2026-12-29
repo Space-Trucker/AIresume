@@ -6,3 +6,4 @@ lcm_search/tc_mc/*.out
 lcm_search/tc_mc/*.stdout
 lcm_search/queue.stdout
 lcm_search/cr2o3/run_cr2o3.stdout2
+lcm_search/cr2o3/run_j_*.stdout

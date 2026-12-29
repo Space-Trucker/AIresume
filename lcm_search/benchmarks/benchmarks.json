@@ -1,0 +1,922 @@
+[
+ {
+  "key": "ca2crruo6_measured",
+  "items": [
+   {
+    "material": "Ca2CrRuO6 (double perovskite)",
+    "quantity": "Space group and Cr/Ru antisite fraction (method: XRD Rietveld)",
+    "value": "Monoclinic P21/n; antisite disorder ~20% between Cr and Ru (no uncertainty given in abstract)",
+    "conditions": "Powder XRD with Rietveld refinement; sol-gel synthesised polycrystalline sample; room temperature presumably (calcination/sintering temperature not given in abstract)",
+    "source": "L. Solaiappan, P. K. Behera, M. Jakubcin, I. Skorvanek, S. C. Roy, S. P. Nagappan Nair, 'Spin-phonon coupling and antisite disorder in ferrimagnetic double perovskite Ca2CrRuO6', J. Mater. Chem. C 13, 22384-22396 (2025), DOI 10.1039/D5TC02498F",
+    "quote_or_location": "Abstract (seen through search-engine renderings of the RSC landing page; the page itself returned 403 to me): '...monoclinic P21/n structure with partial antisite disorder (~20%) between Cr and Ru cations, corroborated by Rietveld refinement'",
+    "access": "abstract",
+    "use_for": "antisite_order"
+   },
+   {
+    "material": "Ca2CrRuO6",
+    "quantity": "Ferrimagnetic ordering temperature T_C and compensation temperature T_comp",
+    "value": "T_C ~195 K; T_comp ~180 K",
+    "conditions": "DC magnetization M(T) on sol-gel polycrystalline sample (field and ZFC/FC protocol not visible in abstract)",
+    "source": "Solaiappan et al., J. Mater. Chem. C 13, 22384 (2025), DOI 10.1039/D5TC02498F",
+    "quote_or_location": "Abstract: 'Magnetization measurements revealed ferrimagnetic ordering at ~195 K arising due to the Cr3+-O2--Ru5+ interaction, with a compensation temperature (Tcomp) of ~180 K'",
+    "access": "abstract",
+    "use_for": "tc_magnetic"
+   },
+   {
+    "material": "Ca2CrRuO6",
+    "quantity": "Net magnetic moment from M-H hysteresis loops",
+    "value": "0.099 muB/f.u. (abstract compares it to an unstated 'theoretical value'; coercivity and remanence not in abstract)",
+    "conditions": "M-H loops at 5 K and 300 K, sol-gel polycrystal",
+    "source": "Solaiappan et al., J. Mater. Chem. C 13, 22384 (2025), DOI 10.1039/D5TC02498F",
+    "quote_or_location": "Abstract (search-snippet rendering): hysteresis loops at 5 K and 300 K show ferrimagnetic behaviour with a net magnetic moment of 0.099 muB/f.u., close to the theoretical value. Exact sentence not verified because full text is closed (403).",
+    "access": "abstract",
+    "use_for": "moment"
+   },
+   {
+    "material": "Ca2CrRuO6",
+    "quantity": "Raman modes (main high-frequency A1g-type stretching peaks), used as evidence of B-site order",
+    "value": "~874 cm^-1 and ~898 cm^-1",
+    "conditions": "Raman spectroscopy, polarisation- and temperature-dependent; sol-gel polycrystal",
+    "source": "Solaiappan et al., J. Mater. Chem. C 13, 22384 (2025), DOI 10.1039/D5TC02498F",
+    "quote_or_location": "Abstract: 'Raman spectroscopy identified distinct vibrational modes, with prominent peaks at ~874 cm-1 and 898 cm-1' (indicating long-range B-site ordering)",
+    "access": "abstract",
+    "use_for": "other"
+   },
+   {
+    "material": "Ca2CrRuO6",
+    "quantity": "Spin-phonon coupling strength from the Raman phonon anomaly below T_C",
+    "value": "0.29 cm^-1 (UNVERIFIED)",
+    "conditions": "Temperature-dependent Raman",
+    "source": "Solaiappan et al., J. Mater. Chem. C 13, 22384 (2025), DOI 10.1039/D5TC02498F",
+    "quote_or_location": "Only seen in a search-engine snippet: 'The spin-phonon coupling strength comes out to be 0.29 cm^(-1)'. Could not confirm against the abstract or text.",
+    "access": "secondhand",
+    "use_for": "other"
+   },
+   {
+    "material": "CaRu1-xCrxO3 single crystals (0<=x<=0.36)",
+    "quantity": "Curie temperature vs x (T_C = maximum of dM/dT)",
+    "value": "T_C = 70 K (x=0.08), 115 K (x=0.15), 123 K (0.18<=x<=0.22), 100 K (x=0.36); paramagnetic for x=0",
+    "conditions": "Flux-grown single crystals; field-cooled a-axis magnetization; MPMS",
+    "source": "V. Durairaj, E. Elhami, S. Chikara, X. N. Lin, A. Douglass, G. Cao, P. Schlottmann, E. S. Choi, R. P. Guertin, 'Highly anisotropic magnetism in Cr-doped perovskite ruthenates', Phys. Rev. B 73, 214414 (2006), DOI 10.1103/PhysRevB.73.214414; arXiv:cond-mat/0509084",
+    "quote_or_location": "arXiv p.5: 'The Curie temperature Tc increases from 70 K for x=0.08 to 115 K for x=0.15, peaks at 123 K for 0.18<=x<=0.22 and decreases to 100 K for x=0.36 (see the inset)'; Fig. 2 inset",
+    "access": "full_text",
+    "use_for": "tc_magnetic"
+   },
+   {
+    "material": "CaRu1-xCrxO3 single crystals",
+    "quantity": "Ordered (saturation) moment, Curie-Weiss temperature and effective moment vs x; inferred Cr valence",
+    "value": "Ms (a-axis, 2 K, extrapolated to B=0) rises from 0 (x=0) to 0.4 muB/f.u. (x=0.18), then falls; c-axis Ms much smaller. theta_CW goes from -150 K through zero to +120 K; mu_eff falls from 2.76 muB/f.u. (x=0) to 1.7 muB/f.u. (x=0.36). Authors infer Cr4+ (3d2), not Cr3+/Ru5+",
+    "conditions": "Curie-Weiss fit 200<T<350 K; isothermal M(H) at 2 K, metamagnetic first-order transitions",
+    "source": "Durairaj et al., Phys. Rev. B 73, 214414 (2006), DOI 10.1103/PhysRevB.73.214414; arXiv:cond-mat/0509084",
+    "quote_or_location": "arXiv p.6: 'changing from -150 K through zero eventually to +120 K'; 'decreases monotonically from 2.76 muB/f.u. for x=0 to 1.7 muB/f.u. for x=0.36'; 'the Curie constant is consistent only with tetravalent Ru and Cr ions'. p.7: 'increases initially with x from 0 for x=0 to 0.4 muB for x=0.18'",
+    "access": "full_text",
+    "use_for": "moment"
+   },
+   {
+    "material": "CaRu1-xCrxO3 single crystals",
+    "quantity": "Lattice and volume change with Cr; resistivity",
+    "value": "Orthorhombic kept for all x; lattice parameters decrease with x; unit-cell volume shrinks ~1.2% at x=0.36. Metallic for all x except x=0.36 (slightly nonmetallic below 20 K); rho = rho0 + AT^2 below 40 K with rho0 = 14 and 80 microOhm cm, A = 45e-9 and 3.4e-9 Ohm cm K^-2 for x=0 and 0.08",
+    "conditions": "Powder XRD of crushed flux-grown crystals; four-probe rho_ab",
+    "source": "Durairaj et al., Phys. Rev. B 73, 214414 (2006), DOI 10.1103/PhysRevB.73.214414; arXiv:cond-mat/0509084",
+    "quote_or_location": "arXiv p.5: 'shrinkage of the unit-cell volume by about 1.2% (x=0.36) as shown in Fig.1b'; p.8: 'the metallic behavior essentially remains for all x except for x=0.36'; 'rho0 =14 and 80 microOhm cm and A = 45 10^-9 and 3.4 10^-9 Ohm cm K^-2'",
+    "access": "full_text",
+    "use_for": "structure"
+   },
+   {
+    "material": "CaRu1-xCrxO3 (x=0, 0.15), polycrystalline",
+    "quantity": "Cr 2p and Ru 3d core-level XPS valence states",
+    "value": "x=0.15: Cr 2p3/2 at 574.90 eV (assigned Cr3+, 66%) and 577.80 eV (assigned Cr6+, 34%); Cr 2p1/2 at 584.70 / 587.30 eV. Ru 3d5/2 at 281.5 / 282.5 eV (x=0.15) vs 280.9 / 282.35 eV (x=0), assigned Ru4+ (screened and unscreened peaks). Net Cr state Cr3+_(x-y)Cr6+_y = Cr4+_x",
+    "conditions": "Monochromatic Al Kalpha (1486.6 eV) XPS, PHI VersaProbe-II, room temperature; C 1s fixed at 284.5 eV",
+    "source": "Pooja, S. N. Sarangi, D. Samal, C. Sow, 'Evolution of ferrimagnetism against Griffiths singularity in Calcium Ruthenate', arXiv:2404.13606 (2024)",
+    "quote_or_location": "Table III; Sec. III.B: 'The integrated intensity ratio of Cr3+ and Cr6+ peak is found to be ~2:1 in CRCO15'",
+    "access": "full_text",
+    "use_for": "other"
+   },
+   {
+    "material": "CaRu0.85Cr0.15O3 vs CaRuO3, polycrystalline",
+    "quantity": "Valence-band XPS: energy of the Ru 4d/Cr 3d (t2g) feature and the O 2p peak relative to E_F",
+    "value": "Ru4d/Cr3d t2g peak near E_F (~1 eV binding energy); O 2p peak ~6.5 eV. Cr substitution moves weight from the coherent feature A to the incoherent feature B (~0.6 eV). Metallic host, so energies are relative to E_F, not to a VBM",
+    "conditions": "Al Kalpha XPS (1486.6 eV, where the Ru 4d/Cr 3d cross-section is high and O 2p is suppressed), room temperature",
+    "source": "Pooja et al., arXiv:2404.13606 (2024)",
+    "quote_or_location": "Sec. III.B and Fig. 2(d): 'The peak near the Fermi edge (~1 eV) is caused by Ru-4d/Cr-3d electrons and the peak around 6.5 eV is caused by O-2p electrons'",
+    "access": "full_text",
+    "use_for": "pes_cr_t2g_position"
+   },
+   {
+    "material": "CaRu1-xCrxO3 (x=0, 0.15), polycrystalline",
+    "quantity": "Lattice parameters, space group, Ru-O-Ru angles, bond lengths; synthesis",
+    "value": "Pnma. x=0: a=5.528, b=7.664, c=5.361 A, V=227.093 A^3, Ru-O2-Ru 146.722 deg, Ru-O1-Ru 150.307 deg, average Ru-O2 2.003 A, Ru-O1 1.990 A. x=0.15: a=5.497, b=7.644, c=5.358 A, V=225.128 A^3, Ru-O2-Ru 148.625 deg, Ru-O1-Ru 156.345 deg, Ru-O2 1.988 A, Ru-O1 1.956 A. Solid-state reaction from CaCO3/RuO2/Cr2O3, 48 h at 900-1300 C",
+    "conditions": "Room-temperature powder XRD, Cu Kalpha, FULLPROF Rietveld; EPMA gives x_det = 0.154(1) for nominal 0.15",
+    "source": "Pooja et al., arXiv:2404.13606 (2024)",
+    "quote_or_location": "Table II; Table I (EPMA); Sec. II: 'sintering for 48 h at 900 - 1300 C with five intermediate grindings'",
+    "access": "full_text",
+    "use_for": "structure"
+   },
+   {
+    "material": "CaRu1-xCrxO3 (x=0.05, 0.10, 0.15), polycrystalline",
+    "quantity": "Ordering temperature, saturation and remanent moment, coercivity, Curie-Weiss parameters",
+    "value": "T_C = 70 / 75 / 95 K; Hc = 15 / 32 / 38 kOe; Ms(2 K, 6 T) = 0.22 / 0.26 / 0.30 muB/f.u.; Mr = 0.05 / 0.14 / 0.19 muB/f.u.; theta_CW = -42 / 17 / 50 K; mu_eff = 2.419 / 2.42 / 2.485 muB/f.u. (CaRuO3: theta_CW = -176 K, mu_eff = 2.793). Authors read it as ferrimagnetic seven-atom clusters with Ru4+-O-Cr3+ antiferromagnetic coupling",
+    "conditions": "MPMS-XL DC magnetization, 2-300 K, 0-6 T",
+    "source": "Pooja et al., arXiv:2404.13606 (2024)",
+    "quote_or_location": "Table V; Fig. 3(d)",
+    "access": "full_text",
+    "use_for": "tc_magnetic"
+   },
+   {
+    "material": "CaRu1-xCrxO3 (x=0.10, 0.15)",
+    "quantity": "Transport mechanism and Mott temperature (variable-range hopping, no activation gap)",
+    "value": "Greaves VRH for x>=0.1 (10<T<300 K); T_M = 879 K (x=0.05), 5464.7 K (x=0.10), 77983 K (x=0.15); localization length 1/alpha = 1.53, 0.83, 0.34 nm. rho(300 K) for x=0.15 is ~2 orders of magnitude above CaRuO3",
+    "conditions": "PPMS four-probe resistivity, 0 and 5 T",
+    "source": "Pooja et al., arXiv:2404.13606 (2024)",
+    "quote_or_location": "Table VI; Sec. III.D: 'for x >= 0.1, the temperature-dependent resistivity follows Mott-VRH conduction' (abstract)",
+    "access": "full_text",
+    "use_for": "gap"
+   },
+   {
+    "material": "Nd1/2A1/2Mn1-yCryO3 (A = Ca, Sr), Cr-doped manganite (analogue: Cr3+ t2g^3 in a perovskite oxide)",
+    "quantity": "Binding energy of Cr3+ t2g^3 states from Cr 2p-3d resonant photoemission",
+    "value": "~1.3 eV below E_F",
+    "conditions": "Cr 2p->3d resonant photoemission (soft X-ray), metallic or near-metallic host; energy is relative to E_F, not to a VBM",
+    "source": "J.-S. Kang, J. H. Kim, A. Sekiyama et al., Phys. Rev. B 68, 012410 (2003), DOI 10.1103/PhysRevB.68.012410; arXiv:cond-mat/0211041",
+    "quote_or_location": "Abstract: 'The Cr 3d states with t^3_{2g} configuration are at ~ 1.3 eV below E_F'",
+    "access": "abstract",
+    "use_for": "pes_cr_t2g_position"
+   }
+  ],
+  "notes": "BOTTOM LINE FOR THE CALIBRATION: I found no published photoemission (UPS, XPS valence band or resonant PES) or optical-gap measurement on Ca2CrRuO6, or on any CaRu1-xCrxO3 with x near 0.5. So no experiment can yet say whether Cr3+ t2g sits ~2.5 eV or ~3.5 eV below the VBM in this compound. The closest data are two items, both relative to E_F in metallic hosts:\n- Pooja et al. (arXiv:2404.13606): Al Kalpha valence-band XPS on CaRu0.85Cr0.15O3 shows the Ru4d/Cr3d feature near ~1 eV and O 2p near ~6.5 eV.\n- Kang et al. (PRB 68, 012410): resonant PES puts Cr3+ t2g^3 at ~1.3 eV below E_F in Cr-doped manganites.\nNeither fixes a Cr t2g to VBM offset in the Cr3+/Ru5+ semiconductor. For that you need a band-insulator reference (Cr2O3, LaCrO3), which is task #9.\n\nACCESS: Solaiappan et al. (J. Mater. Chem. C 13, 22384 (2025)) is closed access. OpenAlex reports is_oa=false; Semantic Scholar reports no OA PDF. Every pubs.rsc.org URL I tried returned HTTP 403: landing, /unauth, articlehtml and articlepdf. ResearchGate does not resolve in this sandbox, so that host would have to be allowed in the session's network settings. A curl attempt was blocked by the permission system. Crossref and OpenAlex hold only the one-sentence graphical-abstract text. The numbers I give for that paper (P21/n, ~20% antisite, 195 K, 180 K, 0.099 muB/f.u., 874/898 cm^-1) come from search-engine renderings of the RSC abstract, not from the text.\n\nNot obtainable for Ca2CrRuO6: lattice parameters, Cr-O-Ru angles, bond lengths, calcination temperature, coercivity, remanence, resistivity/activation energy, optical gap, XPS valences, specific heat and SI. The Cr3+/Ru5+ assignment in that abstract is stated as the source of the interaction; I could not see whether XPS backs it. The 0.29 cm^-1 spin-phonon constant appeared only in one search snippet, so it is marked unverified.\n\nTHE '195 K vs 300 K LOOP' CONTRADICTION is NOT resolved, because the full text and SI were not readable. What the abstract snippet says is that loops were taken at 5 K and 300 K and that they 'show ferrimagnetic behaviour' with a net moment of 0.099 muB/f.u. Possible readings, none confirmed:\n(a) the 300 K loop is a linear, paramagnetic reference and the abstract wording is loose;\n(b) a small ferromagnetic or impurity component above T_C, for example a minor Cr/Ru-rich or SrRuO3-like phase, or a disorder-driven cluster contribution;\n(c) the 0.099 muB/f.u. comes from the 5 K loop only.\nNote that ideal antiparallel Cr3+(S=3/2)/Ru5+(S=3/2) gives 0 muB/f.u. So the 'theoretical value' close to 0.1 that the abstract mentions is presumably an antisite- or covalency-corrected estimate, which I could not see.\nAlso, a compensation point at 180 K only 15 K below T_C=195 K implies two sublattices with different M(T) shapes. That matters for any Monte Carlo T_C calibration (task #10). Use T_C ~195 K for a ~20%-antisite sample, not a fully ordered one.\n\nVALENCE CONTROVERSY in Cr-doped CaRuO3, relevant to whether Cr3+/Ru5+ is right at x=0.5. The three papers disagree:\n- Durairaj et al. (single crystals, x<=0.36) argue for Cr4+/Ru4+ from lattice contraction and the Curie constant.\n- Pooja et al. (XPS, x=0.15) report Cr3+:Cr6+ ~2:1 with Ru4+.\n- Solaiappan et al. (x=0.5, double perovskite) assume Cr3+/Ru5+.\nT_C rises from 70 K at x=0.05-0.08 to 95-123 K at x=0.15-0.22, then drops to 100 K at x=0.36. That puts Ca2CrRuO6 (x=0.5, 195 K) on a separate branch: ordered ferrimagnetic double perovskite rather than diluted itinerant ferromagnet.\n\nNot found: any 'Zhou' CaRu1-xCrxO3 paper. Mamchik/Chen 'Magnetic impurities in conducting oxides' covers Fe/Co-doped (Sr,La)RuO3, not Cr.",
+  "verdicts": [
+   {
+    "index": 0,
+    "verdict": "confirmed",
+    "evidence": "The DOI resolves in Crossref and OpenAlex: J. Mater. Chem. C 13(44), 22384-22396 (2025), authors Solaiappan, Behera, Jakubcin, Skorvanek, Roy, Nagappan Nair. The RSC page returned 403 to me as well. Crossref and Semantic Scholar hold only a one-sentence graphical abstract (Cr3+-O2--Ru5+). Several independent search renderings of the RSC abstract give the same sentence: 'monoclinic P21/n structure with partial antisite disorder (~20%) between Cr and Ru cations, corroborated by Rietveld refinement'. 'Room temperature' is still an assumption."
+   },
+   {
+    "index": 1,
+    "verdict": "confirmed",
+    "evidence": "Search renderings of the RSC abstract repeat it word for word: 'ferrimagnetic ordering at ~195 K arising due to the Cr3+-O2--Ru5+ interaction, with a compensation temperature (Tcomp) of ~180 K'. Crossref's short abstract also names the Cr3+-O2--Ru5+ superexchange. Field and ZFC/FC protocol were not visible."
+   },
+   {
+    "index": 2,
+    "verdict": "confirmed",
+    "evidence": "The search rendering of the abstract reads: 'hysteresis loops at 5 K and 300 K show ferrimagnetic behavior with the net magnetic moment of 0.099 muB/f.u close to the theoretically predicted value'. The theoretical value itself is not stated anywhere I could see. Note that the 300 K loop lies above the stated T_C of ~195 K."
+   },
+   {
+    "index": 3,
+    "verdict": "confirmed",
+    "evidence": "The search rendering of the abstract reads: 'Raman spectroscopy identified distinct vibrational modes, with prominent peaks at ~874 cm-1 and 898 cm-1, further supporting long-range B-site ordering'. The 'A1g-type' assignment does not appear in the abstract text I saw."
+   },
+   {
+    "index": 4,
+    "verdict": "plausible",
+    "evidence": "The paper exists and its title is about spin-phonon coupling, so a coupling constant is expected in the full text. I could not see '0.29 cm^-1' in any abstract rendering, Crossref, OpenAlex or Semantic Scholar. Targeted searches did not return it either, and the full text is closed (403). Keep it as unverified secondhand."
+   },
+   {
+    "index": 5,
+    "verdict": "confirmed",
+    "evidence": "arXiv:cond-mat/0509084 p.5: 'The Curie temperature Tc increases from 70 K for x=0.08 to 115 K for x=0.15, peaks at 123 K for 0.18<=x<=0.22 and decreases to 100 K for x=0.36 ... (Tc is determined as the maximum of the derivative dM/dT)'. This is from field-cooled a-axis magnetization. Citation note: Crossref confirms PRB 73, 214414 is titled 'Highly anisotropic magnetism in Cr-doped perovskite ruthenates', but its author list omits E. Elhami (Elhami appears only on the arXiv version). The arXiv title differs: 'Itinerant Ferromagnetism and Metamagnetism in Cr Doped Perovskite Ruthenates'."
+   },
+   {
+    "index": 6,
+    "verdict": "confirmed",
+    "evidence": "arXiv text: Curie-Weiss fit for 200<T<350 K; theta_CW goes 'from -150 K through zero eventually to +120 K'; mu_eff 'decreases monotonically from 2.76 muB/f.u. for x=0 to 1.7 muB/f.u. for x=0.36'; 'the Curie constant is consistent only with tetravalent Ru and Cr ions'. The a-axis Ms (extrapolated to B=0) 'increases initially with x from 0 for x=0 to 0.4 muB for x=0.18, and then decreases'; 'Ms for the c-axis is much smaller'. The same author-list and title caveat as item 5 applies."
+   },
+   {
+    "index": 7,
+    "verdict": "confirmed",
+    "evidence": "arXiv text: 'The orthorhombic symmetry is retained as a function of x'; the lattice parameters generally decrease with x; 'shrinkage of the unit-cell volume by about 1.2% (x=0.36)'; 'the metallic behavior essentially remains for all x except for x=0.36'; 'rho=rho0+AT^2 for T<40 K. rho0 =14 and 80 microOhm cm and A = 45 10^-9 and 3.4 10^-9 Ohm cm K^-2, for x=0 and 0.08'. For x=0.36: 'a slight nonmetallic behavior below 20 K'."
+   },
+   {
+    "index": 8,
+    "verdict": "confirmed",
+    "evidence": "arXiv:2404.13606 Table III (C 1s fixed at 284.5 eV). CRCO15: Cr2p3/2 574.90 / 577.80 eV, Cr2p1/2 584.70 / 587.30 eV, 66% (Cr3+) / 34% (Cr6+); Ru3d5/2 281.5 / 282.5 eV. CRO: Ru3d5/2 280.9 / 282.35 eV. Text: 'integrated intensity ratio of Cr3+ and Cr6+ peak is found to be ~2:1 in CRCO15'; 'Cr3+_(x-y)Cr6+_y = Cr4+_x'. The screened (s) and unscreened (u) Ru peaks are assigned to Ru4+. Instrument: PHI VersaProbe-II with monochromatic Al Kalpha 1486.6 eV."
+   },
+   {
+    "index": 9,
+    "verdict": "confirmed",
+    "evidence": "Sec. III.B: 'The peak near the Fermi edge (~1 eV) is caused by Ru-4d/Cr-3d electrons and the peak around 6.5 eV is caused by O-2p electrons'. Feature A is the coherent one and feature B the incoherent one. 'In CRCO15 (near ~0.6 eV) the decrease in the intensity at feature-A is compensated by an increase at feature-B.' Caveats: the wording leaves it unclear which feature sits at ~0.6 eV. The paper also says nothing about Al Kalpha cross-sections favouring Ru 4d/Cr 3d over O 2p; that remark was added by the extractor. The energies are relative to E_F, as stated."
+   },
+   {
+    "index": 10,
+    "verdict": "confirmed",
+    "evidence": "Table II: x=0 has a=5.528, b=7.664, c=5.361 A, V=227.093 A^3, Ru-O2 2.003 A, Ru-O1 1.990 A, phi 146.722 deg, theta 150.307 deg. x=0.15 has a=5.497, b=7.644, c=5.358 A, V=225.128 A^3, 1.988 / 1.956 A, 148.625 / 156.345 deg. Space group Pnma (62), refined with FULLPROF, Cu Kalpha. Table I: EPMA x = 0.154(1). Synthesis from CaCO3/RuO2/Cr2O3, 'sintering for 48 h at 900 - 1300 C with five intermediate grindings'."
+   },
+   {
+    "index": 11,
+    "verdict": "confirmed",
+    "evidence": "Table V gives Tc of 70 / 75 / 95 K for CRCO5 / CRCO10 / CRCO15. Hc is 15 / 32 / 38 kOe, Ms 0.22 / 0.26 / 0.30 and Mr 0.05 / 0.14 / 0.19 muB/f.u. theta_CW is -42 / 17 / 50 K and mu_eff^Exp 2.419 / 2.42 / 2.485 muB/f.u. CRO has theta_CW -176 K and mu_eff 2.793. Ms is taken at 2 K and 60 kOe. Text: 'The Ru4+-O-Cr3+ exchange is AFM', within the seven-atom (6 Ru + Cr) cluster."
+   },
+   {
+    "index": 12,
+    "verdict": "confirmed",
+    "evidence": "Table VI: T_M = 879, 5464.7 and 77983 K, and 1/alpha = 1.53, 0.83 and 0.34 nm for CRCO5 / CRCO10 / CRCO15. Text: 'In the limit x >= 0.10, the Greaves Variable Range Hopping (G-VRH) or modified Mott-VRH' applies, and 'In CRCO15, the value of rho300K is nearly two orders higher than in CRO.' I did not find the fit range '10<T<300 K' in the text. Note that the x=0.05 sample is metallic down to 62 K, so its T_M comes from outside the stated x>=0.1 VRH regime."
+   },
+   {
+    "index": 13,
+    "verdict": "confirmed",
+    "evidence": "arXiv:cond-mat/0211041 abstract and conclusion: 'The Cr 3d states with t3_2g configuration are at ~1.3 eV below EF' (also '~1.3 eV BE indicates strong Cr 3d character', localized Cr3+). The work uses Mn and Cr 2p->3d resonant PES, and the samples show metallic Fermi edges. DOI and volume are correct: PRB 68, 012410, with Kang, Kim, Sekiyama et al. Crossref gives the published title as 'Resonant photoemission spectroscopy study of impurity-induced melting in Cr- and Ru-doped Nd1/2A1/2MnO3 (A=Ca, Sr)'."
+   }
+  ]
+ },
+ {
+  "key": "sr_cr_ru_measured",
+  "items": [
+   {
+    "material": "SrRu1-xCrxO3 (0<=x<=1), bulk, high-pressure synthesized",
+    "quantity": "Cr/Ru B-site order",
+    "value": "No Cr/Ru order detected at any x (random B-site occupancy)",
+    "conditions": "X-ray/neutron powder diffraction; samples made at high T and pressures up to 10.5 GPa",
+    "source": "A. J. Williams, A. Gillies, J. P. Attfield, G. Heymann, H. Huppertz, M. J. Martinez-Lope, J. A. Alonso, Phys. Rev. B 73, 104409 (2006), DOI 10.1103/PhysRevB.73.104409",
+    "quote_or_location": "Abstract: \"No Cr/Ru order is evidenced at any x.\" (abstract text reconstructed from the OpenAlex inverted index)",
+    "access": "abstract",
+    "use_for": "antisite_order"
+   },
+   {
+    "material": "SrRu1-xCrxO3 (0<=x<=1)",
+    "quantity": "Space group sequence vs x and synthesis pressure",
+    "value": "Orthorhombic Pbnm at low x, then a new rhombohedral R-3c phase (near x~0.4), then cubic Pm-3m for 0.5<x<1; pressures up to 10.5 GPa. Secondhand (search snippet of the Edinburgh preprint, not read): 0.2<x<=0.6 made at 1000 C / 35 kbar (Madrid), x>0.6 at 1100 C / 105 kbar (Munich)",
+    "conditions": "Powder diffraction, room temperature; high-pressure solid-state synthesis",
+    "source": "Williams et al., Phys. Rev. B 73, 104409 (2006), DOI 10.1103/PhysRevB.73.104409",
+    "quote_or_location": "Abstract: \"using high temperatures and pressures up to 10.5 GPa\"; \"The structure changes from orthorhombic Pbnm at low\" x \"through a previously unreported rhombohedral R-3c phase\" to \"cubic Pm-3m for 0.5<x<1.\" The per-x T/P figures come only from a search-engine snippet of the preprint PDF.",
+    "access": "abstract",
+    "use_for": "structure"
+   },
+   {
+    "material": "SrRu0.6Cr0.4O3 (x=0.4), B-site disordered",
+    "quantity": "Neel temperature and ordered moment (antiferromagnetic insulator phase)",
+    "value": "T_N ~ 400 K; saturated (ordered) moment 1.7 muB",
+    "conditions": "Neutron powder diffraction, bulk, high-pressure synthesized, Cr/Ru fully disordered",
+    "source": "Williams et al., Phys. Rev. B 73, 104409 (2006), DOI 10.1103/PhysRevB.73.104409",
+    "quote_or_location": "Abstract: \"Neutron diffraction shows the x=0.4 material to be antiferromagnetic\" \"with a high Neel temperature ~400 K\" \"saturated moment 1.7 muB,\" \"despite the large Cr/Ru disorder.\"",
+    "access": "abstract",
+    "use_for": "tc_magnetic"
+   },
+   {
+    "material": "SrRu1-xCrxO3 near x=0.5 (i.e. SrCr0.5Ru0.5O3 composition)",
+    "quantity": "Oxidation states / charge transfer",
+    "value": "Large Ru4+ + Cr4+ -> Ru5+ + Cr3+ charge transfer, shown by a volume discontinuity close to x=0.5 (structural evidence, not XPS)",
+    "conditions": "Lattice volume vs x from powder diffraction",
+    "source": "Williams et al., Phys. Rev. B 73, 104409 (2006), DOI 10.1103/PhysRevB.73.104409",
+    "quote_or_location": "Abstract: \"substantial Ru4+ + Cr4+ -> Ru5+ + Cr3+ charge transfer is evidenced by a volume discontinuity\" \"close to x=0.5.\"",
+    "access": "abstract",
+    "use_for": "other"
+   },
+   {
+    "material": "SrRu1-xCrxO3, intermediate x",
+    "quantity": "Transport regime vs x (insulating window)",
+    "value": "Itinerant ferromagnet for x<0.3, Pauli paramagnet for x>0.7, a large insulating region in between. No gap or activation energy is given in the abstract.",
+    "conditions": "Bulk polycrystalline, transport and magnetization",
+    "source": "Williams et al., Phys. Rev. B 73, 104409 (2006), DOI 10.1103/PhysRevB.73.104409",
+    "quote_or_location": "Abstract: \"but a substantial insulating region is found between these limits.\" The limits are given as x<0.3 (ferromagnetic) and x>0.7 (Pauli paramagnetic).",
+    "access": "abstract",
+    "use_for": "gap"
+   },
+   {
+    "material": "SrCrxRu1-xO3 (statistically B-site disordered)",
+    "quantity": "Maximum long-range magnetic ordering temperature",
+    "value": "Long-range magnetic order up to 480 K; all four Cr-Cr, Cr-Ru, Ru-Ru exchange types antiferromagnetic (x of the 480 K maximum not stated in the abstract)",
+    "conditions": "Bulk, high-pressure synthesized (same Edinburgh/Madrid group), neutron diffraction",
+    "source": "J. Rodgers, A. J. Williams, M. J. Martinez-Lope, J. A. Alonso, J. P. Attfield, Chem. Mater. 20, 4797-4799 (2008), DOI 10.1021/cm801263c",
+    "quote_or_location": "Abstract (OpenAlex): \"Cr and Ru ions are statistically disordered in SrCrxRu1-xO3 perovskites\"; \"long-range magnetic order up to 480 K is observed\"; \"all four of the distinctive magnetic interactions being antiferromagnetic\"",
+    "access": "abstract",
+    "use_for": "tc_magnetic"
+   },
+   {
+    "material": "SrRu1-xCrxO3, x<=0.15 (air) and higher x (3 GPa), polycrystalline",
+    "quantity": "T_C vs x, solubility limit, synthesis",
+    "value": "T_C rises from 163 K to 188 K; Cr solubility limit x=0.15 for synthesis in air, extended by high-pressure synthesis at 3 GPa; lattice parameters fall linearly with x",
+    "conditions": "Polycrystalline, made in air and at 3 GPa; neutron and X-ray diffraction, magnetization, resistivity",
+    "source": "B. Dabrowski, S. Kolesnik, O. Chmaissem, T. Maxwell, M. Avdeev, P. W. Barnes, J. D. Jorgensen, Phys. Rev. B 72, 054428 (2005), DOI 10.1103/PhysRevB.72.054428",
+    "quote_or_location": "Abstract (OpenAlex): \"increased ferromagnetic transition temperature from 163 to 188 K\"; \"Cr solubility limit found at x=0.15 in air\"; \"through high-pressure synthesis at 3 GPa\"; \"A linear decrease of the lattice parameters\"",
+    "access": "abstract",
+    "use_for": "tc_magnetic"
+   },
+   {
+    "material": "SrRu1-xCrxO3 single crystals, 0<=x<=0.30",
+    "quantity": "T_C vs x",
+    "value": "T_C = 165 K (x=0), 183 K (x=0.04), 192 K (x=0.20), 290 K (x=0.30). Authors assign Cr4+ (3d2) from lattice and moment data. The 290 K value is far above the polycrystalline values (188-190 K).",
+    "conditions": "Flux-grown single crystals; a-axis magnetization M(T) (Fig. 6)",
+    "source": "V. Durairaj, E. Elhami, S. Chikara, X. N. Lin, A. Douglass, G. Cao, P. Schlottmann, E. S. Choi, R. P. Guertin, arXiv:cond-mat/0509084 (2005)",
+    "quote_or_location": "Text: \"Cr doping drastically raises the Curie temperature - from TC=165 K for x=0 to TC=290 K for x=0.30. This is shown in Fig. 6.\"; \"(TC=183 K for x=0.04 and 192 K for x=0.20)\"; abstract: \"strongly support the valence of the Cr as tetravalent (Cr4+, 3d2\"; \"grown using flux techniques\"",
+    "access": "full_text",
+    "use_for": "tc_magnetic"
+   },
+   {
+    "material": "SrRu0.9Cr0.1O3 epitaxial film (~50 nm) on SrTiO3(001)",
+    "quantity": "Cr 3d t2g spectral weight position in valence band (Cr 2p-3d resonant PES)",
+    "value": "Resonant enhancement at E_b = 1-3 eV and 6-9 eV below E_F; peaks at 0-3 eV and 5-9 eV assigned to Cr 3d t2g-derived states. The 1-3 eV weight coincides with the incoherent Ru 4d t2g band (~2 eV). The sample is metallic, so E_b is measured from E_F (gold Fermi edge), not from a VBM.",
+    "conditions": "Cr 2p-3d resonant PES, hv = 573-588 eV, plus Cr L-edge XAS (TEY), Photon Factory BL-2C; off-resonance VB at hv = 600 eV; x=0.1 only",
+    "source": "K. Kurita, A. Chikamatsu, K. Shigematsu, T. Katayama, H. Kumigashira, T. Fukumura, T. Hasegawa, Phys. Rev. B 92, 115153 (2015), DOI 10.1103/PhysRevB.92.115153, arXiv:1509.03804",
+    "quote_or_location": "Sec. III, Fig. 4: \"the PES intensities at Eb of 1-3 eV and 6-9 eV are resonantly enhanced, indicating that the corresponding energy states are composed of the Cr 3d orbital. We assigned the peaks located at 0-3 eV and 5-9 eV to Cr 3dt2g-derived states.\" Fig. 3: Ru 4d bands \"around 1 eV\" (coherent) and \"centered at 2 eV\" (incoherent); O2p-Ru4d at Eb = 2.5-10 eV.",
+    "access": "full_text",
+    "use_for": "pes_cr_t2g_position"
+   },
+   {
+    "material": "SrRu0.9Cr0.1O3 epitaxial film on SrTiO3",
+    "quantity": "T_C, saturation moment, lattice, growth conditions",
+    "value": "T_C = 166 K (film) vs 147 K (SrRuO3 film); out-of-plane Ms = 1.1 muB/f.u. (vs 1.8 for SrRuO3); out-of-plane lattice parameter 0.3938 nm (vs 0.3946 nm), coherently strained to STO (0.3905 nm); metallic (drho/dT>0)",
+    "conditions": "PLD, KrF 248 nm, 2.3 J/cm2, 5 Hz; substrate 873 K, oxygen 13.3 Pa; target sintered at 1373 K for 12 h; SQUID",
+    "source": "Kurita et al., Phys. Rev. B 92, 115153 (2015), DOI 10.1103/PhysRevB.92.115153, arXiv:1509.03804",
+    "quote_or_location": "\"the TC value of the SRCO film (166 K) is higher than that of the SRO film (147 K)\"; \"Ms of the SRO film was 1.8 muB/f.u., which is larger than that of the SRCO film (Ms = 1.1 muB/f.u.)\"; \"The substrate temperature and oxygen partial pressure were kept at 873 K and 13.3 Pa\"; Fig. 2",
+    "access": "full_text",
+    "use_for": "tc_magnetic"
+   },
+   {
+    "material": "SrRu0.85Cr0.15O3 bulk ceramic",
+    "quantity": "XPS Cr 2p oxidation states, core-level binding energies, valence-band peaks",
+    "value": "Cr 2p3/2 fitted as Cr3+ at 577.86 eV and Cr6+ at 581.54 eV, Cr6+:Cr3+ intensity ~2:1 (the authors say 1/3 Cr3+, 2/3 Cr6+; a Cr6+ surface phase is plausible but not addressed). VB XPS peaks at ~1.2 eV (Ru4d/Cr3d) and ~6.2 eV (O 2p). T_C rises ~22 K at x=0.15, ~190 K.",
+    "conditions": "Monochromatic Al Ka XPS (1486.6 eV), PHI VersaProbe-II; solid-state synthesis, sintered 48 h at 900-1400 C, 5 wt% excess RuO2; orthorhombic Pnma",
+    "source": "Pooja, B. Saha, N. Choudhary, P. K. Maji, A. K. Bera, S. M. Yusuf, C. Sow, arXiv:2404.13593 (2024) (preprint, no journal ref)",
+    "quote_or_location": "Sec. on XPS, Fig. 3(b,c), Table III: \"The peak intensity ratio of Cr6+ and Cr3+ peaks is found to be ~2:1\"; \"The peak centred ~1.2 eV and 6.2 eV correspond to the Ru-4d/Cr-3d and O-2p electrons\"; Table III: SRCO15 Cr2p3/2 577.86 (Cr3+), 581.54 (Cr6+)",
+    "access": "full_text",
+    "use_for": "other"
+   },
+   {
+    "material": "Sr2CrOsO6 (Cr3+ d3 / Os5+ d3 ferrimagnet), polycrystalline",
+    "quantity": "T_C, B-site order, structure, resistivity, synthesis",
+    "value": "T_C ~ 725 K; antisite disorder below 0.1%; trigonal R-3 at 2-298 K, cubic Fm-3m at 540 and 770 K; tolerance factor ~0.992; rho(RT) about 10 Ohm cm",
+    "conditions": "SrO2 + CrO2 + Os in an evacuated sealed quartz tube, 1273 K for 2 days, then O2 flow at 673 K; SQUID M(T); neutron powder diffraction (E9, HMI); Os L2,3 XMCD (ESRF ID12)",
+    "source": "Y. Krockenberger, K. Mogare, M. Reehuis, M. Tovar, M. Jansen, G. Vaitheeswaran, V. Kanchana, F. Bultmark, A. Delin, F. Wilhelm, A. Rogalev, A. Winkler, L. Alff, Phys. Rev. B 75, 020404(R) (2007), DOI 10.1103/PhysRevB.75.020404, arXiv:0705.0336",
+    "quote_or_location": "Abstract: \"synthesized an osmium based double perovskite with a Curie-temperature of 725 K\"; text: \"The antisite disorder is negligible below 0.1%.\"; Table II (R-3 at 2-298 K, Fm-3m at 540/770 K); \"showing about 10 Ohm cm at room-temperature\"",
+    "access": "full_text",
+    "use_for": "tc_magnetic"
+   },
+   {
+    "material": "Sr2CrOsO6 (re-synthesis)",
+    "quantity": "T_C, order parameter, lattice, resistivity, Msat, Os moment",
+    "value": "T_C = 660 K; Cr/Os order parameter eta = 80.2(4)%; R-3, a=5.5200(1) A, c=13.4403(3) A at 5 K; Cr-O-Os 170.8 deg; rho = 8.6e2 Ohm cm (300 K) to 2.5e6 Ohm cm (140 K), VRH; Msat = 0.22 muB/f.u. (350 kOe); refined Os moment 0.82(9) muB at 5 K with Cr fixed at 2.5 muB; BVS Cr 3.27 (Cr3+/Os5+)",
+    "conditions": "SrO + CrO3 + Os, sealed silica ampoule with PbO2 as O2 source, 1000 C for 48 h; POWGEN TOF neutron and lab XRD",
+    "source": "R. Morrow, J. R. Soliz, A. J. Hauser, J. C. Gallagher, M. A. Susner, M. D. Sumption, A. A. Aczel, J. Yan, F. Yang, P. M. Woodward, J. Solid State Chem. 238, 46-52 (2016), DOI 10.1016/j.jssc.2016.02.025, arXiv:1509.00901",
+    "quote_or_location": "Abstract: \"Sr2CrOsO6 orders at 660 K\"; text: \"was found to be 80.2(4)% for Sr2CrOsO6 and 76.2(5)% for Ca2CrOsO6\"; \"The resistivity of Sr2CrOsO6 increases from 8.6x10^2 Ohm cm at 300 K to 2.5x10^6 Ohm cm at 140 K\"; Table 1; \"This resulted in an Os moment of 0.82(9) muB at 5 K.\" The authors put the lower T_C than 725 K down to lower cation order.",
+    "access": "full_text",
+    "use_for": "tc_magnetic"
+   },
+   {
+    "material": "Ca2CrOsO6 (Cr3+ d3 / Os5+ d3)",
+    "quantity": "T_C, order parameter, structure, bond angle, oxidation state",
+    "value": "T_C ~ 490 K; eta = 76.2(5)%; monoclinic P21/n, a=5.3513(1), b=5.4561(1), c=7.6204(1) A, beta=90.092(2) deg at 10 K; average Cr-O-Os 153.2 deg (vs 170.8 deg in the Sr compound); BVS Cr 3.21 (Cr3+, Os5+); insulating, VRH, lower rho than the Sr compound; refined Os moment 1.26(6) muB at 10 K with Cr fixed at 2.5 muB; M ~0.2 muB/f.u. (not saturated at 140 kOe)",
+    "conditions": "CaO + CrO3 + Os, sealed ampoule with PbO2, 950 C for 48 h; POWGEN neutron at 10/300 K; VSM 300-600 K",
+    "source": "Morrow et al., J. Solid State Chem. 238, 46-52 (2016), DOI 10.1016/j.jssc.2016.02.025, arXiv:1509.00901",
+    "quote_or_location": "Abstract: \"Ca2CrOsO6 orders at 490 K\"; text: \"revealing a TC of approximately 490 K\"; \"reduction of the Cr-O-Os bond angle from 170.8 deg in Sr2CrOsO6 to an average of 153.2 deg in Ca2CrOsO6\"; Table 2",
+    "access": "full_text",
+    "use_for": "tc_magnetic"
+   },
+   {
+    "material": "Sr2CrOsO6 vs Ca2CrOsO6 (exchange-strength calibration)",
+    "quantity": "Chemical-pressure effect on T_C (same synthesis and order level)",
+    "value": "T_C drops 660 K -> 490 K (ratio ~0.74) when the Cr-O-Os angle falls 170.8 -> 153.2 deg, with eta 80% vs 76%. Authors: nearest-neighbour AFM superexchange dominates.",
+    "conditions": "Same lab and method for both compounds",
+    "source": "Morrow et al., J. Solid State Chem. 238, 46-52 (2016), DOI 10.1016/j.jssc.2016.02.025, arXiv:1509.00901",
+    "quote_or_location": "\"This implies that the nearest neighbor antiferromagnetic coupling is the dominant exchange interaction in A2CrOsO6 double perovskites\"",
+    "access": "full_text",
+    "use_for": "exchange_constants"
+   },
+   {
+    "material": "Sr2CrReO6 (Cr3+ / Re5+ d2), bulk and films",
+    "quantity": "T_C, antisite fraction, Msat",
+    "value": "Bulk T_C = 635 K; epitaxial films have <20% antisite defects and Msat = 0.8 muB/f.u.",
+    "conditions": "Bulk value (Kato et al., Appl. Phys. Lett. 81, 328 (2002)) cited by Krockenberger; films grown by sputtering (Gepraegs et al.)",
+    "source": "Krockenberger et al., Phys. Rev. B 75, 020404(R) (2007), arXiv:0705.0336 (citing Kato et al. APL 81, 328 (2002)); S. Gepraegs et al., J. Magn. Magn. Mater. 321, 2001 (2009), DOI 10.1016/j.jmmm.2008.12.029, arXiv:0901.4499",
+    "quote_or_location": "Krockenberger text: Sr2CrReO6 has \"the highest Curie-temperature, 635 K [3]\"; Gepraegs abstract: \"showing ferrimagnetism up to 635 K\", \"less than 20% anti-site defects\", \"high saturation magnetization of 0.8 muB per formula unit\"",
+    "access": "secondhand",
+    "use_for": "tc_magnetic"
+   }
+  ],
+  "notes": "Bottom line: no study has ever made a B-site-ordered Sr2CrRuO6 or Ca2CrRuO6. Williams et al. (PRB 73, 104409, 2006) synthesized the whole SrRu1-xCrxO3 series at pressures up to 10.5 GPa and found no Cr/Ru order at any x. At x~0.5 the lattice is cubic Pm-3m. A volume jump near x=0.5 is the only experimental support for Ru5+/Cr3+ there. Near half filling the disordered material is an antiferromagnetic insulator (T_N ~400 K, 1.7 muB at x=0.4), not a measured ferrimagnet. Rodgers et al. (Chem. Mater. 2008) report long-range order up to 480 K in disordered SrCrxRu1-xO3, with all four exchange types antiferromagnetic. I found no thin films of SrCr0.5Ru0.5O3; the only Cr-Ru-O film data are for x=0.1.\n\nPES calibration: the only direct measurement of Cr 3d weight in a Sr-Cr-Ru oxide is the Cr 2p-3d resonant PES of Kurita et al. (PRB 92, 115153). It shows Cr t2g weight at E_b = 1-3 eV and 6-9 eV, but this is a metallic x=0.1 film, so energies are measured from E_F, not from a VBM. Use it with caution as a calibration for the Cr3+ t2g centroid in an insulating d3/d3 compound. Within that caveat, the main Cr t2g weight sits 1-3 eV below E_F, overlapping the Ru t2g states, not deep below O 2p. That points qualitatively toward the shallower PBE/HSE-like placement, but not decisively. The higher 6-9 eV resonance may be bonding or satellite weight. The other Sr-Cr-Ru-O XPS data (Pooja et al., arXiv:2404.13593, preprint) report Cr6+:Cr3+ ~2:1 in air-sintered ceramics, which probably reflects a surface or secondary chromate. Treat it as a weak oxidation-state constraint. I found no measured band gap or activation energy for any Sr-Cr-Ru composition.\n\nT_C for SrRu1-xCrxO3: polycrystals 163->188 K up to x=0.15 in air (Dabrowski 2005), ~190 K at x=0.15 (Pooja 2024). Flux-grown single crystals: 290 K at x=0.30 (Durairaj/Cao), an outlier. Cr valence is disputed across papers: Cr4+ (Cao), Cr3+/Cr4+ mix (Dabrowski), Cr3+ by NMR (cited by Kurita), Cr3+ + Ru5+ at x~0.5 (Williams).\n\nd3/d3 calibration: Sr2CrOsO6 T_C = 725 K with <0.1% antisite (Krockenberger 2007), or 660 K with eta = 80% (Morrow 2016). Ca2CrOsO6 T_C = 490 K with eta = 76%, P21/n, Cr-O-Os 153 vs 171 deg. Both are Cr3+/Os5+ by bond-valence sums. The Sr->Ca T_C ratio, ~0.74 at matched order, is a useful scaling for your Ca2CrRuO6 vs Sr2CrRuO6 Monte Carlo. Sr2CrReO6 T_C = 635 K; I only saw the original Kato APL 81, 328 (2002) cited, not read.\n\nAccess caveats: Williams, Rodgers and Dabrowski are abstract-only, reconstructed from OpenAlex inverted indexes, so word order may differ slightly. The per-x synthesis conditions for Williams (35 kbar / 1000 C; 105 kbar / 1100 C) come only from a search snippet. The open preprint (pure.ed.ac.uk) was unreachable, as were www.osti.gov, www.research.ed.ac.uk, www.airapt.org and ar5iv.labs.arxiv.org; these hosts would have to be allowed to verify the remaining details. The Krockenberger Table I neutron/XMCD moment columns were garbled in text extraction and are not reported. I did not find the Pi et al. (Maignan/Raveau) paper text or any Zhou/Goodenough paper on Cr-doped SrRuO3. arXiv PDFs were turned into text with pdftotext in /tmp/claude-0/s/913831062499/scratchpad/pdf1-pdf5.",
+  "verdicts": [
+   {
+    "index": 0,
+    "verdict": "confirmed",
+    "evidence": "OpenAlex abstract of PRB 73, 104409 (2006), authors Williams, Gillies, Attfield, Heymann, Huppertz, Martinez-Lope, Alonso: \"No Cr/Ru order is evidenced at any x.\" Samples were made \"using high temperatures and pressures up to 10.5 GPa\"."
+   },
+   {
+    "index": 1,
+    "verdict": "confirmed",
+    "evidence": "Abstract: \"The structure changes from orthorhombic Pbnm at low x through a previously unreported rhombohedral R-3c phase at x=0.4 to cubic Pm-3m for 0.5<x<1\"; pressures up to 10.5 GPa. The abstract says R-3c is at x=0.4, not 'near x~0.4'. The per-x synthesis conditions are only secondhand. They come from a 2005 AIRAPT/EHPRG Karlsruhe conference abstract (Williams, Attfield et al.), not from a preprint, and that PDF could not be opened (host blocked). Its search summary says x<=0.2 at 1100 C and ambient pressure (Edinburgh), 0.2<x<=0.6 at 1000 C / 35 kbar (Madrid), x>0.6 at 1100 C / 105 kbar (Munich). That matches the item, but the sub-claim was not seen directly."
+   },
+   {
+    "index": 2,
+    "verdict": "confirmed",
+    "evidence": "Abstract: \"Neutron diffraction shows the x=0.4 material to be antiferromagnetic with a high Neel temperature ~400 K and a saturated moment of 1.7 muB, despite the large Cr/Ru disorder.\""
+   },
+   {
+    "index": 3,
+    "verdict": "confirmed",
+    "evidence": "Abstract: \"A substantial Ru4+ + Cr4+ -> Ru5+ + Cr3+ charge transfer is evidenced by a volume discontinuity close to x=0.5.\" The abstract says 'substantial', not 'large'. The evidence is structural, as the item states."
+   },
+   {
+    "index": 4,
+    "verdict": "confirmed",
+    "evidence": "Abstract: \"Low Cr-doped materials (x<0.3) are itinerant, and ferromagnetic below 160-190 K, and x>0.7 materials are itinerant and Pauli paramagnetic, but a substantial insulating region is found between these limits.\" The abstract gives no gap value."
+   },
+   {
+    "index": 5,
+    "verdict": "confirmed",
+    "evidence": "Chem. Mater. 20(15), 4797-4799 (2008), Rodgers, Williams, Martinez-Lope, Alonso, Attfield. Abstract: \"Cr and Ru ions are statistically disordered in SrCrxRu1-xO3 perovskites, and yet long-range magnetic order up to 480 K is observed. This is attributed to all four of the distinctive magnetic interactions being antiferromagnetic\". The abstract does not give the x of the 480 K maximum."
+   },
+   {
+    "index": 6,
+    "verdict": "confirmed",
+    "evidence": "PRB 72, 054428 (2005), Dabrowski et al. Abstract: \"increased ferromagnetic transition temperature from 163 to 188 K ... polycrystalline samples synthesized in air and at high pressure. The Cr solubility limit found at x=0.15 in air ... can be extended to higher values through high-pressure synthesis at 3 GPa. A linear decrease of the lattice parameters\"."
+   },
+   {
+    "index": 7,
+    "verdict": "confirmed",
+    "evidence": "arXiv cond-mat/0509084 full text: \"Cr doping drastically raises the Curie temperature - from TC=165 K for x=0 to TC=290 K for x=0.30. This is shown in Fig. 6. The values of Tc for low concentrations (TC=183 K for x=0.04 and 192 K for x=0.20)\". Fig. 6 is a-axis M(T); T_C is taken from the maximum of dM/dT, and the 290 K transition is 'largely broadened'. Abstract: \"valence of the Cr as tetravalent (Cr4+, 3d2\"; crystals \"grown using flux techniques\". The paper compares with 188 K for x=0.11 polycrystalline samples."
+   },
+   {
+    "index": 8,
+    "verdict": "confirmed",
+    "evidence": "arXiv 1509.03804 full text: \"the PES intensities at Eb of 1-3 eV and 6-9 eV are resonantly enhanced... We assigned the peaks located at 0-3 eV and 5-9 eV to Cr 3dt2g-derived states.\" Resonant spectra were taken at 573-588 eV; off-resonance VB at hv = 600 eV. The binding energy was \"determined relative to the Fermi edge of a gold foil\". Measurements were at beamline 2C, Photon Factory, with TEY XAS. Ru 4d bands sit \"around 1 eV\" (coherent) and are \"centered at 2 eV\" (incoherent); O 2p-Ru 4d at Eb = 2.5-10 eV. Films are ~50 nm thick."
+   },
+   {
+    "index": 9,
+    "verdict": "confirmed",
+    "evidence": "arXiv 1509.03804: T_C 166 K (SRCO) vs 147 K (SRO). Out-of-plane Ms is 1.8 (SRO) vs 1.1 muB/f.u. (SRCO). Out-of-plane lattice parameter falls from 0.3946 to 0.3938 nm, with the in-plane parameter equal to STO (0.3905 nm). Both films show d\u03c1/dT>0. Growth: 2.3 J/cm2, 5 Hz, 248 nm; substrate at 873 K in 13.3 Pa O2; target sintered at 1373 K for 12 h (after a 1073 K pre-sinter)."
+   },
+   {
+    "index": 10,
+    "verdict": "confirmed",
+    "evidence": "arXiv 2404.13593 (no journal ref on the arXiv abs page). Text: \"The peak intensity ratio of Cr6+ and Cr3+ peaks is found to be ~2:1\" and \"one-third of Cr is in the 3+ state and two-thirds is in the 6+\". Table III, SRCO15: Cr2p3/2 at 577.86 (Cr3+) and 581.54 (Cr6+). VB peaks \"~1.2 eV and 6.2 eV correspond to the Ru-4d/Cr-3d and O-2p\". The T_C increase is ~22 K, to ~190 K. Methods: PHI VersaProbe-II with monochromatic Al Ka (1486.6 eV); sintered 48 h at 900-1400 C; 5 wt% extra RuO2; space group Pnma."
+   },
+   {
+    "index": 11,
+    "verdict": "confirmed",
+    "evidence": "arXiv 0705.0336 / PRB 75, 020404(R). Abstract gives a Curie temperature of 725 K. Text: \"The antisite disorder is negligible below 0.1%.\" Table: R-3 at 2, 100, 200 and 298 K; Fm-3m at 540 and 770 K. Tolerance factor \"~0.992\" at low T. Resistivity \"about 10 \u03a9cm at room-temperature\". Synthesis: SrO2 + CrO2 + Os in an evacuated quartz tube at 1273 K for 2 days, then O2 flow at 673 K overnight. Neutron data from E9 at BER II; XMCD at ESRF ID12."
+   },
+   {
+    "index": 12,
+    "verdict": "confirmed",
+    "evidence": "arXiv 1509.00901 / JSSC 238, 46-52 (2016). \"Sr2CrOsO6 orders at 660 K\"; order parameter \"80.2(4)%\". Table 1 (5 K): R-3, a=5.5200(1), c=13.4403(3), Cr-O-Os 170.82(5) deg. Resistivity \"8.6\u00d710^2 \u03a9\u00b7cm at 300 K to 2.5\u00d710^6 \u03a9\u00b7cm at 140 K\", VRH (T^-1/4). Msat 0.22 muB/f.u. at 350 kOe. Os moment \"0.82(9) \u03bcB at 5 K\" with Cr fixed at 2.5 muB. BVS Cr 3.27 (5 K). Synthesis: SrO + CrO3 + Os with PbO2 in a sealed silica vessel, 1000 C, 48 h; POWGEN neutron data. The authors attribute the lower T_C vs 725 K 'likely' to cation order."
+   },
+   {
+    "index": 13,
+    "verdict": "confirmed",
+    "evidence": "arXiv 1509.00901: \"Ca2CrOsO6 orders at 490 K\"; \"revealing a TC of approximately 490 K\" (VSM, 300-600 K). Order parameter 76.2(5)%. Table 2 (10 K): P21/n, a=5.3513(1), b=5.4561(1), c=7.6204(1), beta=90.092(2). Cr-O-Os angle averages 153.2 deg vs 170.8 deg in the Sr compound. BVS Cr 3.21 (10 K). Insulating, with resistivity 'significantly reduced' from Sr2CrOsO6. Os moment 1.26(6) muB at 10 K with Cr fixed at 2.5 muB. M ~0.2 muB/f.u., measured up to 140 kOe. Synthesis at 950 C for 48 h."
+   },
+   {
+    "index": 14,
+    "verdict": "confirmed",
+    "evidence": "arXiv 1509.00901: \"This implies that the nearest neighbor antiferromagnetic coupling is the dominant exchange interaction in A2CrOsO6 double perovskites\". This is argued by analogy with the T_N decrease in RECrO3 as the Cr-O-Cr angle falls. 490/660 = 0.742. The angles (170.8 and 153.2 deg) and order parameters (80.2% and 76.2%) were checked in the text."
+   },
+   {
+    "index": 15,
+    "verdict": "corrected",
+    "corrected_value": "Bulk T_C = 635 K (Kato et al., APL 81, 328 (2002), as cited by Krockenberger [3]). The films are epitaxial on SrTiO3(001), with less than 20% antisite defects and Msat = 0.8 muB/f.u. They were grown by pulsed laser deposition (PLD) at 700 C in 6.6e-4 mbar O2, not by sputtering.",
+    "evidence": "Krockenberger arXiv 0705.0336: \"the highest Curie-temperature, 635 K [3]\", where ref [3] is Kato et al., APL 81, 328 (2002). Gepraegs arXiv 0901.4499 abstract: \"ferrimagnetism up to 635 K\"; \"We fabricated Sr2CrReO6 epitaxial films by pulsed laser deposition on (001)-oriented SrTiO3\"; \"less than 20% anti-site defects\"; \"saturation magnetization of 0.8 \u00b5B per formula unit\". The numbers are correct, but 'grown by sputtering' is wrong: they were grown by PLD."
+   }
+  ]
+ },
+ {
+  "key": "order_disorder_exchange",
+  "items": [
+   {
+    "material": "Sr2FeMoO6",
+    "quantity": "Long-range B-site order parameter S (Rietveld, XRD) vs synthesis temperature T_syn, 50 h firings in sealed, Fe-getter, low-pO2 ampoules",
+    "value": "read from Fig. 1(a), approx.: S ~0.64 at 900 C, ~0.735 at 1000 C, ~0.745 at 1100 C, ~0.875 at 1125 C, ~0.915 at 1150 C, ~0.915 at 1200 C, ~0.88 at 1250 C, ~0.83 at 1300 C. Maximum near 1150 C. Below 1150 C ordering is kinetically limited; above 1150 C the values are thermodynamic equilibrium values.",
+    "conditions": "Polycrystalline, solid-state synthesis (SrCO3, Fe2O3, MoO3 calcined at 900 C), then 50 h in an evacuated quartz ampoule with Fe-grain O2 getter; oxygen content 6.00\u00b10.03; tetragonal I4/m; S \u2261 (\u03c9_Fe \u2212 x_Fe)/(1 \u2212 x_Fe)",
+    "source": "T. Shimada, J. Nakamura, T. Motohashi, H. Yamauchi, M. Karppinen, Chem. Mater. 15, 4494 (2003), doi:10.1021/cm030409y; arXiv:cond-mat/0309393",
+    "quote_or_location": "Fig. 1(a); text p.5: \"A maximum in S is seen about 1150 oC, indicating that thermodynamic equilibrium is reached in the vicinity of that temperature. For the temperature range lower than 1150 oC, S increases as Tsyn increases... in this temperature range the ordering is apparently controlled by kinetics... the data in Fig. 1(a) above 1150 oC should correspond to the thermal equilibrium values of S at respective temperatures.\"",
+    "access": "full_text",
+    "use_for": "antisite_order"
+   },
+   {
+    "material": "Sr2FeMoO6",
+    "quantity": "Order-disorder transition temperature T_c(order) from fitting the equilibrium S(T) points (T_syn \u2265 1150 C) to ln[(1+S^n)/(1\u2212S^n)] = 2S^n(T_c/T)",
+    "value": "T_c \u2248 2100 C with Bragg-Williams (n=1); \u2248 1800 C with Cowley (n=2). Neither fit is fully satisfactory, so the order of the transition is undetermined. These are extrapolations, not direct measurements.",
+    "conditions": "Fits to 4 equilibrium points (1150\u20131300 C, 50 h); same samples as Fig. 1(a)",
+    "source": "Shimada et al., Chem. Mater. 15, 4494 (2003), doi:10.1021/cm030409y; arXiv:cond-mat/0309393",
+    "quote_or_location": "p.5\u20136: \"Tc is a transition temperature (ca. 2100 oC for the Bragg-Williams approximation and ca. 1800 oC for Cowley's approximation) for the transition from the completely disordered structure (S = 0)... Neither of the two (low order) approximations works perfectly in the present case, leaving the order of the present order-disorder phase transition unclear.\" Fig. 1(b)",
+    "access": "full_text",
+    "use_for": "antisite_order"
+   },
+   {
+    "material": "Sr2FeMoO6",
+    "quantity": "Ordering kinetics at 1150 C; Curie temperature vs order parameter; Ms vs S",
+    "value": "S = 0.83 after 4 h at 1150 C and 0.95 after 150 h. S is linear in t^1/2 beyond 16 h (diffusion-controlled). T_C rises linearly with S: read from Fig. 4, approx. T_C \u2248 402 K at S=0.825, \u2248 413 K at S=0.89, \u2248 418 K at S=0.91, \u2248 421\u2013425 K at S\u22480.94\u20130.945 (\u00b15 K error bars). Ms \u2248 4S \u03bcB/f.u. is approximately obeyed (Fig. 3); record Ms 3.7\u20133.9 \u03bcB.",
+    "conditions": "1150 C for 4\u2013150 h; T_C by thermomagnetic TGA; Ms at 5 T, 5 K",
+    "source": "Shimada et al., Chem. Mater. 15, 4494 (2003), doi:10.1021/cm030409y; arXiv:cond-mat/0309393",
+    "quote_or_location": "p.6: \"Even for the sample fired at 1150 oC for 4 hours only... the value of S is determined at 0.83... a linear relation is seen after tsyn = 16 hours, as expected for a diffusion-controlled process. The highest value of S = 0.95 is due to the sample fired at 1150 oC for 150 hours.\" p.7: \"With increasing S, TC increases linearly\". Figs. 2, 3, 4",
+    "access": "full_text",
+    "use_for": "antisite_order"
+   },
+   {
+    "material": "La2CoMnO6 (bulk)",
+    "quantity": "Co/Mn order-disorder (ordering) temperature and kinetic blocking temperature",
+    "value": "Ordering temperature ~1125 C. Ordering is kinetically blocked below ~1000 C.",
+    "conditions": "Bulk ceramic; original measurement by Ky\u00f4men, Yamazaki & Itoh, Chem. Mater. 15, 4798 (2003) (not read). Statement taken from a later thin-film paper.",
+    "source": "R. Galceran et al., Appl. Phys. Lett. 105, 242401 (2014), doi:10.1063/1.4904410; arXiv:1407.2072 (citing T. Ky\u00f4men, R. Yamazaki, M. Itoh, Chem. Mater. 15, 4798 (2003))",
+    "quote_or_location": "arXiv:1407.2072 Introduction: \"Co/Mn ordering temperature is around 1125\u00baC and the ordering process is blocked below 1000\u00baC due to extremely large relaxation times [3]. The reported valences for Co and Mn are 2+ and 4+ respectively and barely change with the degree of cationic ordering\"",
+    "access": "secondhand",
+    "use_for": "antisite_order"
+   },
+   {
+    "material": "Sr2CrOsO6",
+    "quantity": "Antisite disorder (neutron + XRD), synthesis temperature, Curie temperature",
+    "value": "Antisite disorder below 0.1% after 2 days at 1273 K; T_C = 725 K",
+    "conditions": "Polycrystalline; SrO2 + CrO2 + Os, 1273 K for 2 days in an evacuated sealed quartz tube, then O2 flow at 673 K; neutron powder diffraction at E9 (BER II, \u03bb = 1.7971 \u00c5)",
+    "source": "Y. Krockenberger et al., Phys. Rev. B 75, 020404(R) (2007), doi:10.1103/PhysRevB.75.020404; arXiv:0705.0336",
+    "quote_or_location": "Text: \"The quartz tube was heated at 1273 K for 2 days.\" \"neutron diffraction analysis confirms the high phase purity of the samples (see Fig. 1). The antisite disorder is negligible below 0.1%.\" Abstract: \"Curie-temperature of 725 K\"",
+    "access": "full_text",
+    "use_for": "antisite_order"
+   },
+   {
+    "material": "Ca2CrRuO6",
+    "quantity": "Cr/Ru antisite disorder, ferrimagnetic ordering temperature, compensation temperature",
+    "value": "~20% antisite disorder; T_C (ferrimagnetic) ~195 K; compensation temperature ~180 K",
+    "conditions": "Sol-gel synthesis; monoclinic P21/n by XRD (anneal temperature not obtained)",
+    "source": "L. Solaiappan, P. K. Behera, M. Jakub\u010din, I. \u0160korv\u00e1nek, S. C. Roy, S. P. N. Nair, J. Mater. Chem. C 13, 22384\u201322396 (2025), doi:10.1039/D5TC02498F",
+    "quote_or_location": "Numbers come from a web-search summary of the RSC abstract. The RSC page returned 403, and Crossref/OpenAlex/Semantic Scholar give only the first abstract sentence: \"Ferrimagnetic double perovskite Ca2CrRuO6 exhibiting a delicate balance between antisite disorder and Cr3+\u2013O2\u2212\u2013Ru5+ superexchange interactions governing its structural and magnetic properties.\" Verify against the paper before use.",
+    "access": "secondhand",
+    "use_for": "antisite_order"
+   },
+   {
+    "material": "La2NiMnO6 (epitaxial films)",
+    "quantity": "Curie temperature of Ni/Mn-ordered, disordered and mixed films vs growth temperature",
+    "value": "Ordered (grown 800 C / 800 mTorr O2): FM T_C ~275 K. Disordered (500 C / 300 mTorr): T_C ~138 K. Admixture (800 C / 300 mTorr): two transitions, ~140 K and ~295 K. Bulk literature (as stated in the paper): ordered ~300 K; mixed samples ~150 K and ~300 K.",
+    "conditions": "Pulsed-laser deposition, no post-anneal; SQUID M(T)",
+    "source": "K. D. Truong, M. P. Singh, S. Jandl, P. Fournier, arXiv:0910.1108 (Phys. Rev. B 80, 134424 (2009))",
+    "quote_or_location": "Text: \"The films composed of the long-range ordered phase were grown at 800 oC/800 mTorr O2, the ones with the disordered Ni/Mn phase at 500 oC /300 mTorr O2 while the admixture... at 800 oC /300 mTorr O2.\" \"transition at ~138 K illustrating that the films possess a random distribution of Ni3+/Mn3+\"; \"FM-Tc ~ 275 K\"; \"two magnetic transition temperatures at ~ 140 K and ~ 295 K\"; Fig. 1a",
+    "access": "full_text",
+    "use_for": "tc_magnetic"
+   },
+   {
+    "material": "A2B'B''O6 double perovskites (general)",
+    "quantity": "Rule of thumb linking B-site charge difference \u0394Z_B and size difference \u0394r_B to rock-salt ordering (Vasala & Karppinen review, as restated in two arXiv reviews)",
+    "value": "\u0394Z_B < 2: disordered. \u0394Z_B > 2: nearly always ordered. \u0394Z_B = 2 (e.g. M3+/M5+, as in Cr3+/Ru5+): disordered, partly ordered or fully ordered depending on \u0394r_B and bonding preference; small \u0394r_B favours disorder. Ordering is favoured for \u0394r_B > ~0.1 \u00c5 with \u0394Z_B \u2265 2 (the 0.1 \u00c5 figure is credited to Das et al., J. Solid State Chem. 229, 97 (2015)). The Madelung energy of ordering scales as \u0394Z_B^2.",
+    "conditions": "Empirical survey of about 1000 compounds in the Vasala & Karppinen review. The review itself could not be opened (sciencedirect 403).",
+    "source": "S. Vasala, M. Karppinen, Prog. Solid State Chem. 43, 1\u201336 (2015), doi:10.1016/j.progsolidstchem.2014.08.001, as restated in arXiv:2108.12498 (Pr2NiMnO6 overview, ref. 7) and arXiv:2304.06951 (Baral et al., La2NiMnO6 review, refs. 15, 37, 45)",
+    "quote_or_location": "arXiv:2108.12498: \"For \u0394ZB > 2 leads to highly ordered double perovskite structure, whereas \u0394ZB < 2 leads to disordered samples7... Most interesting class of compounds are \u0394ZB = 2, where order-disorder phenomena are observed... for small \u0394rB disordered states are most favourable. The ordering of B'/ B\" octahedra will be favourable if the size difference is greater than 0.1 \u00c5 and charge difference is two or greater than two 91.\" arXiv:2304.06951 Sec. 2.1.2.2: \"the Madelung energy of ordering is proportional to \u2206ZB^2\"",
+    "access": "secondhand",
+    "use_for": "antisite_order"
+   },
+   {
+    "material": "Cr2O3 (Cr3+, S=3/2, R-3c)",
+    "quantity": "Exchange constants fitted to inelastic-neutron spin waves (Samuelsen, Hutchings & Shirane 1970), restated in a standard convention; experimental T_N; classical Monte Carlo T_N from these J",
+    "value": "Convention H = \u2212(1/2)\u03a3_{i\u2260j} J\u0303_ij \u015c_i\u00b7\u015c_j, unit vectors, J\u0303 = J\u00b7S^2, negative = AFM. J\u03031 = \u221233.867 meV (d = 2.652 \u00c5), J\u03032 = \u221215.363 meV (2.890 \u00c5), J\u03033 = \u22120.351 meV (3.427 \u00c5), J\u03034 = +0.076 meV (3.653 \u00c5), J\u03035 = \u22120.855 meV (4.148 \u00c5). Dividing by S^2 = 2.25 gives J1 \u2248 15.05 meV and J2 \u2248 6.83 meV per pair (my arithmetic). T_exp = 308 K; classical MC T_MC = 194 K; T_MC\u00d7(S+1)/S = 323.3 K (5.0% error).",
+    "conditions": "Single-crystal INS spin waves (original 1970 paper). MC with the ESpinS code.",
+    "source": "M. Alaei, Z. Mosleh, N. Rezaei, A. R. Oganov, Sci. Data (2025), doi:10.1038/s41597-025-06099-x; arXiv:2504.15764; dataset github.com/malaei/Magnetic_data (INS_SW_MC/Compounds/Cr2O3/README.md); original data E. J. Samuelsen, M. T. Hutchings, G. Shirane, Physica 48, 13 (1970), doi:10.1016/0031-8914(70)90158-8",
+    "quote_or_location": "arXiv:2504.15764 Table A1 row: \"Cr2 O3 [63] 308[63] 194 323.3 3/2 5.0\"; Eq. (1) convention, J\u0303ij \"obtained by rescaling Jij by S^2\". Shell list J\u03031..J\u03035 from the dataset's Cr2O3 README (Samuelsen 1970 not read directly)",
+    "access": "secondhand",
+    "use_for": "exchange_constants"
+   },
+   {
+    "material": "Ba2YRuO6 and Ba2LuRuO6 (Ru5+ 4d3, S=3/2, fcc, Fm-3m)",
+    "quantity": "J\u2013K\u2013J_bq spin Hamiltonian refined against powder INS (renormalized LSWT, SpinW); T_N; ordered moment; gap",
+    "value": "Ba2YRuO6: J = 21.85(3) K (\u22481.88 meV), K = 0.39(1) K, J_bq = 1.32(2) K. Ba2LuRuO6: J = 22.27(4) K, K = 0.36(2) K, J_bq = 1.17(3) K. Convention H = J \u03a3_<ij> S_i\u00b7S_j + K \u03a3 S_i^\u03b3 S_j^\u03b3 (+ J_bq \u03a3 (S_i\u00b7S_j)^2), J > 0 is AFM, NN only. T_N \u2248 37 K for both; \u03b8 ~ \u2212500 K. Ordered moments 2.56(2) \u03bcB (Y) and 2.43(2) \u03bcB (Lu) per Ru. Gap \u2248 2.8 meV reproduced; magnon cutoff ~14 meV; 3-q structure.",
+    "conditions": "~8 g polycrystalline samples; SEQUOIA (SNS) with Ei = 62 and 11.8 meV at T \u2248 5 K",
+    "source": "J. A. M. Paddison et al., \"Cubic Double Perovskites Host Noncoplanar Spin Textures\", arXiv:2301.11395 (2023)",
+    "quote_or_location": "Table I (J, K, J_bq in K; A in meV); Eq. (1); p.2: \"The magnetic ordering temperature TN \u2248 37 K is the same for both samples, and is suppressed compared to the Weiss temperature \u03b8 \u223c \u2212500 K\"; \"ordered magnetic moment lengths of 2.56(2) and 2.43(2) \u03bcB per Ru\"",
+    "access": "full_text",
+    "use_for": "exchange_constants"
+   },
+   {
+    "material": "Ba2YRuO6",
+    "quantity": "T_N, spin gap and spin-wave bandwidth from time-of-flight INS; Curie-Weiss \u03b8",
+    "value": "T_N = 36 K; short-range order onset T* = 47 K; spin gap ~5 meV near the [100] ordering wavevector; excitations extend to ~14 meV; \u03b8_CW = \u2212522 K",
+    "conditions": "Polycrystalline, time-of-flight INS (SEQUOIA)",
+    "source": "J. P. Carlo et al., Phys. Rev. B 88, 024418 (2013), doi:10.1103/PhysRevB.88.024418; arXiv:1304.3649",
+    "quote_or_location": "Abstract: \"a 5 meV spin gap in the vicinity of the [100] magnetic ordering wavevector below T_N = 36K\"; bandwidth ~14 meV; \u03b8_CW \u2212522 K",
+    "access": "abstract",
+    "use_for": "exchange_constants"
+   },
+   {
+    "material": "Ca3LiRuO6 (Ru5+ 4d3, 2H-perovskite-related, R-3c)",
+    "quantity": "J1, J2 from powder INS spin waves (LSWT/SpinW); T_N; ordered moment; magnon band top; gap",
+    "value": "J1 = 2.1(5) meV, J2 = 1.1(5) meV (AFM; same values give the best fit for Ca3LiOsO6). The fit fixes a J1\u2013J2 trade-off line (Fig. 2f). J reported, not SJ, with S = 3/2. Convention H = \u03a3_ij J_ij S_i\u00b7S_j + H_A. T_N = 117.0(8) K; ordered moment 2.8(1) \u03bcB/Ru; band top 19.5(7) meV; no observable spin gap (resolution 0.3 meV). Mean-field \u03b8 from these J = \u2212157 K vs measured \u03b8_CW = 260 K (magnitude).",
+    "conditions": "Polycrystalline; HB-2A NPD (4\u2013250 K); ARCS (Ei = 20\u2013120 meV) and HYSPEC (Ei = 13 meV)",
+    "source": "S. Calder et al., Phys. Rev. B 96, 184426 (2017), doi:10.1103/PhysRevB.96.184426; arXiv:1711.10393",
+    "quote_or_location": "p.4: \"The ordered magnetic moment is 2.8(1)\u03bcB/Ru ion... Fitting the intensity of a magnetic reflection... gave TN=117.0(8) K\"; \"E=19.5(7) meV for Ca3LiRuO6\"; \"We found exchange interactions of J1=2.1(5) meV and J2=1.1(5) meV for both Ca3LiOsO6 and Ca3LiRuO6 as producing the best fit.\" Figs. 2(f), 3(g)",
+    "access": "full_text",
+    "use_for": "exchange_constants"
+   },
+   {
+    "material": "Sr2YRuO6 (Ru5+ 4d3, quasi-fcc, monoclinic)",
+    "quantity": "Magnetic transition temperatures from neutron powder diffraction",
+    "value": "T_N1 = 32 K (partial long-range order of coupled AFM square layers, with short-range correlations); T_N2 = 24 K (full type-I AFM order). Magnetometry on another sample gives components near 32 K and 27 K (PRB 78, 024432).",
+    "conditions": "Polycrystalline neutron powder diffraction",
+    "source": "E. Granado, J. W. Lynn, R. F. Jardim, M. S. Torikachvili, Phys. Rev. Lett. 110, 017202 (2013), doi:10.1103/PhysRevLett.110.017202; arXiv:1209.0026",
+    "quote_or_location": "Abstract: \"coexisting with short-range correlations below T{N1}=32 K\"; \"A second transition to a fully ordered AFM state below T{N2}=24 K is observed.\"",
+    "access": "abstract",
+    "use_for": "tc_magnetic"
+   },
+   {
+    "material": "LaCrO3 (Cr3+, G-type AFM, Pbnm)",
+    "quantity": "N\u00e9el temperature (cited); powder INS magnetic signal",
+    "value": "T_N ~291 K (cited value). No exchange constant was extracted from INS: at 175 K the LaCrO3 low-Q and high-Q powder spectra show no significant difference, while YCrO3 (T_N ~140 K) has a magnon van Hove peak near 20 meV.",
+    "conditions": "Polycrystalline, time-of-flight INS at ILL (\u03bb = 2.4 \u00c5); T_N cited from Dogra et al.",
+    "source": "M. K. Gupta et al., J. Phys.: Condens. Matter 32, 505402 (2020), doi:10.1088/1361-648X/abb547; arXiv:2004.01731",
+    "quote_or_location": "Text: \"compounds (TN(YCrO3)[29] ~140 K and TN(LaCrO3)[50] ~291 K)\"; \"LaCrO3, we do not observe any significant difference between the low- and high-Q data at 175 K (T N~291\"; YCrO3 \"significant contribution by magnon excitations at about 20 meV\"",
+    "access": "full_text",
+    "use_for": "tc_magnetic"
+   }
+  ],
+  "notes": "I collected 14 items. Six are full_text (read in PDFs saved by WebFetch and viewed with Read/pdftotext), three are abstract-only and five are secondhand. Read this before using any item:\n\n1. The best ordering calibration is Sr2FeMoO6 (Shimada et al. 2003). It gives S(T) at equilibrium above 1150 C, a kinetic regime below it, S(t) at 1150 C, extrapolated order-disorder T_c of 1800\u20132100 C, and T_C rising linearly with S. The S values per temperature are read off Fig. 1(a) and are approximate.\n\n2. Ca2CrRuO6 (Solaiappan et al., J. Mater. Chem. C 13, 22384 (2025)) is the only direct ordering data I found for the target family: ~20% antisite, T_C ~195 K, compensation ~180 K. These numbers come from a search-engine summary of the RSC abstract, which returned 403, so check the paper before calibrating on them.\n\n3. La2CoMnO6 has an order-disorder temperature of ~1125 C, blocked below ~1000 C (Ky\u00f4men et al., Chem. Mater. 15, 4798 (2003)). I only saw this quoted in Galceran et al. (APL 2014).\n\n4. Sr2CrOsO6: under 0.1% antisite after 1273 K for 2 days. This is a \u0394Z = 2 Cr3+/Os5+ d3 counterpart that ends up almost fully ordered.\n\n5. The Vasala & Karppinen rule could not be read in the original (sciencedirect 403). It is quoted from two arXiv reviews. Cr3+/Ru5+ is \u0394Z = 2, and \u0394r \u2248 0.05 \u00c5 from Shannon radii (my calculation, not from the sources) is below the quoted 0.1 \u00c5 threshold, which predicts partial order. Woodward, Hoffmann & Sleight, J. Mater. Res. 9, 2118 (1994), \"Order-disorder in A2M3+M5+O6 perovskites\", is the most directly relevant paper (it covers synthesis vs annealing temperature and kinetic vs thermodynamic control), but it has no accessible abstract or full text.\n\n6. Exchange constants: Cr2O3 shells J1\u2013J5 come from the Alaei et al. INS dataset, which restates Samuelsen 1970. It uses J\u0303 = J\u00b7S^2 with unit vectors, pairs counted once and negative meaning AFM. The dataset also gives a ready calibration: classical MC T_N 194 K, 323 K after the (S+1)/S factor, against 308 K measured. Ru5+: Ba2YRuO6 J = 21.85 K (\u22481.88 meV, NN fcc, H = +J S\u00b7S, S = 3/2) plus small K and J_bq, T_N \u2248 37 K. Ca3LiRuO6 J1 = 2.1(5) meV and J2 = 1.1(5) meV, T_N = 117 K, from extended Ru\u2013O\u2013O\u2013Ru superexchange, so it is a different geometry. Check sign and double-counting conventions before mixing these.\n\n7. Gaps:\n- No INS-fitted exchange constant for LaCrO3 was found. Gupta et al. 2020 saw no clear magnon signal at 175 K.\n- The ambient-pressure T_N and model in Zhou et al., PRL 106, 057201 (2011) (LaCrO3 neutron diffraction under pressure) are not accessible.\n- Sr2YRuO6 J1\u2013J2 from INS (Disseler et al., PRB 93, 140407(R) (2016); bandwidth ~8 meV per a search snippet) was not accessible.\n- No order-vs-anneal data was found for Sr2CrReO6. A search snippet gives a typical 10\u201320% Cr/Re antisite, but I could not identify the source, so I left it out.\n- Several hosts failed to resolve and would need to be allowed in network settings: ar5iv.arxiv.org, par.nsf.gov, link.aps.org, www.nist.gov, core.ac.uk and aaltodoc.aalto.fi. pubs.rsc.org and sciencedirect returned 403 on these pages.\n\n8. No values from DFT are included as data. The two derived numbers are labelled as my own: the per-pair Cr2O3 J (J\u0303 divided by S^2) and the Cr3+/Ru5+ \u0394r.",
+  "verdicts": [
+   {
+    "index": 0,
+    "verdict": "confirmed",
+    "evidence": "Read the arXiv:cond-mat/0309393 text (pdftotext) and rendered Fig. 1(a). The quoted passage is on p.5 word for word. The synthesis details match: SrCO3/Fe2O3/MoO3 calcined at 900 C for 15 h, Fe-grain getter, evacuated quartz ampoule, 50 h at 900\u20131300 C. So do O content 6.00\u00b10.03 (checked on the 900/1000/1150 C samples), I4/m, and S\u2261(\u03c9Fe\u2212xFe)/(1\u2212xFe). The plotted points read ~0.64, ~0.735, ~0.745, ~0.875, ~0.915, ~0.915, ~0.88, ~0.83 at 900, 1000, 1100, 1125, 1150, 1200, 1250, 1300 C. That agrees with the extraction to within reading error. pO2 in the ampoule is 1e-10 to 1e-16 atm across this range."
+   },
+   {
+    "index": 1,
+    "verdict": "confirmed",
+    "evidence": "The p.5\u20136 text says 'ca. 2100 oC for the Bragg-Williams approximation and ca. 1800 oC for Cowley's approximation' and 'Neither of the two (low order) approximations works perfectly... leaving the order of the present order-disorder phase transition unclear.' In Fig. 1(b) the BW curve reaches S=0 at ~2100 C and the Cowley curve at ~1750\u20131800 C. They are fitted to the filled (equilibrium) points at 1150\u20131300 C, so these are extrapolations, not measurements."
+   },
+   {
+    "index": 2,
+    "verdict": "confirmed",
+    "evidence": "The text gives S = 0.83 after 4 h at 1150 C, S linear in t^1/2 after 16 h ('as expected for a diffusion-controlled process'), and S = 0.95 after 150 h (Fig. 2 reads 0.825 at 4 h and ~0.946 at 150 h). It also says 'With increasing S, TC increases linearly'. Fig. 4 reads TC \u2248 402 K at S=0.825, \u2248413.5 at 0.89, \u2248418 at 0.913, \u2248425.5 at 0.94 and \u2248421.5 at 0.945, with \u00b15 K bars. It also shows a separate Monte Carlo line, offset ~15\u201320 K higher. Ms = 4S is 'reasonable agreement', and the record Ms is 3.7\u20133.9 \u03bcB (tsyn \u2265 36 h at 1150 C). One caveat: the text says TC was measured on 'some of the samples (varying Tsyn, tsyn = 50 hours)', not specifically on the 1150 C 4\u2013150 h series, so the conditions field mixes the two series."
+   },
+   {
+    "index": 3,
+    "verdict": "confirmed",
+    "evidence": "The arXiv:1407.2072 text (APL 105, 242401 (2014), Galceran et al.) says: 'Co/Mn ordering temperature is around 1125\u00baC and the ordering process is blocked below 1000\u00baC due to extremely large relaxation times [3].' Ref. [3] is T. Ky\u00f4men, R. Yamazaki, M. Itoh, Chem. Mater. 15, 4798 (2003). Later the paper repeats that ordering is 'blocked below 1000\u00baC [3]'. This is confirmed as a secondhand statement only; I did not read the original Ky\u00f4men paper."
+   },
+   {
+    "index": 4,
+    "verdict": "confirmed",
+    "evidence": "The arXiv:0705.0336 text (PRB 75, 020404(R) (2007)) gives: SrO2, CrO2 and Os metal 'at 1273 K in evacuated quartz tubes'; 'heated at 1273 K for 2 days'; then oxygen flow at 673 K overnight; 'The antisite disorder is negligible below 0.1%'; E9 at BER II, \u03bb = 1.7971 \u00c5; abstract 'Curie-temperature of 725 K'. One note: the DOI on the arXiv record is 10.1103/PhysRevB.75.179901 (an erratum). The original article DOI 10.1103/PhysRevB.75.020404 matches the cited journal reference."
+   },
+   {
+    "index": 5,
+    "verdict": "plausible",
+    "evidence": "Crossref confirms the paper exists: 'Spin\u2013phonon coupling and antisite disorder in ferrimagnetic double perovskite Ca2CrRuO6', L. Solaiappan, P. K. Behera, M. Jakub\u010din, I. \u0160korv\u00e1nek, S. C. Roy, S. P. Nagappan Nair, J. Mater. Chem. C 13(44), 22384\u201322396, doi:10.1039/D5TC02498F. Crossref has only the first abstract sentence, and the RSC page returns 403. An independent web search snippet of the RSC abstract gives monoclinic P21/n, 'partial antisite disorder (\u223c20%)', 'ferrimagnetic ordering at \u223c195 K arising due to the Cr3+\u2013O2\u2212\u2013Ru5+ interaction, with a compensation temperature (Tcomp) of \u223c180 K', and a small net moment of ~0.099 \u03bcB/f.u. I could not see the sol-gel route or the anneal temperature."
+   },
+   {
+    "index": 6,
+    "verdict": "confirmed",
+    "evidence": "The arXiv:0910.1108 text (DOI 10.1103/PhysRevB.80.134424) gives the growth conditions: ordered at 800 oC/800 mTorr, disordered at 500 oC/300 mTorr, admixture at 800 oC/300 mTorr. It reports a transition at ~138 K for the disordered films, a 'single ferromagnetic-to-paramagnetic transition at 275 K' for the ordered films, and 'two magnetic transition temperatures at ~140 K and ~295 K' for the admixture. The intro gives bulk values of ordered ~300 K and mixed ~150 K and ~300 K."
+   },
+   {
+    "index": 7,
+    "verdict": "plausible",
+    "evidence": "arXiv:2108.12498 is confirmed as quoted. Its ref. 7 is Vasala & Karppinen, Prog. Solid State Chem. 43, 1 (2015), and its ref. 91 is N. Das et al., J. Solid State Chem. 229, 97 (2015), which supports the 0.1 \u00c5 / \u0394ZB\u22652 statement. arXiv:2304.06951 Sec. 2.1.2.2 does say \u0394ZB<2 disordered, \u0394ZB>2 ordered, and 'the Madelung energy of ordering is proportional to \u2206ZB^2'. However, its refs [15], [37], [45] are King & Woodward (J. Mater. Chem. 2010), Anderson et al. (Prog. Solid State Chem.) and Woodward, Hoffmann & Sleight (J. Mater. Res. 1994), not Vasala & Karppinen, which is ref [16] there. The \u0394ZB^2 Madelung statement cites Rosenstein & Schor (1963) and Saltzman & Schor (1965) (refs [51], [52]). The rule is consistent across both reviews, but the record's attribution of the 2304.06951 refs to Vasala & Karppinen is wrong. The '~1000 compounds' figure and the review text itself were not seen (the OpenAlex record has no abstract)."
+   },
+   {
+    "index": 8,
+    "verdict": "confirmed",
+    "evidence": "arXiv:2504.15764 (doi:10.1038/s41597-025-06099-x) Eq. (1) is H = \u2212(1/2)\u03a3 J\u0303ij \u015ci\u00b7\u015cj, with J\u0303 'obtained by rescaling Jij by S^2'. Table A1 has the row 'Cr2 O3 [63] 308[63] 194 323.3 3/2 5.0'. Ref. [63] is Samuelsen et al., Physica 48, 13 (1970). The GitHub README (malaei/Magnetic_data, INS_SW_MC/Compounds/Cr2O3) lists shells 2.651964/2.890037/3.426828/3.652598/4.147944 \u00c5 with J = \u221233.867, \u221215.363, \u22120.351, +0.076, \u22120.855 meV, plus T_exp 308.0, T_MC 194.0, T*_MC 323.33, S = 1.5, error 4.97%. The arithmetic checks out: 33.867/2.25 = 15.05 meV and 15.363/2.25 = 6.83 meV. Samuelsen 1970 was not read directly."
+   },
+   {
+    "index": 9,
+    "verdict": "confirmed",
+    "evidence": "arXiv:2301.11395 Table I (J, K, Jbq in K; A in meV) gives Ba2YRuO6 21.85(3), 0.39(1), 1.32(2), A = 0.97(3) and Ba2LuRuO6 22.27(4), 0.36(2), 1.17(3), A = 2.25(5). 21.85 K = 1.883 meV. The text gives H = J \u03a3 Si\u00b7Sj + K \u03a3 Si^\u03b3 Sj^\u03b3 (antiferromagnetic J>0), TN \u2248 37 K for both, \u03b8 \u223c \u2212500 K, and moments 2.56(2) and 2.43(2) \u03bcB per Ru. It also gives ~8 g samples, SEQUOIA with Ei = 62 and 11.8 meV at T \u2248 5 K, a cutoff of magnetic signal above \u223c14 meV, an observed \u22482.8 meV gap, and a 3-q structure fitted with renormalized LSWT in SpinW."
+   },
+   {
+    "index": 10,
+    "verdict": "confirmed",
+    "evidence": "The arXiv:1304.3649 abstract (PRB 88, 024418) gives \u0398CW = \u2212522 K, a \u223c5 meV spin gap near [100] below TN = 36 K, and spin waves 'extending to \u223c14 meV'. The instrument is SEQUOIA at SNS. One caveat on T* = 47 K: the abstract calls it 'purported short-range order' from earlier work, but this paper's own data are described as 'the transition to long-range order occurring at T* = 47 K'. So 'short-range order onset' is the prior literature's label, not this paper's conclusion."
+   },
+   {
+    "index": 11,
+    "verdict": "confirmed",
+    "evidence": "The arXiv:1711.10393 text (PRB 96, 184426) gives the ordered moment 2.8(1) \u03bcB/Ru, TN = 117.0(8) K, band top E = 19.5(7) meV (17.3(5) meV for the Os analogue), and no spin gap at 0.3 meV resolution (HYSPEC, Ei = 13 meV; ARCS Ei = 20/50/80/120 meV; HB-2A NPD). It also has: 'J1=2.1(5) meV and J2=1.1(5) meV for both Ca3LiOsO6 and Ca3LiRuO6'; 'report J exchange values rather than SJ' with S = 3/2; H = \u03a3 Jij Si\u00b7Sj + HA; and '\u03b8 = \u2212157 K... extracted \u03b8CW = 260 K'. The trade-off ranges are shown in Figs. 2(f)/3(g). The space group R-3c (#167) is also in the text."
+   },
+   {
+    "index": 12,
+    "verdict": "confirmed",
+    "evidence": "The arXiv:1209.0026 abstract (PRL 110, 017202) says 'short-range correlations below TN1 = 32 K' and 'fully ordered AFM state below TN2 = 24 K'. The 32 K / 27 K magnetometry values match the abstract of Singh & Tomy, arXiv:0802.2953 (PRB 78, 024432): 'TM1 ~ 32K and TM2 ~ 27K'. Note that Granado et al. themselves cite that work as 'two phase transitions, at \u223c30 K and \u223c26 K [5]'."
+   },
+   {
+    "index": 13,
+    "verdict": "confirmed",
+    "evidence": "The arXiv:2004.01731 text (JPCM 32, 505402) says: '(TN(YCrO3)[29] ~140 K and TN(LaCrO3)[50] ~291 K)'. Ref. [50] is Dogra et al., PRB 63, 224104 (2001). It also says 'LaCrO3, we do not observe any significant difference between the low- and high-Q data at 175 K', and YCrO3 shows 'significant contribution by magnon excitations at about 20 meV' (a van Hove singularity ~20 meV). The instrument is IN4C at ILL with \u03bb = 2.4 \u00c5 (14.2 meV). No exchange constants are extracted for LaCrO3."
+   }
+  ]
+ },
+ {
+  "key": "lacro3_cr2o3_pes",
+  "items": [
+   {
+    "material": "LaCrO3 (MBE epitaxial film, x=0 end member of La1-xSrxCrO3)",
+    "quantity": "Binding energy of valence-band feature C (occupied Cr 3d t2g majority band, top of valence band), relative to the Fermi level",
+    "value": "~1.5 eV below E_F (feature centroid)",
+    "conditions": "Monochromatic Al Kalpha XPS (hv = 1486.6 eV), room temperature, epitaxial film, orthorhombic Pbnm perovskite, G-type AFM; spectra referenced to the Fermi level (Au foil). The insulator's E_F lies inside the gap, so the energy below the VBM is smaller than 1.5 eV.",
+    "source": "K.H.L. Zhang et al., Phys. Rev. B 91, 155129 (2015), DOI 10.1103/PhysRevB.91.155129, arXiv:1502.01404",
+    "quote_or_location": "\"The VB spectrum for LCO consists of three features labeled A at ~ 6 eV, B at ~ 3.2 eV and C centered at ~ 1.5 eV. ... feature C is dominated by the occupied Cr 3d t2g orbital in a high-spin configuration with a minor admixture of O 2p character.\" (Sec. on Fig. 6a); \"All XPS spectra are referenced to the Fermi level.\"",
+    "access": "full_text",
+    "use_for": "pes_cr_t2g_position"
+   },
+   {
+    "material": "LaCrO3 (MBE epitaxial film)",
+    "quantity": "O 2p-derived valence-band peaks: A (main, mostly O 2p bonding with Cr 3d hybridization) and B (O 2p non-bonding), plus their separation from Cr t2g feature C",
+    "value": "A ~6 eV, B ~3.2 eV below E_F. Derived separations: C to A ~4.5 eV; C to B ~1.7 eV",
+    "conditions": "Al Kalpha XPS, hv = 1486.6 eV, room temperature, Fermi-level referenced",
+    "source": "K.H.L. Zhang et al., Phys. Rev. B 91, 155129 (2015), DOI 10.1103/PhysRevB.91.155129, arXiv:1502.01404",
+    "quote_or_location": "\"feature A is mostly O 2p derived with a minor Cr 3d contribution arising from O 2p-Cr 3d hybridization. Feature B is O 2p non-bonding derived\" (text discussing Fig. 6a). Separations are differences of the quoted centroids.",
+    "access": "full_text",
+    "use_for": "pes_cr_t2g_position"
+   },
+   {
+    "material": "LaCrO3 (bulk polycrystalline sample)",
+    "quantity": "Valence-band XPS peak positions: Cr 3d feature, O 2p shoulder, and main peak; photon-energy dependence of the Cr feature",
+    "value": "Cr d peak ~1.5 eV; shoulder (non-bonding O 2p) ~4.5 eV; most intense peak (bonding Cr d-O p) ~6 eV binding energy. The 1.5 eV feature weakens relative to the 6 eV peak as photon energy decreases. Derived separation Cr peak to shoulder ~3.0 eV, Cr peak to main peak ~4.5 eV",
+    "conditions": "X-ray photoemission (XP) valence band; also variable photon energy. Binding-energy scale as in paper (Fermi-level referenced, standard for this group). Room temperature",
+    "source": "D.D. Sarma, N. Shanthi, P. Mahadevan, Phys. Rev. B 54, 1622 (1996), DOI 10.1103/PhysRevB.54.1622, arXiv:cond-mat/9611103",
+    "quote_or_location": "\"The experimental spectrum exhibits the most intense peak at about 6 eV with a shoulder at about 4.5 eV binding energy. Another peak is clearly observed at about 1.5 eV binding energy. The spectral intensity of this feature relative to the most intense peak at 6 eV is found to become weaker with decreasing photon energy.\" (Results, Fig. 1a)",
+    "access": "full_text",
+    "use_for": "pes_cr_t2g_position"
+   },
+   {
+    "material": "LaCrO3",
+    "quantity": "Experimental test of LSDA: how far plain LSDA places the occupied Cr d (t2g majority) feature from its measured XPS position",
+    "value": "LSDA puts the Cr d feature about 0.9 eV too low in binding energy (too shallow) compared with the measured ~1.5 eV; the O 2p peaks at ~4.5 and ~6 eV are reproduced well",
+    "conditions": "Experimental XPS compared with LSDA-LMTO-ASA calculation for the real G-AFM Pbnm structure (Fig. 1a)",
+    "source": "D.D. Sarma, N. Shanthi, P. Mahadevan, Phys. Rev. B 54, 1622 (1996), DOI 10.1103/PhysRevB.54.1622, arXiv:cond-mat/9611103",
+    "quote_or_location": "\"However, the energy position of the Cr d related feature near 1.5 eV is underestimated by about 0.9 eV in the calculation, though the spectral shape, intensity and width appear to be reasonably well described.\" (Results, Fig. 1a)",
+    "access": "full_text",
+    "use_for": "pes_cr_t2g_position"
+   },
+   {
+    "material": "LaCrO3 / La0.9Sr0.1CrO3",
+    "quantity": "Inverse photoemission (BIS): feasibility for LaCrO3, and t2g-down to eg-down splitting in the unoccupied states",
+    "value": "No BIS spectrum could be recorded for LaCrO3 because of charging; BIS was measured on La0.9Sr0.1CrO3 instead. t2g-down to eg-down separation ~2.5 eV; La 4f peak ~8.5 eV",
+    "conditions": "Bremsstrahlung isochromat spectroscopy on La0.9Sr0.1CrO3, compared with calculation",
+    "source": "D.D. Sarma, N. Shanthi, P. Mahadevan, Phys. Rev. B 54, 1622 (1996), DOI 10.1103/PhysRevB.54.1622, arXiv:cond-mat/9611103",
+    "quote_or_location": "\"It was not possible to record the BI spectrum of LaCrO3 due to severe charging problem arising from the wide band gap insulating state of the compound.\" ... \"The energy separation between the t2g\u2193 and eg\u2193 states is about 2.5 eV\" (Figs. 2, 3)",
+    "access": "full_text",
+    "use_for": "gap"
+   },
+   {
+    "material": "LaCrO3 (and La1-xSrxCrO3)",
+    "quantity": "Charge-excitation gap from combined photoemission and inverse photoemission, plus Cr 2p cluster-fit parameters",
+    "value": "Gap ~2.8 eV (PES+IPES). Cluster-model fit: U_dd = 5.0 eV, Delta = 5.5 eV, intra-atomic exchange ~0.7 eV, crystal-field splitting ~2.0 eV",
+    "conditions": "Photoemission and inverse photoemission on bulk samples; Cr 2p core-level cluster analysis",
+    "source": "K. Maiti and D.D. Sarma, Phys. Rev. B 54, 7816 (1996), DOI 10.1103/PhysRevB.54.7816",
+    "quote_or_location": "Abstract: \"The results show that LaCrO3 is close to the Mott-Hubbard insulating regime with a gap of about 2.8 eV. Analysis of Cr 2p core-level spectrum suggests that the intra-atomic Coulomb interaction strength and the charge-transfer energy to be 5.0 and 5.5 eV, respectively.\"",
+    "access": "abstract",
+    "use_for": "gap"
+   },
+   {
+    "material": "LaCrO3 (MBE epitaxial films, strained)",
+    "quantity": "Optical absorption features and their assignments (measured spectra, assigned with TDDFT)",
+    "value": "Intra-Cr t2g-eg at 2.7 and 3.6 eV; inter-Cr t2g-t2g at 4.4 eV; O 2p to Cr 3d charge transfer from ~5 eV (strain-sensitive)",
+    "conditions": "Optical absorption / spectroscopic ellipsometry on G-AFM LaCrO3 films, visible to UV (up to ~5 eV), with embedded-cluster TDDFT including thermal disorder",
+    "source": "P.V. Sushko et al., Phys. Rev. Lett. 110, 077401 (2013), DOI 10.1103/PhysRevLett.110.077401",
+    "quote_or_location": "Abstract: \"the four most prominent low-energy absorption features are due to intra-Cr t2g-eg (2.7, 3.6 eV), inter-Cr t2g-t2g (4.4 eV), and interion O 2p-Cr 3d (from ~5 eV) transitions\"",
+    "access": "abstract",
+    "use_for": "gap"
+   },
+   {
+    "material": "LaCrO3 (MBE films)",
+    "quantity": "Lowest gap (intra-Cr d-d) and O 2p to Cr 3d charge-transfer gap",
+    "value": "2.8 eV (d-d); charge-transfer gap 4.7 to 5.0 eV depending on strain",
+    "conditions": "Optical data on MBE films, as summarised by Zhang et al. from Sushko et al. PRL 2013",
+    "source": "Original: P.V. Sushko et al., Phys. Rev. Lett. 110, 077401 (2013), DOI 10.1103/PhysRevLett.110.077401; quoted in K.H.L. Zhang et al., PRB 91, 155129 (2015), arXiv:1502.01404",
+    "quote_or_location": "Zhang et al. intro: \"LCO deposited by molecular beam epitaxy (MBE) exhibits a gap of 2.8 eV arising from intra-Cr d-d transitions, and that the O 2p-Cr 3d charge-transfer gap is between 4.7 and 5.0 eV, depending on strain.19\"",
+    "access": "secondhand",
+    "use_for": "gap"
+   },
+   {
+    "material": "LaCrO3 (epitaxial films on SrTiO3 and LSAT)",
+    "quantity": "Optical band gap from the lowest oscillator E1 (assigned to Cr t2g to eg d-d) in the ellipsometric sigma1(omega)",
+    "value": "3.65 eV (on SrTiO3, tensile); 3.39 eV (on LSAT, compressive)",
+    "conditions": "Spectroscopic ellipsometry (J.A. Woollam M-2000), room temperature, Lorentzian fit (E1, E2, E3). E2 and E3 assigned to O 2p to Cr t2g and O 2p to Cr eg charge transfer",
+    "source": "Sharma et al., Appl. Phys. Lett. 119, 071902 (2021), DOI 10.1063/5.0058678, arXiv:2105.02941",
+    "quote_or_location": "\"As marked in Figs. 5(a) and 5(b), the band gaps of the LCO film on STO and LSAT are 3.65 and 3.39 eV, respectively\"; \"E1 corresponds to the d-d transition between the occupied t2g to the unoccupied eg states of Cr 3d orbitals\" (Fig. 5)",
+    "access": "full_text",
+    "use_for": "gap"
+   },
+   {
+    "material": "LaCrO3 (bulk)",
+    "quantity": "Optical gap (Arima-Tokura-Torrance), noted as near the Mott to charge-transfer crossover",
+    "value": "3.4 eV",
+    "conditions": "Optical reflectivity/conductivity on bulk RCrO3; the abstract puts the Mott to CT crossover around M = Cr",
+    "source": "T. Arima, Y. Tokura, J.B. Torrance, Phys. Rev. B 48, 17006 (1993), DOI 10.1103/PhysRevB.48.17006; value quoted in Phys. Rev. B 101, 165117 (2020), arXiv:1905.08328, Table VIII",
+    "quote_or_location": "arXiv:1905.08328: \"AFM-G LaCrO3, an AFM insulator with an optical band gap of 3.4 eV as reported by Arima et al\"; Table VIII Expt. Eg = 3.4 (2.4 in brackets for the Sushko reinterpretation). Arima abstract: \"The crossover of the gap nature from the Mott type to charge-transfer (CT) type with increasing atomic number of M is observed to occur around M=Cr.\"",
+    "access": "secondhand",
+    "use_for": "gap"
+   },
+   {
+    "material": "Cr2O3 (single crystal, (10-12) surface)",
+    "quantity": "Orbital character of the highest-lying valence-band states from Cr 3p to 3d resonant photoemission",
+    "value": "Qualitative: the top-of-valence-band states resonate strongly at the Cr 3p to 3d threshold (Cr 3d character, Mott-Hubbard-like); weaker resonance in the O 2p region shows Cr 3d-O 2p hybridization. No peak energy given in the abstract",
+    "conditions": "Synchrotron resonant photoemission across the Cr 3p to 3d threshold (hv ~40-50 eV range), stoichiometric single-crystal surface",
+    "source": "X. Li, L. Liu, V.E. Henrich, Solid State Commun. 84, 1103 (1992)? (journal volume and page not verified); DOI 10.1016/0038-1098(92)90694-5",
+    "quote_or_location": "Abstract: \"A strong resonant enhancement of the highest-lying valence-band states is observed across the Cr 3p \u2192 3d excitation threshold. ... we conclude that Cr2O3 is a Mott-Hubbard insulator. Cr 3d - O 2p hybridization is evidenced by the presence of the similar, but weaker, resonant enhancement in the O 2p valence-band region.\"",
+    "access": "abstract",
+    "use_for": "pes_cr_t2g_position"
+   },
+   {
+    "material": "Cr2O3",
+    "quantity": "Cr 3d peak position in the valence-band photoemission spectrum",
+    "value": "Centered around -2 eV (binding energy ~2 eV, Fermi-level referenced)",
+    "conditions": "PES of Cr2O3 from J.-H. Park PhD thesis (Univ. Michigan, 1994), cited as a reference when assigning the Cr 3d peak at ~-2 eV in (V1-xCrx)2O3; that assignment was confirmed with Cr 2p to 3d RESPES",
+    "source": "S.-K. Mo et al., Phys. Rev. B 74, 165101 (2006), DOI 10.1103/PhysRevB.74.165101, arXiv:cond-mat/0608380 (citing J.-H. Park, Ph.D. thesis, Univ. of Michigan, 1994)",
+    "quote_or_location": "\"The spectrum of (V1-xCrx)2O3 also shows a small peak centered at \u2248 -2 eV. We identify this as emission from Cr 3d, since the intensity of this peak is highly enhanced for a RESPES measurement made at the Cr 2p \u2192 3d edge and the PES spectrum of Cr2O3 shows a Cr 3d peak centered around -2 eV35.\"",
+    "access": "secondhand",
+    "use_for": "pes_cr_t2g_position"
+   },
+   {
+    "material": "Cr2O3",
+    "quantity": "Experimental band gap, and the measured XPS valence-band line shape (sharp Cr t2g peak split off from the O 2p band)",
+    "value": "Gap 3.4 eV. XPS shows a sharp, narrow low-binding-energy peak separated by a (pseudo)gap from the rest of the valence band (LSDA+U with U = 4 eV, J = 0.58 eV reported to reproduce it)",
+    "conditions": "Gap: literature value quoted by Shi et al. XPS: R. Zimmermann, P. Steiner, S. H\u00fcfner, J. Electron Spectrosc. Relat. Phenom. 78, 49 (1996), DOI 10.1016/S0368-2048(96)80024-7; T. Uozumi et al., JESRP 83, 9 (1997), DOI 10.1016/S0368-2048(96)03063-0 (volume and page from citation, not verified)",
+    "source": "S. Shi, A.L. Wysocki, K.D. Belashchenko, Phys. Rev. B 79, 104404 (2009), DOI 10.1103/PhysRevB.79.104404, arXiv:0810.3938",
+    "quote_or_location": "\"The band gap of 3.07 eV is somewhat smaller than the experimental value of 3.4 eV ... the density of states shown in Fig. 2 is in excellent agreement with X-ray photoemission data27,28. Namely, the sharp and narrow peak at low binding energies separated by a (pseudo)gap from the rest of the valence band is very well reproduced.\"",
+    "access": "secondhand",
+    "use_for": "gap"
+   },
+   {
+    "material": "Cr3+ (d3) dilute in CrxV1-xO2 epitaxial films (local Cr3+ reference; Cr L-edge XAS matches Cr2O3)",
+    "quantity": "Cr 3d partial spectrum from Cr 2p-3d resonant PES (on minus off resonance)",
+    "value": "Single peak at 1.6 eV binding energy (Cr3+ 3d localized at 1.5-1.8 eV)",
+    "conditions": "Cr 2p-3d RESPES, hv = 577.7 eV on resonance and 573.9 eV off resonance, x = 0.08 film, T = 360 K (metallic host, so referenced to the true E_F). O 2p states at 3-10 eV",
+    "source": "D. Shiga et al., Phys. Rev. B 108, 045112 (2023), DOI 10.1103/PhysRevB.108.045112, arXiv:2211.14146",
+    "quote_or_location": "Supplemental Sec. III / Fig. S4(b): \"The Cr-3d spectrum exhibits a prominent single peak at a binding energy of 1.6 eV for the HT metallic phase. ... their 3d states are localized at binding energies of 1.5\u20131.8 eV.\"",
+    "access": "full_text",
+    "use_for": "pes_cr_t2g_position"
+   },
+   {
+    "material": "YCrO3 (ultra-thin epitaxial film on LSAT(001))",
+    "quantity": "Cr valence (XPS) and multiplet-fit charge-transfer and Coulomb parameters (no valence-band PES reported)",
+    "value": "Cr 2p3/2 ~576 eV, Cr 2p1/2 ~585.6 eV (pure Cr3+ at low growth O2 pressure). Cluster fit to Cr L-edge XAS: Delta = 2.5 eV, U_dd = 1.0 eV",
+    "conditions": "Monochromatic Al Kalpha XPS (1486.6 eV, ~450 meV resolution); polarization-dependent Cr L3,2 XAS at ALS; atomic multiplet cluster calculation",
+    "source": "B. Pal et al., Appl. Phys. Lett. 112, 2018 (page not verified), DOI 10.1063/1.5029977, arXiv:1804.08579",
+    "quote_or_location": "\"main peaks at binding energies of \u223c 576 eV and \u223c 585.6 eV, characteristic of the 2p3/2 and 2p1/2 doublet feature of Cr3+\"; \"large positive charge transfer energy (\u2206=2.5 eV) ... compared to the Coulomb correlation strength (Udd =1.0 eV)\" (Fig. 2, Fig. 4, Table)",
+    "access": "full_text",
+    "use_for": "other"
+   }
+  ],
+  "notes": "I found 15 items. The best-documented Cr3+ d3 benchmark is LaCrO3 (items 1-10). Cr2O3 is covered only by abstracts or second-hand quotes, and I found no YCrO3 valence-band photoemission at all. I did not search for Cr3+ perovskites free of SrCrO3 beyond these.\n\n**What the measurements say about the Cr t2g position**\n- In LaCrO3 the filled Cr t2g band is a separate peak at the top of the valence band, about 1.5 eV below E_F. Two independent XPS studies agree on this (Zhang 2015 films; Sarma 1996 bulk).\n- The insulator's E_F sits inside the gap, so the peak centroid is at most about 1.5 eV below the valence-band edge, and probably less. Neither paper gives a numerical edge position. One could be read from Fig. 6a of arXiv:1502.01404 (PDF available), but I did not read it off.\n- The Cr peak sits about 4.5 eV above the main O 2p peak (~6 eV) in both studies. Its separation from the non-bonding O 2p feature is less certain: about 1.7 eV in Zhang (feature at 3.2 eV) versus about 3.0 eV in Sarma (shoulder at 4.5 eV).\n- Cr2O3 points the same way. Resonant photoemission shows the top-of-band states are Cr 3d, the Cr 3d peak is at about 2 eV binding energy, and XPS shows a sharp peak split off from the O 2p band.\n- Dilute Cr3+ in a metallic host (VO2) gives a resonant-photoemission Cr 3d peak at 1.6 eV below the true E_F (localized at 1.5-1.8 eV).\n\n**Implication for your methods.** The data favour a Cr t2g band that forms or sits close to the valence-band top, about 1.5 eV below E_F and about 4.5 eV above the main O 2p peak. A Cr t2g centroid 3.5 eV below the valence-band edge, deep inside the O 2p band, is not what the LaCrO3 and Cr2O3 spectra show. If Ru t2g states form the top of the valence band in Sr2CrRuO6 or Ca2CrRuO6, the right comparison is the Cr t2g to O 2p separation, not the distance from the band edge.\n\nThere is a counterweight: Sarma 1996 found plain LSDA puts the Cr d peak about 0.9 eV too shallow, and Zhang 2015 found PBEsol+U with U = 3 eV best matched their spectra. So some correction to plain GGA is supported, but not one that pushes the Cr band deep into the O 2p band. Zhang's U = 3 eV comparison and the Ong et al. PRB 77, 073102 (2008) argument (adding U worsens the LaCrO3 XPS match, quoted second-hand in arXiv:1905.08328) are DFT results, so I left them out of the items.\n\n**Gaps**\n- PES+IPES gap for LaCrO3: about 2.8 eV (Maiti & Sarma 1996, abstract only).\n- Optical, LaCrO3 films: lowest features at 2.7 and 3.6 eV are intra-Cr t2g to eg, and O 2p to Cr 3d charge transfer starts near 5 eV (4.7-5.0 eV depending on strain). Ellipsometry gives an E1 edge of 3.39-3.65 eV depending on strain.\n- Optical, bulk LaCrO3: 3.4 eV (Arima 1993, quoted second-hand).\n- Cr2O3: 3.4 eV (second-hand, Shi et al. 2009).\n- No combined PES+IPES gap could be measured on undoped LaCrO3 because the sample charges. The BIS data are on La0.9Sr0.1CrO3.\n\n**Access problems**\n- These hosts are blocked in this session: link.aps.org, pnnl.gov, discovery.ucl.ac.uk. ScienceDirect and RSC full text returned 403.\n- So I could not read the Cr2O3 papers that probably hold the key numbers:\n  - Zimmermann, Steiner & H\u00fcfner, JESRP 1996 (PES/BIS/EELS), DOI 10.1016/S0368-2048(96)80024-7.\n  - Li, Henrich, Saitoh & Fujimori, MRS Proc. 307, 205 (1993), DOI 10.1557/PROC-307-205.\n  - Arca et al., J. Mater. Chem. C 2017 (Cr2O3 valence band), DOI 10.1039/c7tc03545d.\n  - Chambers et al., PRL 107, 206802 (2011) (LaCrO3/SrTiO3 valence-band XPS and band edge), DOI 10.1103/PhysRevLett.107.206802.\n- These are the first to get if access becomes available. The Li 1992 volume and page and the Pal 2018 page were not checked and are flagged in the citations.\n\nAll numbers come from text I read, except where marked abstract or second-hand. I took no values from figures.",
+  "verdicts": [
+   {
+    "index": 0,
+    "verdict": "confirmed",
+    "evidence": "arXiv:1502.01404 full text: 'The VB spectrum for LCO consists of three features labeled A at ~ 6 eV, B at ~ 3.2 eV and C centered at ~ 1.5 eV ... feature C is dominated by the occupied Cr 3d t2g orbital in a high-spin configuration'; 'All XPS spectra are referenced to the Fermi level'; monochromatic Al Ka1 (1486.6 eV), 0.5 eV resolution, BE scale calibrated with polycrystalline Au foil in contact with film. PRB 91, 155129 (2015) metadata verified via OpenAlex. The orbital assignments come from DFT, not from the measurement."
+   },
+   {
+    "index": 1,
+    "verdict": "confirmed",
+    "evidence": "Same passage: A ~6 eV, B ~3.2 eV, C ~1.5 eV. 'DFT calculations reveal that feature A is mostly O 2p derived with a minor Cr 3d contribution arising from O 2p-Cr 3d hybridization. Feature B is O 2p non-bonding derived'. The separations (4.5 and 1.7 eV) follow by arithmetic. The assignments are DFT-based."
+   },
+   {
+    "index": 2,
+    "verdict": "confirmed",
+    "evidence": "arXiv:cond-mat/9611103: 'The experimental spectrum exhibits the most intense peak at about 6 eV with a shoulder at about 4.5 eV binding energy. Another peak is clearly observed at about 1.5 eV ... weaker with decreasing photon energy.' The assignments (4.5 eV non-bonding O p, 6 eV bonding Cr d-O p) are from the calculated DOS. Caveat: the arXiv text does not say whether the sample was polycrystalline or how the energy was referenced. It only calls these 'new results for the x-ray photoemission (XP) spectrum of LaCrO3'. So the 'bulk polycrystalline' and 'Fermi-level referenced' conditions are not verified."
+   },
+   {
+    "index": 3,
+    "verdict": "corrected",
+    "corrected_value": "LSDA underestimates the Cr d feature's binding energy by ~0.9 eV RELATIVE TO the main O 2p peak, so the Cr d to main-peak separation is too large by ~0.9 eV. This is not an absolute offset: the calculated spectra were rigidly shifted to line up their most intense peak with experiment.",
+    "evidence": "Quote confirmed: 'the energy position of the Cr d related feature near 1.5 eV is underestimated by about 0.9 eV in the calculation'. Methods, however, say: 'The calculated spectra were rigidly shifted in energy to align the most intense peak with that of the experiment correcting for the underestimation of the band gap'. So the good match at ~6 eV is built in by the alignment, and the 0.9 eV error is a relative one (Cr d vs O 2p main peak), not an absolute error against E_F. LSDA-LMTO-ASA with the real Pbnm structure and G-AFM order is confirmed."
+   },
+   {
+    "index": 4,
+    "verdict": "confirmed",
+    "evidence": "arXiv:cond-mat/9611103: 'It was not possible to record the BI spectrum of LaCrO3 due to severe charging problem arising from the wide band gap insulating state of the compound.' BIS was measured on La0.9Sr0.1CrO3. 'The energy separation between the t2g\u2193 and eg\u2193 states is about 2.5 eV and is an approximate measure of the total crystal field splitting'. Fig. 2 caption: 'intense La 4f peak at about 8.5 eV' (body text says 'near 8 eV'). Caveat: the eg\u2193 feature is 'barely seen' as an asymmetry near 6 eV and is identified with help from the calculation, so 2.5 eV is a calculation-aided estimate."
+   },
+   {
+    "index": 5,
+    "verdict": "confirmed",
+    "evidence": "Full abstract reconstructed from OpenAlex for PRB 54, 7816 (1996), 'Electronic structure of La1-xSrxCrO3', K. Maiti and D.D. Sarma: 'close to the Mott-Hubbard insulating regime with a gap of about 2.8 eV ... intra-atomic Coulomb interaction strength and the charge-transfer energy to be 5.0 and 5.5 eV ... intra-atomic exchange interaction strength and a crystal-field splitting of about 0.7 and 2.0 eV'. Caveat: the companion Sarma 1996 paper says LaCrO3 could not be measured by BIS because of charging, so the 2.8 eV PES+IPES gap may rest partly on Sr-doped data. Not checked."
+   },
+   {
+    "index": 6,
+    "verdict": "confirmed",
+    "evidence": "OpenAlex abstract of PRL 110, 077401 (2013), Sushko, Qiao, Bowden, Varga, Exarhos, Urban, Barton, Chambers: 'the four most prominent low-energy absorption features are due to intra-Cr t2g-eg (2.7, 3.6 eV), inter-Cr t2g-t2g (4.4 eV), and interion O 2p-Cr 3d (from ~5 eV) transitions ... latter type can be strongly affected by the lattice strain'. The measured range is up to ~5 eV, and the assignments come from TDDFT with thermal disorder. May & Kolpak (arXiv:1905.08328) describe the measurement as spectroscopic ellipsometry."
+   },
+   {
+    "index": 7,
+    "verdict": "confirmed",
+    "evidence": "arXiv:1502.01404 intro: 'LCO deposited by molecular beam epitaxy (MBE) exhibits a gap of 2.8 eV arising from intra-Cr d-d transitions, and that the O 2p-Cr 3d charge-transfer gap is between 4.7 and 5.0 eV, depending on strain.19'. This is a secondhand quote. The Sushko abstract itself gives the lowest t2g-eg feature as 2.7 eV, and May & Kolpak describe its onset as ~2.4 eV, centred near ~2.7 eV. So '2.8 eV' is Zhang's rounding or paraphrase, not Sushko's own number."
+   },
+   {
+    "index": 8,
+    "verdict": "confirmed",
+    "evidence": "arXiv:2105.02941: 'the band gaps of the LCO film on STO and LSAT are 3.65 and 3.39 eV, respectively'; 'E1 corresponds to the d-d transition between the occupied t2g to the unoccupied eg states'; 'E2 and E3 correspond to charge transfer transitions from O 2p state to Cr 3d t2g and eg states'. Woollam M-2000 at room temperature; STO gives in-plane tensile strain, LSAT compressive. Caveats: the films were grown by pulsed laser deposition (not MBE). The paper also contradicts itself: the next sentence speaks of a 'higher optical band gap in the compressively strained LCO film on LSAT', yet 3.39 < 3.65 eV. APL 119, 071902 verified."
+   },
+   {
+    "index": 9,
+    "verdict": "confirmed",
+    "evidence": "Seen secondhand in arXiv:1905.08328 (PRB 101, 165117, May & Kolpak): 'AFM-G LaCrO3, an AFM insulator with an optical band gap of 3.4 eV as reported by Arima et al'. Table VIII Expt. Eg = '3.4 (2.4)', where the bracketed value is 'a more recent interpretation of optical data' (Sushko). The Arima abstract (PRB 48, 17006, verified via OpenAlex) has the Mott-to-CT crossover 'around M=Cr' but no number. The 3.4 eV value was not seen in the Arima paper itself. May & Kolpak also report Sushko's view that the 3.4 eV feature is an inter-Cr t2g-t2g transition, not the fundamental gap."
+   },
+   {
+    "index": 10,
+    "verdict": "confirmed",
+    "evidence": "OpenAlex: Li, Liu, Henrich, 'Resonant photoemission determination of the valence electronic structure of Cr2O3', Solid State Commun. 84, 1103-1106 (1992), DOI 10.1016/0038-1098(92)90694-5, so the volume and page are now verified. The abstract matches the quote exactly: (10-12) surface of a single crystal, strong resonance of the highest-lying VB states at the Cr 3p to 3d threshold, Mott-Hubbard conclusion, and weaker resonance in the O 2p region. The hv ~40-50 eV range is not stated in the abstract, though it fits the Cr 3p threshold. No peak energy is given."
+   },
+   {
+    "index": 11,
+    "verdict": "confirmed",
+    "evidence": "arXiv:cond-mat/0608380 (PRB 74, 165101): 'the PES spectrum of Cr2O3 shows a Cr 3d peak centered around -2 eV35'. Ref. 35 is 'J.-H. Park, Ph.D. thesis, University of Michigan, 1994.' This is secondhand and approximate: the primary Cr2O3 spectrum was not seen, and for an insulator the 'E_F' zero depends on that experiment's calibration."
+   },
+   {
+    "index": 12,
+    "verdict": "confirmed",
+    "evidence": "arXiv:0810.3938 (PRB 79, 104404): 'The band gap of 3.07 eV is somewhat smaller than the experimental value of 3.4 eV ... in excellent agreement with X-ray photoemission data27,28. Namely, the sharp and narrow peak at low binding energies separated by a (pseudo)gap from the rest of the valence band is very well reproduced.' LSDA+U with U = 4.0 eV, J = 0.58 eV. Refs 27 and 28 verified via OpenAlex: Zimmermann, Steiner, H\u00fcfner, JESRP 78, 49-52 (1996), and Uozumi et al., JESRP 83, 9-20 (1997). The 3.4 eV gap is a literature value with no primary citation at that spot, and the XPS agreement is the authors' qualitative claim."
+   },
+   {
+    "index": 13,
+    "verdict": "confirmed",
+    "evidence": "arXiv:2211.14146 supplement: Cr L XAS of the x = 0.08 film at 360 K is 'almost identical to that of Cr2O3 (Cr3+)'. Cr 2p-3d RESPES used on 577.7 eV and off 573.9 eV: 'The Cr-3d spectrum exhibits a prominent single peak at a binding energy of 1.6 eV for the HT metallic phase ... their 3d states are localized at binding energies of 1.5-1.8 eV.' Main text: O 2p states at 3-10 eV. PRB 108, 045112 verified. Note that the host is VO2 (rutile), not a Cr3+ oxide, so the 1.6 eV is measured from a metallic E_F and is not directly comparable to an insulator's VBM."
+   },
+   {
+    "index": 14,
+    "verdict": "corrected",
+    "corrected_value": "APL 112, 252901 (2018). The Cr 2p peaks at ~576 / ~585.6 eV (Cr3+ doublet, 9.6 eV spin-orbit splitting) are quoted for the film grown at HIGH O2 pressure (~1e-1 Torr), which also shows Cr6+ peaks at ~579.2 / 588.6 eV. Pure Cr3+ needed growth at ~1e-3 Torr plus a 15-min vacuum post-anneal. The energy scale is referenced to C 1s, not E_F. Delta = 2.5 eV and Udd = 1.0 eV are confirmed.",
+    "evidence": "arXiv:1804.08579: 'For YCO grown at a relatively high oxygen pressure of ~1e-1 Torr, the Cr 2p spectrum ... exhibits two main peaks at binding energies of ~576 eV and ~585.6 eV, characteristic of the 2p3/2 and 2p1/2 doublet feature of Cr3+'; also 'additional peaks around ~579.2 eV and ~588.6 eV ... Cr6+'; 'we grew the YCO films at ~1e-3 Torr oxygen pressure and post annealed in vacuum ... pure Cr3+ charge state'; 'calibrated using C 1s reference spectrum'; 'large positive charge transfer energy (\u2206=2.5 eV) ... Coulomb correlation strength (Udd =1.0 eV)'. OpenAlex gives APL 112, 252901."
+   }
+  ]
+ }
+]
