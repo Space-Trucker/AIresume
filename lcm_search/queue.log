@@ -10,3 +10,4 @@
 2026-12-30 05:37:24 sr_u3 done
 2026-12-30 05:51:24 queue3.sh stopped during lacro3; queue4.sh takes over (Sr2FeMoO6 antisite added)
 2026-12-30 09:53:09 queue4.sh and run_lacro3.sh stopped; LaCrO3 relax stopped via EXIT at |F| 0.0025 Ry/Bohr, dE<1e-5 Ry (queue5.sh takes over)
+2026-12-30 14:46:44 lacro3 done

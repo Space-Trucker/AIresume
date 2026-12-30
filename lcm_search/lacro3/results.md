@@ -19,16 +19,21 @@ at the top of the valence band, a non-bonding O 2p feature B ~1.7 eV deeper, and
 | PBE | 1.53 | 2.46 | **4.56** | yes (0.01) | 52% |
 | PBE+U, U = 3 eV | 2.83 | 1.30 | 3.49 | yes (0.55) | 42% |
 | PBE+U, U = 5.11 eV (the Sr2CrRuO6 linear-response U) | **3.44** | — | ~4.1 | **no (1.00)** | 32% |
-| HSE06 | pending | | | | |
+| HSE06 | 4.34 | **1.67** | 3.88 | yes (0.42) | 46% |
 
 At U = 5.11 eV the O 2p maximum moves to 1.0 eV below the valence-band top and the Cr peak becomes a shoulder,
 so B cannot be assigned (the automatic pick, 2.94 eV, is not meaningful there).
 
+Mean absolute error of the two separations: HSE06 0.32 eV, PBE 0.41 eV, PBE+U 3 eV 0.71 eV; U = 5.11 eV fails the
+qualitative test (no resolved Cr peak), so its B separation is undefined.
+
 Reading:
-- No method fits everything. PBE gets the C–A width and a resolved Cr t2g peak but the gap is 1.9 eV too small.
-  U = 5.11 eV gets the gap but loses the resolved Cr t2g peak, which is the clearest feature of the measured spectrum.
-  U = 3 eV is in between.
-- For the Sr2CrRuO6 question: the U value the bipolar verdict rests on (5.11 eV on Cr) visibly over-binds the Cr
-  t2g band in a compound where its position is measured. That is evidence, not proof, that the linear-response
-  U_Cr is too large for the Cr t2g position, and so weighs toward the unipolar camp. Caveats: one compound; the
-  measured gap is a ~3.4 eV optical (partly d–d) gap; Kohn–Sham peak positions are not quasiparticle energies.
+- HSE06 reproduces the measured feature sequence best: C–B 1.67 eV vs 1.7 eV, C–A 0.6 eV short, Cr t2g peak resolved.
+  Its gap is 0.9 eV too large, the same overshoot as in Cr2O3 (4.45 vs 3.4 eV).
+- PBE gets C–A and a resolved Cr t2g peak, but B is 0.8 eV too deep and the gap is 1.9 eV too small.
+- U = 5.11 eV, the value on which the Sr2CrRuO6 "bipolar" verdict rests, gets the gap but pulls the Cr t2g weight into
+  the O 2p band and loses the resolved Cr peak, the clearest feature of the measured spectrum.
+- For Sr2CrRuO6: the two methods that place Cr t2g where LaCrO3 measures it (HSE06, PBE) are the two that give a
+  unipolar Sr2CrRuO6; the method that misplaces it gives bipolar. That is evidence, not proof, for the unipolar
+  verdict. Caveats: one compound; Kohn–Sham peaks are not quasiparticle energies; the measured 3.4 eV is an optical
+  (partly d–d) gap; the Cr2O3 test (../cr2o3) did not discriminate.

@@ -19,3 +19,11 @@ u51.out
   dn: VBM 12.196  CBM 15.634  spin gap 3.438 eV
   gap 3.438 eV | VBM spin up, CBM spin dn -> BIPOLAR | hole window 0.000 eV, electron window 0.000 eV
 u51 56 files -> pdos/u51.csv VBM 12.196 CBM 15.634 1794 rows
+== hse
+hse.out
+  E = -1375.39981337 Ry  total mag = 0.0  abs mag = 12.21
+  up: VBM 11.915  CBM 16.260  spin gap 4.345 eV
+  dn: VBM 11.915  CBM 16.260  spin gap 4.345 eV
+  gap 4.345 eV | VBM spin up, CBM spin up -> UNIPOLAR | hole window 0.000 eV, electron window 0.000 eV
+hse 56 files -> pdos/hse.csv VBM 11.915 CBM 16.260 2057 rows
+ALL DONE
