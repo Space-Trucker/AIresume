@@ -1,2 +1,3 @@
 # Ca2CrRuO6 PBE+U 3/1.5, ordered: j1 23.2067 j2a 0.87 j2b 3.78 jaa1 0.0 jbb1 0.0 meV, x 0.0, L [8, 12, 16], seeds 1
 # columns: L T_K(quantum-scaled) T_classical(meV) U4 m_st C seeds
+8 450.0 23.2668 0.6460 0.4556 2.146 1
