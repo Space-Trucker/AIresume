@@ -1,0 +1,9 @@
+# Cr2O3 exchange vs U (PBE+U, PAW, experimental R-3c cell, k 6). J S^2 per pair in meV, > 0 AFM.
+# c1 = J1 + 3 J3, c2 = J2 + J5/3 (the combinations the 10-atom cell resolves). Neutron (Samuelsen 1970): c1 34.92, c2 15.65, J4 -0.08
+U_eV | c1 | c2 | J4 | fit rms (meV)
+0 | 44.13 | 33.22 | -2.80 | 6.95
+1 | 27.58 | 24.29 | -3.52 | 3.59
+2 | 17.11 | 18.56 | -3.84 | 2.08
+3 | 9.93 | 14.60 | -4.00 | 1.31
+# c1 matches the neutron value at U = 0.56 eV (linear interpolation)
+# c2 matches the neutron value at U = 2.73 eV (linear interpolation)

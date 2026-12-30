@@ -1,0 +1,2 @@
+# Ca2CrRuO6 PBE+U 3/1.5, 20% antisite, Cr-Cr and Ru-Ru NN = 0: j1 23.2067 j2a 0.87 j2b 3.78 jaa1 0.0 jbb1 0.0 meV, x 0.2, L [8, 12, 16], seeds 2
+# columns: L T_K(quantum-scaled) T_classical(meV) U4 m_st C seeds
