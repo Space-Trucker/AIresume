@@ -28,3 +28,7 @@ queue2.stdout
 lacro3/*.out
 lacro3/run_lacro3.stdout
 queue3.stdout
+queue4.stdout
+orderdis/*.out
+orderdis/tmp/
+orderdis/run_sfmo.stdout
