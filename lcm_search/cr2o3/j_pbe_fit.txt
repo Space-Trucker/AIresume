@@ -1,0 +1,9 @@
+udud Cr moments [2.2393, -2.2393, 2.2393, -2.2393] E = -16918.32423 eV
+uuuu Cr moments [2.4101, 2.4101, 2.4101, 2.4101] E = -16917.74910 eV
+uudd Cr moments [2.2409, 2.2409, -2.2409, -2.2409] E = -16918.08043 eV
+uddu Cr moments [2.2196, -2.2196, -2.2196, 2.2196] E = -16917.85830 eV
+uuud Cr moments [2.33, 2.319, 2.3143, -2.1251] E = -16918.02039 eV
+rank 4, rms residual 6.95 meV
+c1  DFT   44.13 meV   neutron  34.92 meV   ratio 1.26
+c2  DFT   33.22 meV   neutron  15.65 meV   ratio 2.12
+J4  DFT   -2.80 meV   neutron  -0.08 meV   ratio nan

@@ -1,3 +1,6 @@
 2026-12-30 00:15:07 start
 2026-12-30 01:40:44 cr2o3 A done
 2026-12-30 01:44:42 queue.sh stopped after step 1; queue2.sh takes over (LaCrO3 inserted)
+2026-12-30 02:04:12 cr2o3 J pbe done
+2026-12-30 02:28:36 cr2o3 J u3 done
+2026-12-30 02:29:25 queue2.sh stopped during ca_u3; queue3.sh takes over (Cr2O3 J at U = 1, 2 added)

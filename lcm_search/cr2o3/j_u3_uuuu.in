@@ -1,0 +1,53 @@
+&CONTROL
+  calculation = 'scf'
+  prefix = 'j_u3_uuuu'
+  outdir = '/tmp/claude-0/s/913831062499/scratchpad/cj_u3'
+  pseudo_dir = '/home/user/AIresume/lcm_search/runs/pp/pbe'
+/
+&SYSTEM
+  ibrav = 0
+  nat = 10
+  ntyp = 5
+  ecutwfc = 60
+  ecutrho = 480
+  occupations = 'smearing'
+  smearing = 'gaussian'
+  degauss = 0.005
+  nspin = 2
+  starting_magnetization(1) = 0.6
+  starting_magnetization(2) = 0.6
+  starting_magnetization(3) = 0.6
+  starting_magnetization(4) = 0.6
+/
+&ELECTRONS
+  conv_thr = 1e-9
+  mixing_beta = 0.3
+/
+ATOMIC_SPECIES
+Cr1 51.996 Cr.pbe-spn-kjpaw_psl.1.0.0.UPF
+Cr2 51.996 Cr.pbe-spn-kjpaw_psl.1.0.0.UPF
+Cr3 51.996 Cr.pbe-spn-kjpaw_psl.1.0.0.UPF
+Cr4 51.996 Cr.pbe-spn-kjpaw_psl.1.0.0.UPF
+O 15.999 O.pbe-n-kjpaw_psl.0.1.UPF
+CELL_PARAMETERS angstrom
+  2.479400000 1.431482257 4.531400000
+  -2.479400000 1.431482257 4.531400000
+  -0.000000000 -2.862964515 4.531400000
+ATOMIC_POSITIONS crystal
+Cr1 0.1525000000 0.1525000000 0.1525000000
+Cr2 0.3475000000 0.3475000000 0.3475000000
+Cr3 0.6525000000 0.6525000000 0.6525000000
+Cr4 0.8475000000 0.8475000000 0.8475000000
+O 0.5556000000 0.9444000000 0.2500000000
+O 0.2500000000 0.5556000000 0.9444000000
+O 0.9444000000 0.2500000000 0.5556000000
+O 0.4444000000 0.0556000000 0.7500000000
+O 0.7500000000 0.4444000000 0.0556000000
+O 0.0556000000 0.7500000000 0.4444000000
+K_POINTS automatic
+6 6 6 0 0 0
+HUBBARD (ortho-atomic)
+U Cr1-3d 3.0000
+U Cr2-3d 3.0000
+U Cr3-3d 3.0000
+U Cr4-3d 3.0000
