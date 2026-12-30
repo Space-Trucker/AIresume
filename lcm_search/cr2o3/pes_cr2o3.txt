@@ -1,0 +1,9 @@
+# Cr2O3 photoemission test (pes_cr2o3.py). Energies in eV below the valence-band top.
+# Measured: gap 3.4 eV; sharp Cr 3d (t2g) peak at the valence-band top, split off from the O 2p band by a
+# pseudogap (Shi et al. PRB 79, 104404); Cr3+ 3d resonant peak ~1.6 eV below E_F (Shiga et al. 2023).
+# dip = XPS intensity minimum between the Cr peak and the main O 2p peak / XPS height at the Cr peak.
+# Cr share within 2 eV = fraction of all occupied Cr 3d weight lying in the top 2 eV.
+run | gap | Cr 3d peak | main O 2p peak | separation | XPS dip (at BE) | Cr 3d centroid | Cr share within 2 eV
+PBE (U = 0) | 1.65 | 0.24 | 3.53 | 3.29 | 0.00 (1.83) | 2.30 | 60%
+PBE+U, U = 3 eV | 3.03 | 0.32 | 2.34 | 2.02 | 0.30 (1.40) | 2.34 | 50%
+HSE06 | 4.45 | 0.27 | 2.66 | 2.39 | 0.09 (1.48) | 2.42 | 52%

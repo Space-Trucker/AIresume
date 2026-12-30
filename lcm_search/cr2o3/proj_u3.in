@@ -1,0 +1,5 @@
+&projwfc
+  prefix = 'c_u3'
+  outdir = '/tmp/claude-0/s/913831062499/scratchpad/cr2o3_tmp/u3'
+  filpdos = '/tmp/claude-0/s/913831062499/scratchpad/cr2o3_tmp/u3/c_u3'
+/
