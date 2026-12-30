@@ -1,0 +1,13 @@
+coefficient table (E0 then ['J1ab_CrRu', 'J1c_CrRu', 'J2_CrCr', 'J2_RuRu'] )
+dduu [-8. -4. 12. 12.] E-Emin = 0.0 meV moments [-2.29, -2.29, 1.42, 1.42]
+dddd [ 8.  4. 12. 12.] E-Emin = 1063.7 meV moments [-2.37, -2.37, -1.46, -1.46]
+duuu [ 0.  0. -4. 12.] E-Emin = 466.2 meV moments [-2.27, 2.37, 1.45, 1.43]
+ddud [ 0.  0. 12. -4.] E-Emin = 408.3 meV moments [-2.35, -2.32, 1.38, -1.44]
+dddu [ 0.  0. 12. -4.] E-Emin = 408.3 meV moments [-2.31, -2.35, -1.44, 1.38]
+duud [ 8. -4. -4. -4.] E-Emin = 582.9 meV moments [-2.34, 2.34, 1.43, -1.43]
+dudu [-8.  4. -4. -4.] E-Emin = 229.2 meV moments [-2.32, 2.32, -1.41, 1.41]
+rank 5 of 5 unknowns, 7 configs; rms residual 15.15 meV
+J1ab_CrRu     44.29 meV  (J S^2 per pair, >0 AFM)
+J1c_CrRu      44.37 meV  (J S^2 per pair, >0 AFM)
+J2_CrCr        1.73 meV  (J S^2 per pair, >0 AFM)
+J2_RuRu        6.14 meV  (J S^2 per pair, >0 AFM)

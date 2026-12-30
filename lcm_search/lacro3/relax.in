@@ -1,0 +1,66 @@
+&CONTROL
+  calculation = 'relax'
+  prefix = 'la_rx'
+  outdir = '/tmp/claude-0/s/913831062499/scratchpad/la_tmp'
+  pseudo_dir = '/home/user/AIresume/lcm_search/rhombo/pp_nc'
+  verbosity = 'high'
+  tprnfor = .true.
+  etot_conv_thr = 1e-5
+  forc_conv_thr = 5e-4
+  nstep = 60
+/
+&SYSTEM
+  ibrav = 0
+  nat = 20
+  ntyp = 4
+  ecutwfc = 100
+  ecutrho = 400
+  nbnd = 120
+  occupations = 'smearing'
+  smearing = 'gaussian'
+  degauss = 0.005
+  nspin = 2
+  starting_magnetization(1) = 0.6
+  starting_magnetization(2) = -0.6
+/
+&ELECTRONS
+  conv_thr = 1e-8
+  mixing_beta = 0.3
+/
+&IONS
+/
+ATOMIC_SPECIES
+Cr1 51.996 Cr-sp.upf
+Cr2 51.996 Cr-sp.upf
+La  138.905 La-sp.upf
+O   15.999 O.upf
+CELL_PARAMETERS angstrom
+  5.48130000 0.00000000 0.00000000
+  0.00000000 5.51810000 0.00000000
+  0.00000000 0.00000000 7.76110000
+ATOMIC_POSITIONS crystal
+Cr1 0.00000000 -0.00000000 0.00000000
+Cr1 0.50000000 0.50000000 0.50000000
+Cr2 0.00000000 -0.00000000 0.50000000
+Cr2 0.50000000 0.50000000 0.00000000
+La  0.50000000 0.00000000 0.25000000
+La  0.50000000 0.00000000 0.75000000
+La  0.00000000 0.50000000 0.25000000
+La  0.00000000 0.50000000 0.75000000
+O   0.27617994 0.77617994 0.96945674
+O   0.22382006 0.27617994 0.03054326
+O   0.00000000 0.93891348 0.25000000
+O   0.27617994 0.77617994 0.53054326
+O   0.22382006 0.27617994 0.46945674
+O   0.00000000 0.06108652 0.75000000
+O   0.72382006 0.22382006 0.03054326
+O   0.77617994 0.72382006 0.96945674
+O   0.50000000 0.56108652 0.25000000
+O   0.72382006 0.22382006 0.46945674
+O   0.77617994 0.72382006 0.53054326
+O   0.50000000 0.43891348 0.75000000
+K_POINTS automatic
+4 4 3 0 0 0
+HUBBARD (ortho-atomic)
+U Cr1-3d 3.0
+U Cr2-3d 3.0
