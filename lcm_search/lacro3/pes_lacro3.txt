@@ -1,6 +1,13 @@
 # LaCrO3 photoemission test (pes_lacro3.py). Energies in eV below the valence-band top.
 # Measured: C-B ~ 1.7 eV, C-A ~ 4.5 eV (Zhang 2015; Sarma 1996); optical gap ~3.4 eV.
 # C = Cr 3d peak, B = first O 2p peak below it, A = main O 2p peak (see the docstring for the picks).
-run | gap | C | B | A | C-B | C-A | Cr 3d share within 2 eV
-PBE (U = 0) | 1.53 | 0.28 | 2.74 | 4.84 | 2.46 | 4.56 | 52%
-PBE+U, U = 3 eV | 2.83 | 0.33 | 1.63 | 3.82 | 1.30 | 3.49 | 42%
+# XPS dip = XPS minimum between C and the next deeper XPS peak / XPS height at C (1.00 = C is only a shoulder).
+# The measured spectrum resolves C as a separate Cr 3d t2g peak.
+run | gap | C | B | A | C-B | C-A | XPS dip | Cr 3d share within 2 eV
+PBE (U = 0) | 1.53 | 0.28 | 2.74 | 4.84 | 2.46 | 4.56 | 0.01 | 52%
+PBE+U, U = 3 eV | 2.83 | 0.33 | 1.63 | 3.82 | 1.30 | 3.49 | 0.55 | 42%
+PBE+U, U = 5.11 eV (linear-response U of Sr2CrRuO6) | 3.44 | 0.32 | 3.26 | 4.42 | 2.94 | 4.10 | 1.00 | 32%
+# all local maxima (BE, eV) of the Cr 3d / O 2p / XPS spectra:
+#   pbe: cr [0.28, 2.96, 5.07] | op [0.24, 2.74, 4.84, 5.96] | xps [0.27, 2.77, 4.89]
+#   u3: cr [0.33, 1.84, 2.57, 4.0] | op [0.32, 1.63, 3.82, 4.89] | xps [0.33, 1.66, 3.92]
+#   u51: cr [0.32, 1.6, 3.37, 4.38] | op [1.0, 3.26, 4.42] | xps [0.49, 3.3, 4.39]

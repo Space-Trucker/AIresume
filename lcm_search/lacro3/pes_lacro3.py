@@ -54,6 +54,14 @@ def run(label):
     s["B"] = BE[ib[0]] if len(ib) else np.nan
     ia = [i for i in local_max(s["op"], max(2.0, s["B"] + 0.8), 9.0)]
     s["A"] = BE[max(ia, key=lambda i: s["op"][i])] if ia else BE[(BE >= 2) & (BE <= 9)][np.argmax(s["op"][(BE >= 2) & (BE <= 9)])]
+    # is feature C resolved? XPS minimum between C and the next deeper XPS peak, relative to the XPS height at C
+    # (1.00 = no minimum: C is only a shoulder of the O 2p band)
+    ix = [i for i in local_max(s["xps"], s["C"] + 0.15, 9.0)]
+    jc = np.argmin(abs(BE - s["C"]))
+    s["dip"] = (s["xps"][jc:ix[0] + 1].min() / s["xps"][jc]) if ix else 1.0
+    if ix and s["xps"][ix[0]] < s["xps"][jc] and s["dip"] > 0.97:
+        s["dip"] = 1.0
+    s["peaks"] = {k: [round(float(BE[i]), 2) for i in local_max(s[k], 0, 9.5)] for k in ("cr", "op", "xps")}
     w = (be >= -0.3) & (be <= 10)
     s["cr_top2"] = np.trapezoid(np.where(be[w] <= 2.0, crd[w], 0), be[w]) / np.trapezoid(crd[w], be[w])
     return s
@@ -64,12 +72,17 @@ S = {r[0]: run(r[0]) for r in have}
 with open("pes_lacro3.txt", "w") as fh:
     fh.write("# LaCrO3 photoemission test (pes_lacro3.py). Energies in eV below the valence-band top.\n"
              f"# Measured: C-B ~ {EXP['C-B']} eV, C-A ~ {EXP['C-A']} eV (Zhang 2015; Sarma 1996); optical gap ~3.4 eV.\n"
-             "# C = Cr 3d peak, B = first O 2p peak below it, A = main O 2p peak (see the docstring for the picks).\n")
-    fh.write("run | gap | C | B | A | C-B | C-A | Cr 3d share within 2 eV\n")
+             "# C = Cr 3d peak, B = first O 2p peak below it, A = main O 2p peak (see the docstring for the picks).\n"
+             "# XPS dip = XPS minimum between C and the next deeper XPS peak / XPS height at C (1.00 = C is only a shoulder).\n"
+             "# The measured spectrum resolves C as a separate Cr 3d t2g peak.\n")
+    fh.write("run | gap | C | B | A | C-B | C-A | XPS dip | Cr 3d share within 2 eV\n")
     for lab, name, _ in have:
         s = S[lab]
         fh.write(f"{name} | {s['gap']:.2f} | {s['C']:.2f} | {s['B']:.2f} | {s['A']:.2f} | {s['B'] - s['C']:.2f} | "
-                 f"{s['A'] - s['C']:.2f} | {100 * s['cr_top2']:.0f}%\n")
+                 f"{s['A'] - s['C']:.2f} | {s['dip']:.2f} | {100 * s['cr_top2']:.0f}%\n")
+    fh.write("# all local maxima (BE, eV) of the Cr 3d / O 2p / XPS spectra:\n")
+    for lab, name, _ in have:
+        fh.write(f"#   {lab}: " + " | ".join(f"{k} {v}" for k, v in S[lab]["peaks"].items()) + "\n")
 print(open("pes_lacro3.txt").read())
 
 import matplotlib
