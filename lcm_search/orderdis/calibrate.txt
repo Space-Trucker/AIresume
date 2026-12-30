@@ -1,0 +1,7 @@
+# Cr/Ru order-disorder in Sr2CrRuO6, calibrated on Sr2FeMoO6 (calibrate.py). J = dE_swap / 16 (40-atom cell).
+# J_exp(Sr2FeMoO6) from Shimada 2003: 0.0388 eV (S = 0.915 at 1200 C), 0.0363 eV (S = 0.83 at 1300 C)
+# SFMO: dE_swap unrelaxed 1.435 eV, relaxed 1.435 eV (relax NOT finished: last BFGS energy, an upper bound)
+# SCRO: dE_swap unrelaxed 1.304 eV, relaxed 0.955 eV
+basis | J_DFT SFMO | J_DFT SCRO | factor J_exp/J_DFT | J_exp SCRO (eV) | T_od SCRO (C) | S at 1100 / 1200 / 1300 / 1400 C
+unrelaxed | 0.0897 | 0.0815 | 0.40-0.43 | 0.0330-0.0353 | 1453-1573 | 0.86-0.90 / 0.80-0.86 / 0.70-0.80 / 0.52-0.71
+relaxed (SFMO relax unfinished) | 0.0897 | 0.0597 | 0.40-0.43 | 0.0242-0.0258 | 991-1079 | 0.00-0.00 / 0.00-0.00 / 0.00-0.00 / 0.00-0.00
