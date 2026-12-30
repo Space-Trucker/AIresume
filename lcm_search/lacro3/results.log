@@ -1,0 +1,14 @@
+== pbe
+pbe.out
+  E = -1392.19863615 Ry  total mag = 0.0  abs mag = 11.55
+  up: VBM 13.687  CBM 15.219  spin gap 1.532 eV
+  dn: VBM 13.687  CBM 15.219  spin gap 1.532 eV
+  gap 1.532 eV | VBM spin up, CBM spin up -> UNIPOLAR | hole window 0.000 eV, electron window 0.000 eV
+pbe 56 files -> pdos/pbe.csv VBM 13.687 CBM 15.219 1592 rows
+== u3
+u3.out
+  E = -1391.67937762 Ry  total mag = 0.0  abs mag = 12.26
+  up: VBM 12.656  CBM 15.483  spin gap 2.828 eV
+  dn: VBM 12.656  CBM 15.483  spin gap 2.828 eV
+  gap 2.828 eV | VBM spin up, CBM spin up -> UNIPOLAR | hole window 0.000 eV, electron window 0.000 eV
+u3 56 files -> pdos/u3.csv VBM 12.656 CBM 15.483 1708 rows

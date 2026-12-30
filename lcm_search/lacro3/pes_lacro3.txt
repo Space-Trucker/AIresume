@@ -1,0 +1,6 @@
+# LaCrO3 photoemission test (pes_lacro3.py). Energies in eV below the valence-band top.
+# Measured: C-B ~ 1.7 eV, C-A ~ 4.5 eV (Zhang 2015; Sarma 1996); optical gap ~3.4 eV.
+# C = Cr 3d peak, B = first O 2p peak below it, A = main O 2p peak (see the docstring for the picks).
+run | gap | C | B | A | C-B | C-A | Cr 3d share within 2 eV
+PBE (U = 0) | 1.53 | 0.28 | 2.74 | 4.84 | 2.46 | 4.56 | 52%
+PBE+U, U = 3 eV | 2.83 | 0.33 | 1.63 | 3.82 | 1.30 | 3.49 | 42%
