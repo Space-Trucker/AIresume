@@ -8,3 +8,8 @@ scf_LR.out
   up: VBM 10.064  CBM 12.697  spin gap 2.633 eV
   dn: VBM 9.906  CBM 11.342  spin gap 1.436 eV
   gap 1.278 eV | VBM spin up, CBM spin dn -> BIPOLAR | hole window 0.158 eV, electron window 1.355 eV
+hse_k2.out
+  E = -1450.67048881 Ry  total mag = -0.0  abs mag = 11.73
+  up: VBM 9.118  CBM 12.790  spin gap 3.671 eV
+  dn: VBM 9.477  CBM 11.331  spin gap 1.854 eV
+  gap 1.854 eV | VBM spin dn, CBM spin dn -> UNIPOLAR | hole window 0.359 eV, electron window 1.458 eV

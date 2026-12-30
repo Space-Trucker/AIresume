@@ -388,10 +388,21 @@ Lee & Pickett (2008) found an R-3 (a-a-a-) tilted structure lower than cubic by 
 - **Two prior-art updates on our compound:**
   1. The Li & Yang review (Natl. Sci. Rev. 3, 365 (2016)) states that "the A2CrRuO6 are HSCs while A2CrOsO6 are BMSs". HSC means half semiconductor, with both edges in one spin channel. Li et al. 2015 therefore already proposed the unipolar character for A = Ca, Sr and Ba. Status: the quote comes from a screen agent's read of the article page; a direct PDF download returned 403 here. This supersedes the "not verified" entry in the prior-art table above.
   2. Williams et al., PRB 73, 104409 (2006): SrRu1−xCrxO3 made at up to 10.5 GPa shows "no Cr/Ru order at any x" (abstract). High pressure alone does not order Sr–Cr–Ru perovskites, which lowers the odds of ordered synthesis.
-- **Ca2CrRuO6 in P21/n (`ca2crruo6/`, running):**
+- **Ca2CrRuO6 in P21/n (`ca2crruo6/`, done 2026-12-30):**
   - Start: a 20-atom a⁻a⁻b⁺ cell built from the ordered cubic structure (`build.py`; spglib gives P2_1/c, i.e. P21/n). pw.x finds 4 symmetry operations.
   - Protocol, chosen to match the Sr2CrRuO6 reference:
     - PBE+U vc-relax at U = 3 / 1.5 eV;
     - at that geometry, band edges with PBE+U (U = 3 / 1.5), PBE+U with the Sr2CrRuO6 linear-response U (5.11 / 3.99) and HSE06 (NC, k = 2, nq = 2×2×1);
     - Sr2CrRuO6 at its PBE+U geometry gives W = −0.18, −0.11 and +0.32 eV for the same three methods.
   - New pseudopotentials: Ca.pbe-spn-kjpaw_psl.1.0.0 (pslibrary `paw_ps_high.job`, ld1.x) and PseudoDojo v0.4 Ca-sp (ONCVPSP, UPF output). Like the other pseudopotentials, they live in the linked `runs/pp` and `rhombo/pp_nc` directories, outside git.
+  - Relaxed cell (PBE+U, 19 BFGS steps, P = 0.02 kbar): a = 5.502, b = 5.374, c = 7.662 Å; Cr–O 1.99–2.00 Å, Ru–O 1.97 Å; Cr–O–Ru 151.0–151.8° (Sr2CrRuO6: 180°). Net moment 0.00 μB.
+  - Band edges at that geometry (W = hole window, > 0 means unipolar):
+
+    | Method | Ca2CrRuO6 W (eV) | gap (eV) | Sr2CrRuO6 W (eV) |
+    |---|---|---|---|
+    | PBE+U 3 / 1.5 | −0.152 (bipolar) | 0.75 | −0.18 |
+    | PBE+U 5.11 / 3.99 (Sr LR U, not recomputed for Ca) | −0.158 (bipolar) | 1.28 | −0.11 |
+    | HSE06 | **+0.359 (unipolar)** | 1.85 | +0.32 |
+
+  - HSE06 convergence: the first attempt with `-nbgrp 4` was OOM-killed at the EXX start (`hse_k2_oom_nbgrp4.out`); the rerun with plane-wave parallelization peaked at 4.3 GB. Stopped by hand after 7 EXX cycles at dexx = 3.6e-6 Ry, because W had settled: 0.421, 0.380, 0.365, 0.359 eV over cycles 4–7. (The energy analyze.py prints for this run is the initial PBE energy; the HSE energy is on the `!!` line.)
+  - **Result: the strong a⁻a⁻b⁺ tilting does not resolve the method split.** Both Hubbard runs stay bipolar (W within 0.05 eV of Sr2CrRuO6); HSE06 stays unipolar with a slightly larger window. The question of which camp is right moves to the experimental benchmarks (`benchmarks/`, `cr2o3/`).
