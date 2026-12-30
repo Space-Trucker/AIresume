@@ -33,3 +33,6 @@ orderdis/*.out
 orderdis/tmp/
 orderdis/run_sfmo.stdout
 queue5.stdout
+lacro3/*.in
+!lacro3/relax.in
+lacro3/proj_*.in
